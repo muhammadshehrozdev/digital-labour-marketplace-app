@@ -1,0 +1,262 @@
+/* Global reset and base styles v2. Component styles live in CSS Modules.
+   Logical properties everywhere (inline = left/right, block = top/bottom), so Urdu (RTL)
+   mirrors without a second stylesheet. */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+/* The reset above also removed the browser's `margin: auto` of a modal <dialog>, so dialogs stuck to the
+   top-left corner. An element selector (0,0,1): a drawer's own class still sets its margins. */
+dialog { margin: auto; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-block-start: calc(var(--header-height) + var(--space-4));
+  color-scheme: light;
+}
+:root[data-mode='dark'] { color-scheme: dark; }
+
+/* Text size (A−, A, A+): everything is sized in rem, so the whole page follows. */
+:root[data-text-size='small'] { font-size: 93.75%; }
+:root[data-text-size='large'] { font-size: 112.5%; }
+
+body {
+  min-block-size: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  font-weight: 450;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+/* A very soft light behind every page (emerald from the top end corner, a little saffron from
+   the start): the page is never a flat sheet. Fixed, so it costs nothing while scrolling. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(1100px 520px at 88% -8%, color-mix(in oklch, var(--color-primary) 9%, transparent), transparent 70%),
+    radial-gradient(820px 460px at -6% 4%, color-mix(in oklch, var(--color-accent) 7%, transparent), transparent 70%);
+}
+
+img, svg { display: block; max-inline-size: 100%; }
+input, button, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: var(--leading-heading);
+  letter-spacing: -0.015em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+h1 { font-size: var(--text-h1); font-weight: 800; letter-spacing: -0.032em; line-height: 1.12; }
+h2 { font-size: var(--text-h2); letter-spacing: -0.022em; }
+h3 { font-size: var(--text-h3); }
+p { overflow-wrap: anywhere; text-wrap: pretty; }
+
+a { color: var(--color-primary); text-underline-offset: 3px; }
+a:hover { color: var(--color-primary-hover); }
+
+/* Urdu: Nastaliq needs more line height; letter spacing would break the joined letters. */
+:root[lang='ur'] body,
+.urdu,
+[lang='ur'] {
+  font-family: var(--font-urdu);
+  line-height: var(--leading-urdu);
+  letter-spacing: 0;
+}
+:root[lang='ur'] :is(h1, h2, h3, h4) {
+  font-family: var(--font-urdu);
+  line-height: 1.9;
+  letter-spacing: 0;
+  font-weight: 700;
+}
+/* Digits, phone numbers, CNIC and IDs stay in the Latin font and left-to-right. */
+:root[lang='ur'] :is(.tabular, input[type='tel'], input[type='email'], code, [dir='ltr']) {
+  font-family: var(--font-latin);
+}
+
+/* Latin text (dir="ltr") and user-written text (dir="auto") inside the Urdu layout line up with
+   the page's start edge, next to their Urdu labels; in English nothing changes. Form fields keep
+   their own alignment. */
+:where(p, dd, dt, li, h1, h2, h3, h4, figcaption, div)[dir='ltr'],
+:where(p, dd, dt, li, h1, h2, h3, h4, figcaption, div)[dir='auto'] {
+  text-align: -webkit-match-parent; /* Chromium, Safari */
+  text-align: match-parent; /* Firefox, the standard */
+}
+/* A Latin name or title in an Urdu heading does not need Nastaliq's tall line height. */
+:root[lang='ur'] :is(h1, h2, h3)[dir='auto']:dir(ltr) { line-height: 1.25; }
+
+/* One visible focus style everywhere: 2 px outline + soft halo. */
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px color-mix(in oklch, var(--color-focus-halo) 55%, transparent);
+  border-radius: var(--radius-sm);
+}
+
+::selection { background: var(--color-primary-soft-strong); color: var(--color-text); }
+
+.visually-hidden {
+  position: absolute !important;
+  inline-size: 1px; block-size: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+.tabular { font-variant-numeric: tabular-nums; }
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: var(--space-4);
+  inset-block-start: -100px;
+  z-index: 100;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 2px solid var(--color-focus);
+  border-radius: var(--radius-md);
+}
+.skip-link:focus { inset-block-start: var(--space-2); }
+
+/* Cursor spotlight: a soft light follows the mouse over cards marked
+   data-spotlight inside a data-spotlight-group (motion/pointerEffects.js sets --mx / --my). */
+[data-spotlight] { position: relative; }
+[data-spotlight]::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 320ms var(--ease-out);
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), color-mix(in oklch, var(--color-primary) 13%, transparent), transparent 72%);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  [data-spotlight-group]:hover [data-spotlight]::after { opacity: 1; }
+}
+
+/* Dark sections (hero, footer, CTA band): local colour roles, so buttons, links and text
+   inside adapt without extra classes. */
+.dark-section {
+  --color-text: var(--color-on-dark);
+  --color-text-secondary: var(--color-on-dark-muted);
+  --color-border: var(--color-dark-border);
+  --color-focus: var(--color-focus-on-dark);
+  --color-focus-halo: color-mix(in oklch, var(--color-focus-on-dark) 50%, transparent);
+  --shadow-color: oklch(0 0 0);
+  background: var(--gradient-hero);
+  color: var(--color-on-dark);
+  & a:not([class]) { color: var(--color-dark-primary); }
+}
+
+/* Direction icons point the other way in Urdu. Others (check, globe, search) never flip. */
+[dir='rtl'] :is(.lucide-arrow-left, .lucide-arrow-right, .lucide-chevron-left, .lucide-chevron-right, .lucide-arrow-up-right) {
+  transform: scaleX(-1);
+}
+
+/* While the saved language's dictionary loads (a moment, first visit in Urdu only). */
+.app-loading { min-block-size: 100vh; background: var(--color-bg); }
+
+/* Section reveal on scroll: scroll-driven animation where supported; elsewhere the
+   IntersectionObserver in useReveal adds .is-visible. Text is fully visible without JS. */
+.reveal {
+  opacity: 1;
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: reveal-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 28%;
+    }
+  }
+}
+@supports not (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .js-reveal .reveal:not(.is-visible) { opacity: 0; transform: translateY(24px); }
+    .js-reveal .reveal { transition: opacity var(--duration-reveal) var(--ease-out), transform var(--duration-reveal) var(--ease-out); transition-delay: calc(var(--i, 0) * 80ms); }
+  }
+}
+@keyframes reveal-rise {
+  from { opacity: 0; transform: translateY(28px) scale(0.985); }
+  to { opacity: 1; transform: none; }
+}
+
+/* View Transitions: page changes slide-fade, the language switch cross-fades. */
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-old(root) { animation: vt-out 180ms var(--ease-in-out) both; }
+  ::view-transition-new(root) { animation: vt-in 260ms var(--ease-out) both; }
+  :root[data-transition='language']::view-transition-old(root) { animation: vt-fade-out 220ms ease both; }
+  :root[data-transition='language']::view-transition-new(root) { animation: vt-fade-in 320ms ease both; }
+}
+/* Light <-> dark (theme/reveal.js): the old page stays still and the new one grows as a circle
+   out of the night-mode button (the clip-path is animated from JavaScript, which knows where the
+   button is). */
+:root[data-transition='theme']::view-transition-old(root),
+:root[data-transition='theme']::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+:root[data-transition='theme']::view-transition-old(root) { z-index: 0; }
+:root[data-transition='theme']::view-transition-new(root) { z-index: 1; }
+/* Browsers without View Transitions: a short cross-fade of the colours instead. */
+@media (prefers-reduced-motion: no-preference) {
+  :root.mode-fade, :root.mode-fade *, :root.mode-fade *::before, :root.mode-fade *::after {
+    transition: background-color 360ms ease, color 360ms ease, border-color 360ms ease, fill 360ms ease, stroke 360ms ease, box-shadow 360ms ease !important;
+  }
+}
+@keyframes vt-out { to { opacity: 0; transform: translateY(-6px); } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(10px); } }
+@keyframes vt-fade-out { to { opacity: 0; } }
+@keyframes vt-fade-in { from { opacity: 0; } }
+
+/* Shimmer for skeleton loaders (used by Skeleton.module.css). */
+@keyframes shimmer {
+  from { background-position: 150% 0; }
+  to { background-position: -50% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Users who ask for more contrast: stronger borders and secondary text. */
+@media (prefers-contrast: more) {
+  :root {
+    --color-border: var(--color-border-input);
+    --color-text-secondary: var(--color-text);
+  }
+}
+
+/* Windows high-contrast mode: let the system colours win, keep outlines visible. */
+@media (forced-colors: active) {
+  :focus-visible { outline: 2px solid CanvasText; box-shadow: none; }
+  .dark-section { background: Canvas; color: CanvasText; }
+}
+
+/* Print: paper gets the content only. The header, footer, navigation,
+   buttons and everything marked data-print="hide" (private sections, actions) are left out, so a
+   printed profile is always the public view. */
+@media print {
+  :root { color-scheme: light; }
+  body { background: #fff !important; color: #000; }
+  body::before, header, footer, nav, .skip-link, [data-print='hide'], [data-testid='compare-tray'], [data-testid='theme-toggle'], dialog { display: none !important; }
+  main { max-inline-size: none !important; min-block-size: 0 !important; padding: 0 !important; }
+  * { box-shadow: none !important; animation: none !important; transition: none !important; }
+  .reveal { opacity: 1 !important; transform: none !important; }
+  a { color: inherit; text-decoration: none; }
+  @page { margin: 14mm; }
+}

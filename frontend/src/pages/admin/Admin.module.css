@@ -1,0 +1,64 @@
+.tiles { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+.tiles > li { @media (prefers-reduced-motion: no-preference) { animation: tile-in var(--duration-slow) var(--ease-out) both; animation-delay: calc(var(--i, 0) * 50ms); } }
+.tile { display: grid; gap: var(--space-1); block-size: 100%; transition: transform var(--duration-base) var(--ease-out), box-shadow var(--duration-base) var(--ease-out); }
+.tile:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.tileStrong { border-color: color-mix(in oklch, var(--color-primary) 45%, var(--color-border)); background: radial-gradient(120% 120% at 100% 0%, var(--color-primary-soft-strong), var(--color-primary-soft) 70%); }
+.tileValue { font-family: var(--font-display); font-size: var(--text-h1); line-height: var(--leading-h1); font-weight: 800; font-variant-numeric: tabular-nums; }
+:root[lang='ur'] .tileValue { font-family: var(--font-latin); }
+.tileLabel { color: var(--color-text-secondary); font-size: var(--text-small); }
+.tileLink { display: inline-flex; align-items: center; gap: var(--space-1); min-block-size: var(--touch-target); font-weight: 700; font-size: var(--text-small); }
+.filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-3); margin-block-end: var(--space-4); }
+.filters > div { flex: 1 1 12rem; }
+.count { font-size: var(--text-small); color: var(--color-text-secondary); margin-block-end: var(--space-2); }
+.details { display: grid; gap: var(--space-2); margin: 0; }
+.details div { display: grid; grid-template-columns: 8rem 1fr; gap: var(--space-3); padding-block-end: var(--space-2); border-block-end: 1px solid var(--color-border); }
+.details dt { color: var(--color-text-secondary); font-size: var(--text-small); }
+.details dd { margin: 0; min-inline-size: 0; overflow-wrap: anywhere; }
+.cnicRow { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+.statusRow { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+.viewer { display: grid; gap: var(--space-2); justify-items: start; margin: 0; }
+.viewerFrame { inline-size: 100%; max-block-size: 420px; overflow: auto; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface-muted); display: grid; place-items: center; }
+.viewerFrame img { max-inline-size: 100%; max-block-size: 400px; object-fit: contain; }
+.zoomed { max-block-size: 70vh; place-items: start; }
+.zoomed img { max-inline-size: none; max-block-size: none; }
+.compare { display: grid; gap: var(--space-4); @media (min-width: 640px) { grid-template-columns: 1fr 1fr; } }
+.compareLabel { font-size: var(--text-small); font-weight: 700; margin-block-end: var(--space-2); overflow-wrap: anywhere; }
+.numbers { display: grid; gap: var(--space-2); padding: var(--space-4); border-radius: var(--radius-md); background: var(--color-surface-subtle); border: 1px solid var(--color-border); }
+.numbersTitle { font-size: var(--text-body); line-height: var(--leading-body); }
+.numberGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); margin: 0; @media (min-width: 640px) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.numberGrid div { display: grid; }
+.numberGrid dt { font-size: var(--text-caption); color: var(--color-text-secondary); }
+.numberGrid dd { margin: 0; font-weight: 800; }
+.method { font-size: var(--text-small); color: var(--color-text-secondary); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+@keyframes tile-in { from { opacity: 0; transform: translateY(10px); } }
+
+/* ---- Users, templates, exports ---- */
+.sectionTitle { font-family: var(--font-sans); font-size: var(--text-body); font-weight: 700; letter-spacing: 0; margin-block-end: var(--space-2); }
+.wrapAnywhere { overflow-wrap: anywhere; }
+.activity { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-3); }
+.activity li { padding-inline-start: var(--space-3); border-inline-start: 2px solid var(--color-border); }
+.templateGroups { display: grid; gap: var(--space-6); }
+.templateGroup { padding: var(--space-5); border-radius: var(--radius-xl); background: var(--color-surface); box-shadow: var(--shadow-sm), inset 0 0 0 1px color-mix(in oklch, var(--color-border) 70%, transparent); }
+.templateList { margin: 0; padding: 0; list-style: none; display: grid; }
+.template { display: flex; gap: var(--space-3); align-items: flex-start; justify-content: space-between; padding-block: var(--space-3); }
+.template + .template { border-block-start: 1px solid var(--color-border); }
+.templateTexts { display: grid; gap: 4px; min-inline-size: 0; }
+.templateActions { display: flex; gap: var(--space-1); flex-shrink: 0; }
+/* Walk-through: review and flag cards stack their parts on small screens instead of squeezing them */
+@media (max-width: 48rem) {
+  .stackSmall { flex-direction: column; align-items: stretch; }
+  .stackSmall > * { min-inline-size: 0; overflow-wrap: anywhere; }
+}
+.exportGrid { display: grid; gap: var(--space-4); margin-block: var(--space-6) var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.exportCard { display: grid; gap: var(--space-3); align-content: start; padding: var(--space-5); border-radius: var(--radius-xl); background: var(--color-surface); box-shadow: var(--shadow-sm), inset 0 0 0 1px color-mix(in oklch, var(--color-border) 70%, transparent); }
+.exportCard > button, .exportCard > a { justify-self: start; }
+.exportIcon { display: grid; place-items: center; inline-size: 44px; block-size: 44px; border-radius: var(--radius-md); background: var(--color-primary-soft); color: var(--color-primary-text); }
+.exportText { display: grid; gap: 2px; }
+.exportFilters { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); }
+.exportFilters > * { min-inline-size: 0; } /* a date box (about 150 px) never sticks out of its card */
+.privacy { display: inline-flex; gap: var(--space-2); align-items: flex-start; }
+.privacy svg { flex-shrink: 0; margin-block-start: 3px; }
+.drawerTools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2); }
+.thumb { inline-size: 44px; block-size: 44px; border-radius: var(--radius-sm); object-fit: cover; background: var(--color-surface-muted); display: block; }
+.chainRow { margin-block-end: var(--space-6); max-inline-size: 640px; }

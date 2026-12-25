@@ -1,0 +1,62 @@
+.footer {
+  margin-block-start: var(--space-section);
+  background: var(--color-dark-bg);
+}
+
+.inner {
+  max-inline-size: var(--content-max);
+  margin-inline: auto;
+  padding: var(--space-12) var(--gutter) var(--space-10);
+  /* The page help and scroll-to-top buttons are fixed at the bottom corners; at the very end of
+     the page they must not cover the last line (or the install button), also above the phone's safe area */
+  padding-block-end: calc(max(var(--space-10), 88px) + env(safe-area-inset-bottom));
+  display: grid;
+  gap: var(--space-8);
+  font-size: var(--text-small);
+  color: var(--color-on-dark-muted);
+
+  @media (min-width: 560px) {
+    grid-template-columns: 1fr 1fr;
+    & > :first-child { grid-column: 1 / -1; }
+  }
+  @media (min-width: 900px) {
+    grid-template-columns: 2fr 1fr 1fr;
+    & > :first-child { grid-column: auto; }
+  }
+}
+
+.brandCol {
+  display: grid;
+  gap: var(--space-4);
+  max-inline-size: 46ch;
+}
+
+.description {
+  font-size: var(--text-body);
+  color: var(--color-on-dark-muted);
+}
+
+.langCol {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: var(--space-3);
+}
+
+.colTitle {
+  font-weight: 700;
+  color: var(--color-on-dark);
+}
+
+.credit {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: var(--space-1);
+  padding-block-start: var(--space-6);
+  border-block-start: 1px solid var(--color-dark-border);
+}
+
+.appearance { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+.links { display: flex; flex-wrap: wrap; gap: var(--space-4); font-weight: 600; }
+.links a, .linkButton { color: var(--color-dark-primary); min-block-size: var(--touch-target); display: inline-flex; align-items: center; }
+.linkButton { border: 0; padding: 0; background: none; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }

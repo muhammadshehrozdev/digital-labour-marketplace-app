@@ -1,0 +1,202 @@
+# SYNTHETIC CHECK SET — irrelevant descriptions prepared for this project; never used to train or tune; report its numbers only as synthetic results
+id,script,kind,text
+ic-001,english,greeting,Hi there
+ic-002,english,greeting,Good morning everyone!
+ic-003,english,greeting,"hello hello, anyone here?"
+ic-004,english,greeting,"Hey, hope you are well"
+ic-005,english,greeting,"Good evening, just saying hi"
+ic-006,english,greeting,"Hi, nice website"
+ic-007,english,greeting,"Hello sir, how is everything going?"
+ic-008,english,greeting,Greetings from Lahore
+ic-009,english,greeting,yo whats up
+ic-010,english,greeting,Hi! Have a nice day
+ic-011,english,personal,I am a student at a university in Islamabad
+ic-012,english,personal,It is very cold today
+ic-013,english,personal,My birthday is next week
+ic-014,english,personal,I just came back from the office and I am tired
+ic-015,english,personal,I like reading books in the evening
+ic-016,english,personal,My sister got married last month
+ic-017,english,personal,Today I went to the market with my father
+ic-018,english,personal,I am bored at home
+ic-019,english,personal,The weather was nice so we went for a long walk in the park
+ic-020,english,personal,I have two cats and a parrot
+ic-021,english,question,How does this website work?
+ic-022,english,question,Is this app free to use?
+ic-023,english,question,Who made this website?
+ic-024,english,question,Can I change my password here?
+ic-025,english,question,What time is it in London right now?
+ic-026,english,question,How do I delete my account?
+ic-027,english,question,Which team won yesterday?
+ic-028,english,question,Do you have an office in Karachi?
+ic-029,english,question,what is the capital of Australia
+ic-030,english,question,Is there an app for iPhone?
+ic-031,english,other_service,"Need a mechanic for my car, the brakes make a noise"
+ic-032,english,other_service,Looking for a maths tutor for my daughter in grade 8
+ic-033,english,other_service,"My laptop screen is broken, who can fix it?"
+ic-034,english,other_service,I need a barber to come home for a haircut
+ic-035,english,other_service,Want to book a big tent for a wedding with 200 guests
+ic-036,english,other_service,Need a driver for a trip to Murree this weekend
+ic-037,english,other_service,My phone fell in water and won't turn on
+ic-038,english,other_service,Looking for a photographer for my sister's mehndi
+ic-039,english,other_service,Need a lawyer for a property case
+ic-040,english,other_service,"Motorbike tyre is punctured, need someone nearby"
+ic-041,english,gibberish,asdfgh
+ic-042,english,gibberish,123456
+ic-043,english,gibberish,xx yy zz
+ic-044,english,gibberish,😀😀😀
+ic-045,english,gibberish,qwerty uiop
+ic-046,english,gibberish,banana
+ic-047,english,gibberish,lkjh poiu mnbv
+ic-048,english,gibberish,99 88 77
+ic-049,english,gibberish,👍 cool
+ic-050,english,gibberish,blue sky
+ic-051,roman_urdu,greeting,Assalam o alaikum bhai
+ic-052,roman_urdu,greeting,"Salam, kaise ho aap?"
+ic-053,roman_urdu,greeting,Kya haal chaal hain?
+ic-054,roman_urdu,greeting,Subah bakhair
+ic-055,roman_urdu,greeting,Shab bakhair sab ko
+ic-056,roman_urdu,greeting,Aadaab arz hai
+ic-057,roman_urdu,greeting,"Walaikum salam, sab khairiyat?"
+ic-058,roman_urdu,greeting,Aur sunao kya ho raha hai
+ic-059,roman_urdu,greeting,"Hello ji, aap theek hain?"
+ic-060,roman_urdu,greeting,Eid mubarak ho aap sab ko
+ic-061,roman_urdu,personal,Main aaj bohat thak gaya hoon
+ic-062,roman_urdu,personal,Mera beta pehli class mein hai
+ic-063,roman_urdu,personal,Kal raat bohat barish hui
+ic-064,roman_urdu,personal,"Main Multan se hoon, abhi Pindi mein rehta hoon"
+ic-065,roman_urdu,personal,Aaj meri chutti hai
+ic-066,roman_urdu,personal,Hum log agle hafte Lahore ja rahe hain
+ic-067,roman_urdu,personal,Mujhe chai bohat pasand hai
+ic-068,roman_urdu,personal,Aaj garmi bohat zyada hai yaar
+ic-069,roman_urdu,personal,meri nayi naukri lagi hai bank mein
+ic-070,roman_urdu,personal,"Mera exam parson hai, dua karna"
+ic-071,roman_urdu,question,Ye website kis ne banayi hai?
+ic-072,roman_urdu,question,Kya yahan registration free hai?
+ic-073,roman_urdu,question,Account kaise banate hain?
+ic-074,roman_urdu,question,Aaj kaunsa din hai?
+ic-075,roman_urdu,question,Petrol ki qeemat kitni hai aajkal?
+ic-076,roman_urdu,question,Ye app Urdu mein chal sakti hai?
+ic-077,roman_urdu,question,"Password bhool gaya, ab kya karoon?"
+ic-078,roman_urdu,question,Kya aap log Quetta mein bhi hain?
+ic-079,roman_urdu,question,Namaz ka waqt kya hai?
+ic-080,roman_urdu,question,Isko istemal karne ka tareeqa kya hai
+ic-081,roman_urdu,other_service,"Gaari ka clutch kharab hai, mechanic chahiye"
+ic-082,roman_urdu,other_service,Ghar par Quran parhane ke liye qari sahab chahiye
+ic-083,roman_urdu,other_service,"Laptop bohat slow chal raha hai, format karwana hai"
+ic-084,roman_urdu,other_service,Bike ka silencer change karwana hai
+ic-085,roman_urdu,other_service,Shaadi ke liye shamiana aur stage book karna hai
+ic-086,roman_urdu,other_service,Do din ke liye gaari ke saath driver chahiye Islamabad mein
+ic-087,roman_urdu,other_service,"Mobile ki screen toot gayi hai, nayi lagwani hai"
+ic-088,roman_urdu,other_service,Darzi chahiye jo ghar aa kar naap le
+ic-089,roman_urdu,other_service,Dulhan ke liye mehndi lagane wali chahiye
+ic-090,roman_urdu,other_service,"Computer mein virus aa gaya hai, theek karwana hai"
+ic-091,roman_urdu,gibberish,jjjjjjj
+ic-092,roman_urdu,gibberish,4521
+ic-093,roman_urdu,gibberish,ok ok
+ic-094,roman_urdu,gibberish,hmm
+ic-095,roman_urdu,gibberish,aaaaa bbbbb
+ic-096,roman_urdu,gibberish,🙏🙏
+ic-097,roman_urdu,gibberish,xyz abc
+ic-098,roman_urdu,gibberish,lol
+ic-099,roman_urdu,gibberish,7 8 9 0
+ic-100,roman_urdu,gibberish,dfg hjk
+ic-101,urdu,greeting,السلام علیکم بھائی جان
+ic-102,urdu,greeting,صبح بخیر
+ic-103,urdu,greeting,آپ کیسے ہیں؟
+ic-104,urdu,greeting,شب بخیر دوستو
+ic-105,urdu,greeting,وعلیکم السلام، سب خیریت ہے؟
+ic-106,urdu,greeting,آداب
+ic-107,urdu,greeting,ہیلو، کوئی ہے؟
+ic-108,urdu,greeting,عید مبارک
+ic-109,urdu,greeting,جمعہ مبارک ہو
+ic-110,urdu,greeting,خوش آمدید کہنے کا شکریہ
+ic-111,urdu,personal,میں آج بہت تھکا ہوا ہوں
+ic-112,urdu,personal,میری بہن کی شادی اگلے مہینے ہے
+ic-113,urdu,personal,آج بہت سردی ہے
+ic-114,urdu,personal,میں پشاور کا رہنے والا ہوں
+ic-115,urdu,personal,میرا بیٹا اسکول جاتا ہے
+ic-116,urdu,personal,آج میری چھٹی ہے
+ic-117,urdu,personal,مجھے کتابیں پڑھنا پسند ہے
+ic-118,urdu,personal,ہم کل لاہور جا رہے ہیں
+ic-119,urdu,personal,میری نئی نوکری لگ گئی ہے
+ic-120,urdu,personal,میں ایک طالب علم ہوں
+ic-121,urdu,question,یہ ویب سائٹ کیسے کام کرتی ہے؟
+ic-122,urdu,question,کیا یہ ایپ مفت ہے؟
+ic-123,urdu,question,اکاؤنٹ کیسے بنائیں؟
+ic-124,urdu,question,آج کون سا دن ہے؟
+ic-125,urdu,question,پاسورڈ کیسے بدلیں؟
+ic-126,urdu,question,کیا آپ کا دفتر کراچی میں ہے؟
+ic-127,urdu,question,نماز کا وقت کیا ہے؟
+ic-128,urdu,question,یہ ایپ کس نے بنائی ہے؟
+ic-129,urdu,question,ڈالر کا ریٹ کیا ہے؟
+ic-130,urdu,question,کیا میں اردو میں لکھ سکتا ہوں؟
+ic-131,urdu,other_service,گاڑی کا مکینک چاہیے، بریک کام نہیں کر رہی
+ic-132,urdu,other_service,بیٹی کے لیے ریاضی کا ٹیوٹر چاہیے
+ic-133,urdu,other_service,لیپ ٹاپ خراب ہو گیا ہے، ٹھیک کروانا ہے
+ic-134,urdu,other_service,موبائل کی اسکرین ٹوٹ گئی ہے
+ic-135,urdu,other_service,شادی کے لیے ٹینٹ اور شامیانہ چاہیے
+ic-136,urdu,other_service,نائی چاہیے جو گھر آ کر بال کاٹے
+ic-137,urdu,other_service,اسلام آباد ایئرپورٹ جانے کے لیے گاڑی اور ڈرائیور چاہیے
+ic-138,urdu,other_service,درزی چاہیے، کپڑے سلوانے ہیں
+ic-139,urdu,other_service,وکیل سے مشورہ کرنا ہے
+ic-140,urdu,other_service,موٹر سائیکل کا ٹائر پنکچر ہے
+ic-141,urdu,gibberish,ااااا
+ic-142,urdu,gibberish,۱۲۳۴
+ic-143,urdu,gibberish,😂😂
+ic-144,urdu,gibberish,کچھ نہیں
+ic-145,urdu,gibberish,ہمم
+ic-146,urdu,gibberish,ب ب ب
+ic-147,urdu,gibberish,ٹیسٹ
+ic-148,urdu,gibberish,؟؟؟ ہاہاہا
+ic-149,urdu,gibberish,سبز آسمان
+ic-150,urdu,gibberish,ک گ ل م
+ic-151,mixed,greeting,"Hello bhai, kaise ho?"
+ic-152,mixed,greeting,"Hi, sab theek?"
+ic-153,mixed,greeting,Good morning ji
+ic-154,mixed,greeting,Salam! hope you are fine
+ic-155,mixed,greeting,"Hey yaar, long time"
+ic-156,mixed,greeting,"السلام علیکم, good evening"
+ic-157,mixed,greeting,"Hi sir, aap kaise hain"
+ic-158,mixed,greeting,"Assalam o alaikum, nice to meet you"
+ic-159,mixed,greeting,"Hello hello, koi hai?"
+ic-160,mixed,greeting,"Thank you bhai, have a good day"
+ic-161,mixed,personal,Aaj office mein bohat busy day tha
+ic-162,mixed,personal,Main weekend pe family ke saath picnic pe gaya
+ic-163,mixed,personal,"Main software engineer hoon, Islamabad mein job karta hoon"
+ic-164,mixed,personal,Kal se bohat thand hai yaar
+ic-165,mixed,personal,Mera phone ab bilkul theek chal raha hai
+ic-166,mixed,personal,Main abhi gym se aaya hoon
+ic-167,mixed,personal,Meri sister ki engagement hai next month
+ic-168,mixed,personal,I am feeling bohat bored today
+ic-169,mixed,personal,Aaj traffic bohat zyada tha Jinnah Avenue pe
+ic-170,mixed,personal,میں student ہوں aur exams chal rahe hain
+ic-171,mixed,question,Is website ka kya fayda hai?
+ic-172,mixed,question,App download kaise karte hain?
+ic-173,mixed,question,Kya registration ke liye CNIC zaroori hai?
+ic-174,mixed,question,Customer care ka number kya hai?
+ic-175,mixed,question,"Login nahi ho raha, kya karoon?"
+ic-176,mixed,question,Is this service available in Faisalabad?
+ic-177,mixed,question,Train ka time kya hai Lahore ke liye?
+ic-178,mixed,question,Kya main Urdu mein type kar sakta hoon?
+ic-179,mixed,question,"What is the price of gold today, koi bata sakta hai?"
+ic-180,mixed,question,Ye notifications band kaise karoon?
+ic-181,mixed,other_service,Car ki service aur oil change karwana hai
+ic-182,mixed,other_service,Matric ke student ke liye physics tutor chahiye
+ic-183,mixed,other_service,"Laptop ka keyboard kaam nahi kar raha, repair chahiye"
+ic-184,mixed,other_service,"Barber chahiye ghar pe, 3 bachon ki haircut"
+ic-185,mixed,other_service,Wedding ke liye DJ book karna hai
+ic-186,mixed,other_service,Office pick and drop ke liye monthly driver chahiye
+ic-187,mixed,other_service,Phone ka charging port kharab hai
+ic-188,mixed,other_service,Photographer chahiye birthday party ke liye
+ic-189,mixed,other_service,"Visa ki file banwani hai, koi agent bataein"
+ic-190,mixed,other_service,Website banwani hai apne business ke liye
+ic-191,mixed,gibberish,abc 123
+ic-192,mixed,gibberish,😅 ok
+ic-193,mixed,gibberish,hmm ہاں
+ic-194,mixed,gibberish,test test
+ic-195,mixed,gibberish,... bye
+ic-196,mixed,gibberish,k
+ic-197,mixed,gibberish,zzzz 😴
+ic-198,mixed,gibberish,نہیں no
+ic-199,mixed,gibberish,1 2 3 go
+ic-200,mixed,gibberish,random text یہ

@@ -1,0 +1,301 @@
+situation,gold_category,gold_skills,gold_task_type,summary,tags
+s-001,electrical_solar,elec_general,repair,half of the house has no power after a storm while neighbours have it,
+s-002,electrical_solar,elec_fittings,repair,bedroom ceiling fan is noisy and turns slowly,
+s-003,electrical_solar,elec_wiring,install,newly built 5 marla house needs its complete wiring,
+s-004,electrical_solar,elec_solar,install,family wants a solar system on the roof to cut bills,
+s-005,electrical_solar,elec_ups,repair,UPS does not take the load during load-shedding,
+s-006,electrical_solar,elec_db,repair,main breaker trips whenever the iron or water motor is switched on,
+s-007,electrical_solar,elec_generator,install,changeover switch needed for a generator bought for the house,
+s-008,electrical_solar,elec_earthing,repair,people get mild shocks from metal taps and appliances because earthing is bad,
+s-009,electrical_solar,elec_3phase,install,three-phase line needed for machines in a small workshop,
+s-010,electrical_solar,elec_fittings,install,lounge needs new LED down lights and a fancy ceiling light,
+s-011,electrical_solar,elec_wiring,repair,old house wires spark and give a burnt smell,
+s-012,electrical_solar,elec_ups,install,new UPS and battery to be fitted before summer,
+s-013,electrical_solar,elec_solar,service,rooftop solar plates are dusty and need routine washing and checking,
+s-014,electrical_solar,elec_db,install,old fuse board to be replaced by a DB with new breakers,
+s-015,electrical_solar,elec_general,,customer asks for an electrician and says nothing about the work,
+s-016,electrical_solar,elec_fittings,repair,kitchen wall socket is burnt and loose,
+s-017,electrical_solar,elec_generator,repair,generator runs but its supply does not reach the house,
+s-018,electrical_solar,elec_earthing,install,new house needs an earthing pit and cable,
+s-019,electrical_solar,elec_3phase,repair,one phase is missing and the tube-well motor hums,
+s-020,electrical_solar,elec_wiring;elec_fittings,install,two new upstairs rooms need concealed wiring and switchboards,
+s-021,electrical_solar,elec_solar,repair,solar inverter shows a fault and makes no electricity,
+s-022,electrical_solar,elec_fittings,install,new flat needs exhaust fans and bathroom lights,
+s-023,electrical_solar,elec_ups,service,routine check of UPS and battery water before summer,
+s-024,electrical_solar,elec_db,install,separate breakers needed for two portions of one house,
+s-025,electrical_solar,elec_fittings,repair,heater is fine but the power plug it uses melts,negation
+s-026,electrical_solar,elec_generator;elec_wiring,install,shop needs a generator line with changeover and separate wiring,
+s-027,electrical_solar,elec_general;elec_earthing,service,safety and earthing check of an old rented house before moving in,
+s-028,electrical_solar,elec_wiring;mason_plaster,install,concealed wiring first and then the cut walls plastered,two_trades
+s-029,electrical_solar,elec_fittings;home_fixtures,install,fans to be fitted and afterwards curtain rods,two_trades
+s-030,electrical_solar,elec_3phase;elec_db,install,three-phase meter arrived and needs a distribution board with balanced load,
+s-031,plumbing_sanitary,plumb_leak,repair,kitchen tap drips all night,
+s-032,plumbing_sanitary,plumb_geyser,repair,gas geyser gives no hot water in winter,
+s-033,plumbing_sanitary,plumb_geyser,install,family bought a geyser and wants it fitted before winter,
+s-034,plumbing_sanitary,plumb_drain,repair,kitchen sink is blocked and dirty water comes back up,
+s-035,plumbing_sanitary,plumb_pump,repair,water motor runs but no water reaches the roof tank,
+s-036,plumbing_sanitary,plumb_fixtures,install,new bathroom needs commode and basin and shower fitted,
+s-037,plumbing_sanitary,plumb_pipe,install,new upper portion needs PPRC water lines,
+s-038,plumbing_sanitary,plumb_leak;plumb_pipe,repair,a water pipe burst inside the wall,
+s-039,plumbing_sanitary,plumb_drain,repair,main sewer line overflows in the courtyard,
+s-040,plumbing_sanitary,plumb_general,,customer asks for a plumber and gives no other detail,
+s-041,plumbing_sanitary,plumb_pump,install,bigger roof tank with ball valve to be fitted,
+s-042,plumbing_sanitary,plumb_fixtures,install,cracked wash basin to be replaced,
+s-043,plumbing_sanitary,plumb_geyser,service,yearly geyser cleaning and check before the cold season,
+s-044,plumbing_sanitary,plumb_fixtures;plumb_leak,repair,hand shower is broken and the flush leaks,
+s-045,plumbing_sanitary,plumb_pipe,install,rusted iron pipes of an old house to be replaced with PPRC,
+s-046,plumbing_sanitary,plumb_pump,service,routine greasing and check of the water pump,
+s-047,plumbing_sanitary,plumb_general,repair,very low water pressure in all upstairs bathrooms,
+s-048,plumbing_sanitary,plumb_leak,repair,water drips through the ceiling under a bathroom and it is not rain,negation
+s-049,plumbing_sanitary,plumb_pipe,install,uPVC down pipes needed to bring rain water off the roof,
+s-050,plumbing_sanitary,plumb_fixtures,repair,guest bathroom flush tank keeps running and never fills,
+s-051,plumbing_sanitary,plumb_fixtures,install,kitchen gets a new sink and mixer tap,
+s-052,plumbing_sanitary,plumb_drain,repair,bathroom floor drain smells and empties slowly,
+s-053,plumbing_sanitary,plumb_general,repair,several taps and pipes of a mosque wudu area are broken,
+s-054,plumbing_sanitary,plumb_pump,install,new suction motor needed for weak supply water,
+s-055,plumbing_sanitary,plumb_leak;mason_tile,repair,leaking floor pipe to be fixed and then tiles laid again,two_trades
+s-056,plumbing_sanitary,plumb_geyser;elec_wiring,install,electric geyser to be fitted and then given its own electric line,two_trades
+s-057,plumbing_sanitary,plumb_pump,repair,motor and electricity are fine but the tank float valve is stuck,negation
+s-058,plumbing_sanitary,plumb_drain;plumb_pipe,install,new house needs its sewerage line laid,
+s-059,plumbing_sanitary,plumb_leak,repair,underground water line leaks in the lawn and the bill is high,
+s-060,plumbing_sanitary,plumb_general;plumb_pipe;plumb_fixtures,install,complete plumbing of a new house with pipes and bathroom fittings,
+s-061,construction_masonry,mason_brick,new_work,boundary wall to be built around empty land,
+s-062,construction_masonry,mason_tile,new_work,bathroom floor and walls to be tiled,
+s-063,construction_masonry,mason_waterproof,repair,roof leaks whenever it rains,
+s-064,construction_masonry,mason_plaster,new_work,two newly built rooms need plaster,
+s-065,construction_masonry,mason_general,repair,long cracks have opened in a bedroom wall,
+s-066,construction_masonry,mason_concrete,new_work,roof slab to be cast over a new upstairs room,
+s-067,construction_masonry,mason_general,,customer asks for a mason and does not describe the work,
+s-068,construction_masonry,mason_tile,new_work,marble for the stairs and lounge of a house,
+s-069,construction_masonry,mason_plaster,repair,damp has made the plaster fall near the floor of the walls,
+s-070,construction_masonry,mason_tile,repair,some kitchen floor tiles are loose and have come up,
+s-071,construction_masonry,mason_general;mason_brick;mason_concrete,new_work,extra room and bathroom to be built on the roof,
+s-072,construction_masonry,mason_concrete,new_work,foundation and pillars for a new house,
+s-073,construction_masonry,mason_brick,repair,part of the outer brick wall broke when a vehicle hit it,
+s-074,construction_masonry,mason_brick;mason_concrete,new_work,underground water tank to be built in the courtyard,
+s-075,construction_masonry,mason_concrete;mason_tile,new_work,kitchen counter slab with marble top to be made,
+s-076,construction_masonry,mason_plaster,repair,pieces of ceiling plaster are falling in the lounge,
+s-077,construction_masonry,mason_concrete,new_work,concrete stairs to the roof to be built,
+s-078,construction_masonry,mason_tile,new_work,car porch floor to be covered with tuff tiles,
+s-079,construction_masonry,mason_waterproof,new_work,new house roof to be waterproofed before the monsoon,
+s-080,construction_masonry,mason_brick,new_work,old door opening to be closed with bricks and another opened,
+s-081,construction_masonry,mason_waterproof;mason_general,repair,old roof seeps and has cracks along the edges,
+s-082,construction_masonry,mason_concrete,new_work,wheelchair ramp at the gate for elderly parents,
+s-083,construction_masonry,mason_brick;mason_plaster,new_work,raised washing area to be built and plastered in the courtyard,
+s-084,construction_masonry,mason_tile;plumb_fixtures,new_work,bathroom tiles first and then sanitary fittings,two_trades
+s-085,construction_masonry,mason_waterproof;paint_general,repair,seeping roof to be fixed and then the ceiling painted,two_trades
+s-086,construction_masonry,mason_waterproof,repair,ceiling is wet only in rain and no water pipe is involved,negation
+s-087,construction_masonry,mason_brick,new_work,brick tandoor and barbecue place on the roof,
+s-088,construction_masonry,mason_concrete,repair,shop floor cement is broken and full of holes,
+s-089,construction_masonry,mason_general,new_work,wall between kitchen and lounge to be removed to make one room,
+s-090,construction_masonry,mason_plaster,new_work,electric work is finished and only the cut walls need plaster,negation
+s-091,carpentry_woodwork,carp_cabinets,new_work,fitted wardrobe for a bedroom,
+s-092,carpentry_woodwork,carp_doors,repair,wooden main door swelled in the rains and does not close,
+s-093,carpentry_woodwork,carp_locks,repair,room door lock is jammed and the door will not open,
+s-094,carpentry_woodwork,carp_furniture,repair,double bed is broken at the side,
+s-095,carpentry_woodwork,carp_cabinets,new_work,complete kitchen cabinets for a new house,
+s-096,carpentry_woodwork,carp_polish,new_work,dining table and chairs need fresh polish before a wedding,
+s-097,carpentry_woodwork,carp_general,,customer asks for a carpenter without naming the work,
+s-098,carpentry_woodwork,carp_locks,install,all door locks to be changed after the keys were lost,
+s-099,carpentry_woodwork,carp_doors,install,mosquito net doors to be fitted on outer doors,
+s-100,carpentry_woodwork,carp_furniture,repair,sofa leg and wooden frame are broken,
+s-101,carpentry_woodwork,carp_furniture,new_work,study table and book rack for children,
+s-102,carpentry_woodwork,carp_cabinets,repair,kitchen cupboard hinges are loose and drawers stick,
+s-103,carpentry_woodwork,carp_doors,install,ready doors and frames to be fitted in a new house,
+s-104,carpentry_woodwork,carp_polish;carp_cabinets,repair,laminate sheet is peeling off the cupboards,
+s-105,carpentry_woodwork,carp_furniture,new_work,wooden cot for a newborn baby,
+s-106,carpentry_woodwork,carp_doors,install,rotten bathroom door to be replaced by a new one,
+s-107,carpentry_woodwork,carp_locks,repair,cupboard lock and drawer latch are broken,
+s-108,carpentry_woodwork,carp_general,repair,wooden stair railing is loose and unsafe,
+s-109,carpentry_woodwork,carp_furniture,new_work,counter and display racks for a small shop,
+s-110,carpentry_woodwork,carp_polish,new_work,all wooden doors of a house need new polish,
+s-111,carpentry_woodwork,carp_furniture,install,ready-made bed set from the market to be put together,
+s-112,carpentry_woodwork,carp_general,new_work,wooden partition between drawing and dining rooms,
+s-113,carpentry_woodwork,carp_locks,install,smart lock to be fitted on the wooden main door,
+s-114,carpentry_woodwork,carp_doors,repair,old wooden windows stick and their panes rattle,
+s-115,carpentry_woodwork,carp_cabinets;plumb_fixtures,new_work,kitchen cabinets first and then a sink fitted in them,two_trades
+s-116,carpentry_woodwork,carp_doors;paint_general,repair,termite-eaten door frame to be mended and then painted,two_trades
+s-117,home_maintenance,home_general,repair,lock works but the sagging door drags on the floor,negation
+s-118,carpentry_woodwork,carp_furniture,repair,sofa cloth is fine and only its wooden frame squeaks,negation
+s-119,carpentry_woodwork,carp_cabinets,repair,sliding wardrobe door is off its track,
+s-120,carpentry_woodwork,carp_general;carp_polish,new_work,wooden wall panels with laminate for the lounge,
+s-121,painting_renovation,paint_general,new_work,whole house to be painted before a wedding,
+s-122,painting_renovation,paint_interior,new_work,two bedrooms need new emulsion,
+s-123,painting_renovation,paint_exterior,new_work,front of the house needs weather coating,
+s-124,painting_renovation,paint_texture,new_work,wallpaper for one drawing room wall,
+s-125,painting_renovation,paint_putty,new_work,freshly plastered rooms need putty and primer,
+s-126,painting_renovation,paint_putty;paint_interior,repair,paint is peeling inside and walls need putty and colour again,
+s-127,painting_renovation,paint_general,,customer asks for a painter and says nothing more about the work,
+s-128,painting_renovation,paint_texture,new_work,children's room to get a texture design,
+s-129,painting_renovation,paint_general,new_work,iron gate and window grills to be painted,
+s-130,painting_renovation,paint_interior,new_work,rental flat needs distemper before new tenants,
+s-131,painting_renovation,paint_interior,new_work,yellow stained ceilings need new paint,
+s-132,painting_renovation,paint_interior,new_work,shop walls inside to be repainted outside business hours,
+s-133,painting_renovation,paint_exterior;paint_texture,new_work,front elevation to get rock texture and weather coat,
+s-134,painting_renovation,paint_putty,repair,hairline cracks and dents in wall putty,
+s-135,painting_renovation,paint_general,new_work,estimate for painting a 10 marla house,
+s-136,painting_renovation,paint_texture;paint_interior,new_work,old wallpaper to come off and the walls to be painted,
+s-137,painting_renovation,paint_interior,new_work,greasy kitchen walls need washable paint,
+s-138,painting_renovation,paint_interior,new_work,school classrooms need distemper during holidays,
+s-139,painting_renovation,paint_exterior,new_work,outer boundary wall to be whitewashed,
+s-140,painting_renovation,paint_putty;paint_interior,new_work,new house needs putty and primer and inside paint,
+s-141,painting_renovation,paint_exterior,repair,weather coat on the outer wall faded and flaked off,
+s-142,painting_renovation,paint_texture,new_work,one feature wall behind the television,
+s-143,painting_renovation,paint_general,new_work,wooden doors and windows to be given enamel paint,
+s-144,painting_renovation,paint_general,new_work,neighbourhood mosque to be painted before Ramzan,
+s-145,painting_renovation,paint_putty;paint_interior,repair,bathroom ceiling paint is mouldy and coming off,
+s-146,painting_renovation,paint_interior;home_fixtures,new_work,rooms to be painted and then curtain rods put back,two_trades
+s-147,painting_renovation,paint_general;elec_fittings,new_work,house painted first and then new lights fitted,two_trades
+s-148,painting_renovation,paint_putty;paint_interior,new_work,seepage is already cured and only wall finishing remains,negation
+s-149,painting_renovation,paint_putty,new_work,plaster is sound and only putty and primer are needed,negation
+s-150,painting_renovation,paint_texture,repair,office wallpaper is coming off at the joints,
+s-151,ac_appliance_repair,ac_general,repair,split AC runs but does not cool the room,
+s-152,ac_appliance_repair,ac_install,install,new inverter AC to be fitted,
+s-153,ac_appliance_repair,ac_gas,repair,AC gas has leaked out and needs refilling,
+s-154,ac_appliance_repair,ac_general;ac_service,service,AC service before the summer season,
+s-155,ac_appliance_repair,ac_fridge,repair,lower part of the fridge does not cool,
+s-156,ac_appliance_repair,ac_washing,repair,washing machine spinner does not turn,
+s-157,ac_appliance_repair,ac_general,repair,indoor unit of the AC drips water,
+s-158,ac_appliance_repair,ac_install,install,AC to be taken down and fitted in another house,
+s-159,ac_appliance_repair,ac_fridge,repair,shop deep freezer has stopped freezing,
+s-160,ac_appliance_repair,ac_washing,repair,automatic washing machine shakes and shows an error,
+s-161,ac_appliance_repair,,repair,microwave runs but does not heat food,
+s-162,ac_appliance_repair,ac_general,,customer asks for an AC technician and gives no problem,
+s-163,ac_appliance_repair,ac_general;ac_service,service,two ACs need a chemical wash,
+s-164,ac_appliance_repair,ac_general,repair,AC outdoor unit makes a loud noise,
+s-165,ac_appliance_repair,ac_fridge,repair,fridge door rubber is torn and the door stays open,
+s-166,ac_appliance_repair,ac_install,install,three ACs with copper pipes for a new house,
+s-167,ac_appliance_repair,ac_gas;ac_general;ac_service,service,AC needs service with a gas top-up,
+s-168,ac_appliance_repair,ac_washing,repair,washing machine and dryer motor is dead,
+s-169,ac_appliance_repair,,repair,gas stove burners do not light,
+s-170,ac_appliance_repair,ac_general;ac_service,service,AC gives a bad smell and has not been serviced for a year,
+s-171,ac_appliance_repair,ac_fridge,repair,no-frost fridge makes too much ice,
+s-172,ac_appliance_repair,ac_general,repair,AC does not switch on from the remote,
+s-173,ac_appliance_repair,ac_gas,repair,gas leaks at a pipe joint after the AC was moved,
+s-174,ac_appliance_repair,,repair,water dispenser gives neither cold nor hot water,
+s-175,ac_appliance_repair,ac_washing,repair,washing machine leaks water from below,
+s-176,ac_appliance_repair,ac_install;elec_db,install,AC to be fitted and then given a separate breaker,two_trades
+s-177,ac_appliance_repair,ac_general;paint_general,repair,leaking AC to be mended and then the stained wall painted,two_trades
+s-178,ac_appliance_repair,ac_general,repair,AC gas was checked and is fine but its outdoor fan is dead,negation
+s-179,ac_appliance_repair,ac_fridge,repair,socket and electricity are fine but the fridge is dead,negation
+s-180,ac_appliance_repair,,repair,electric oven does not get hot,
+s-181,home_maintenance,home_fixtures,install,curtain rods for three rooms,
+s-182,home_maintenance,home_fixtures,install,floating shelves for the lounge,
+s-183,home_maintenance,home_fixtures,install,wall bracket for a television,
+s-184,home_maintenance,home_general,repair,several small repairs before guests arrive,
+s-185,home_maintenance,home_general,,customer asks for a handyman and does not list the work,
+s-186,home_maintenance,home_fixtures,install,large mirror and picture frames to be hung,
+s-187,home_maintenance,home_fixtures,repair,curtain rod came off the wall with its plugs,
+s-188,home_maintenance,home_fixtures,install,window blinds for an office,
+s-189,home_maintenance,home_general,repair,many different small things are out of order in the house,
+s-190,home_maintenance,home_fixtures,install,clothes drying rack for a balcony,
+s-191,home_maintenance,home_fixtures,install,wall clock and hooks and a key holder to be fixed,
+s-192,home_maintenance,home_general,repair,rented flat needs small fixes before it is handed back,
+s-193,home_maintenance,home_fixtures,install,kitchen wall rack and spice shelf,
+s-194,home_maintenance,home_fixtures,repair,loaded wall shelf has tilted and its screws are loose,
+s-195,home_maintenance,home_fixtures,install,grab bars on the wall for elderly parents,
+s-196,home_maintenance,home_general,install,house to be made safe for a crawling baby,
+s-197,home_maintenance,home_general,service,regular monthly visit to look after small things in a house,
+s-198,home_maintenance,home_fixtures,install,whiteboard and notice board for a tuition centre,
+s-199,home_maintenance,home_fixtures,install,old wall fixtures to be put up again in a new house,
+s-200,home_maintenance,home_general;home_fixtures,install,new house needs drilling and many small fittings,
+s-201,home_maintenance,home_fixtures,install,foldable wall table and shoe rack,
+s-202,home_maintenance,home_fixtures,install,strong ceiling hook for a swing,
+s-203,home_maintenance,home_general,repair,elderly couple needs help with small repairs of many kinds,
+s-204,home_maintenance,home_fixtures,install,goods shelves on the walls of a small shop,
+s-205,home_maintenance,home_general,install,pigeon net for a balcony,
+s-206,home_maintenance,home_general;home_fixtures,repair,small office repairs including tilted shelves and stuck blinds,
+s-207,home_maintenance,home_fixtures;elec_fittings,install,wall shelves to be put up and then a light above them,two_trades
+s-208,home_maintenance,home_fixtures;dom_cleaning,install,curtain rods to be put up and then the house cleaned,two_trades
+s-209,home_maintenance,home_fixtures,install,shelf is ready-made and needs no carpenter but only hanging,negation
+s-210,home_maintenance,home_general,repair,no paint or plaster work but only little repairs,negation
+s-211,domestic_work,dom_general,household_help,daily maid for sweeping and dishes and other chores,
+s-212,domestic_work,dom_cleaning,cleaning,house is full of dust after construction work,
+s-213,domestic_work,dom_cooking,household_help,cook for daily lunch and dinner,
+s-214,domestic_work,dom_laundry,household_help,weekly washing and ironing of family clothes,
+s-215,domestic_work,dom_childcare,household_help,nanny for a toddler while the mother works,
+s-216,domestic_work,dom_eldercare,household_help,day attendant for an elderly father,
+s-217,domestic_work,dom_cooking,household_help,food for guests at a home dinner,
+s-218,domestic_work,dom_cleaning,cleaning,carpets and sofas to be cleaned before Eid,
+s-219,domestic_work,dom_general,household_help,live-in helper for all household chores,
+s-220,domestic_work,dom_eldercare,household_help,patient care at home after an operation,
+s-221,domestic_work,dom_childcare,household_help,help with a newborn baby at night,
+s-222,domestic_work,dom_laundry,household_help,only ironing of clothes,
+s-223,domestic_work,dom_cleaning,cleaning,greasy kitchen needs thorough cleaning,
+s-224,domestic_work,dom_cooking,household_help,cook for bachelors sharing a flat,
+s-225,domestic_work,dom_cleaning;dom_cooking,household_help,one helper for both cleaning and cooking,
+s-226,domestic_work,dom_cleaning,cleaning,bathrooms and floors of a two-storey house cleaned once,
+s-227,domestic_work,dom_general,,customer asks for a house worker and gives no detail,
+s-228,domestic_work,dom_childcare,household_help,two school children to be looked after in afternoons,
+s-229,domestic_work,dom_eldercare,household_help,grandmother alone in the day needs someone with her,
+s-230,domestic_work,dom_cleaning,cleaning,small office needs daily cleaning,
+s-231,domestic_work,dom_laundry,cleaning,quilts and blankets to be washed after winter,
+s-232,domestic_work,dom_cooking,household_help,cook for iftar and sehri in Ramzan,
+s-233,domestic_work,dom_cleaning,cleaning,windows and fans and jalis need cleaning,
+s-234,domestic_work,dom_general,household_help,extra helper in a house during wedding days,
+s-235,domestic_work,dom_eldercare,household_help,wheelchair-bound mother needs an attendant at night,
+s-236,domestic_work,dom_childcare;dom_laundry,household_help,new mother needs help with baby and baby clothes,
+s-237,domestic_work,dom_cleaning;move_shifting,cleaning,new house to be cleaned first and then goods shifted there,two_trades
+s-238,domestic_work,dom_cooking;plumb_fixtures,household_help,cook needed and also later someone for the kitchen tap,two_trades
+s-239,domestic_work,dom_cleaning,cleaning,cleaning only and no cooking,negation
+s-240,domestic_work,dom_eldercare,household_help,old aunt needs company and no medical nursing,negation
+s-241,moving_loading,move_shifting,moving,family shifts its house within the same city,
+s-242,moving_loading,move_shifting,moving,household shifts from one city to another,two_cities
+s-243,moving_loading,move_packing,moving,crockery and kitchen things to be packed safely,
+s-244,moving_loading,move_loading,moving,cement bags and steel to be unloaded from a truck,
+s-245,moving_loading,move_shifting,moving,office shifts to another building on the weekend,
+s-246,moving_loading,move_shifting,moving,student moves out of a hostel with few things,
+s-247,moving_loading,move_loading,moving,fridge and sofa to be carried up without a lift,
+s-248,moving_loading,move_loading,moving,dowry furniture to be loaded and taken from a shop,
+s-249,moving_loading,move_packing;move_shifting,moving,house shift including all packing,
+s-250,moving_loading,move_loading,moving,bricks to be carried to the roof and no mason is needed,negation
+s-251,moving_loading,move_packing,moving,large book collection to be packed in cartons,
+s-252,moving_loading,move_loading;move_shifting,moving,few household items to be loaded and taken to a relative,
+s-253,moving_loading,move_packing;move_shifting,moving,fragile household to be packed and moved to another city,two_cities
+s-254,moving_loading,move_loading;move_shifting,moving,shop stock to be loaded and shifted to a new shop,
+s-255,moving_loading,move_loading,moving,container of goods to be unloaded at a warehouse,
+s-256,moving_loading,move_shifting,moving,elderly parents move from upper to ground portion,
+s-257,moving_loading,move_loading,moving,heavy marble slabs to be taken off a vehicle,
+s-258,moving_loading,move_loading,moving,wheat sacks to be loaded in a village,
+s-259,moving_loading,move_loading,moving,exercise machines to be carried to a basement,
+s-260,moving_loading,move_shifting,moving,room furniture to be shifted out during renovation and brought back,
+s-261,moving_loading,move_packing,moving,belongings to be packed for storage before going abroad,
+s-262,moving_loading,move_shifting;move_loading,moving,government posting means moving house to another city,two_cities
+s-263,moving_loading,move_loading,moving,furniture to be loaded for delivery to another city,two_cities
+s-264,moving_loading,move_packing,moving,hill house to be closed for winter and things packed,
+s-265,moving_loading,move_packing;move_shifting,moving,clinic equipment to be packed and moved carefully,
+s-266,moving_loading,move_loading,moving,old furniture and scrap to be loaded and taken away,
+s-267,moving_loading,move_shifting;elec_fittings,moving,house shifted first and then fans fitted in the new one,two_trades
+s-268,moving_loading,move_shifting;dom_cleaning,moving,goods moved first and then the empty house cleaned,two_trades
+s-269,moving_loading,move_shifting,moving,packing already done and only shifting is needed,negation
+s-270,moving_loading,move_shifting,moving,small load to share a truck between two cities,two_cities
+s-271,none,,repair,car does not start and needs a mechanic,not_our_trade
+s-272,none,,service,motorbike tuning and oil change,not_our_trade
+s-273,none,,repair,mobile phone screen is cracked,not_our_trade
+s-274,none,,repair,laptop is very slow and hangs,not_our_trade
+s-275,none,,,home tutor for maths of a school child,not_our_trade
+s-276,none,,,teacher for Quran lessons at home,not_our_trade
+s-277,none,,,driver for the family car,not_our_trade
+s-278,none,,,driving lessons for a beginner,not_our_trade
+s-279,none,,,gardener for grass and plants,not_our_trade
+s-280,none,,,tailor for Eid suits,not_our_trade
+s-281,none,,,spray against cockroaches and termites,not_our_trade
+s-282,none,,,caterers for a large wedding,not_our_trade
+s-283,none,,,chairs and stage and tent for a function,not_our_trade
+s-284,none,,,photographer and video for a walima,not_our_trade
+s-285,none,,,beautician for mehndi and bridal make-up,not_our_trade
+s-286,none,,,butcher for Eid sacrifice,not_our_trade
+s-287,none,,,van to take children to school,not_our_trade
+s-288,none,,,night guard for a house,not_our_trade
+s-289,none,,,animal doctor for a sick goat or cat,not_our_trade
+s-290,none,,repair,car tyre punctured on the road,not_our_trade
+s-291,none,,,someone to come and look at an unnamed problem,vague
+s-292,none,,,only asks for rates,vague
+s-293,none,,,asks whether the worker is free,vague
+s-294,none,,,wants a reliable person for some work at home,vague
+s-295,none,,,same work as last time,vague
+s-296,none,,,unfinished work left by an earlier worker,vague
+s-297,none,,,day worker for unnamed work at a shop,vague
+s-298,none,,,something in the house broke and is not named,vague
+s-299,none,,,wants an estimate from photos,vague
+s-300,none,,,unnamed work at the mother's house,vague

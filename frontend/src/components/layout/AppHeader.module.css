@@ -1,0 +1,309 @@
+/* Frosted sticky header (backdrop-filter only where supported; a solid surface otherwise). */
+.header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 30;
+  background: var(--color-surface);
+  border-block-end: 1px solid color-mix(in oklch, var(--color-border) 80%, transparent);
+
+  @supports (backdrop-filter: blur(1px)) {
+    background: color-mix(in oklch, var(--color-surface) 78%, transparent);
+    backdrop-filter: blur(16px) saturate(1.5);
+  }
+}
+
+.inner {
+  max-inline-size: var(--content-max);
+  margin-inline: auto;
+  block-size: var(--header-height);
+  padding-inline: var(--gutter);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--touch-target);
+  color: inherit;
+  text-decoration: none;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+
+/* Nothing in the row may shrink. When the row is too long the header collapses in a
+   planned order instead (headerFit.js writes data-fit-* on <header>; the rules are at the end). */
+.inner > *, .end > * { flex-shrink: 0; }
+.header svg { flex-shrink: 0; }
+
+.desktopNav {
+  display: flex;
+  gap: var(--space-1);
+  margin-inline-start: var(--space-4);
+}
+
+.link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--touch-target);
+  padding-inline: var(--space-3);
+  border-radius: var(--radius-md);
+  color: var(--color-text-secondary);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out);
+
+  &:hover {
+    color: var(--color-text);
+    background: var(--color-surface-muted);
+  }
+
+  /* An underline that grows from the start edge for the current page. */
+  &::after {
+    content: '';
+    position: absolute;
+    inset-inline: var(--space-3);
+    inset-block-end: 6px;
+    block-size: 2px;
+    border-radius: 2px;
+    background: var(--color-primary);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--duration-base) var(--ease-out);
+  }
+  :root[dir='rtl'] &::after { transform-origin: right; }
+}
+
+.active,
+.active:hover {
+  color: var(--color-primary-text);
+  &::after { transform: scaleX(1); }
+}
+
+.end {
+  margin-inline-start: auto;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-inline-size: 0;
+}
+
+.account { position: relative; }
+
+.accountButton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: var(--touch-target);
+  padding-inline: var(--space-1) var(--space-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-full);
+  background: none;
+  color: var(--color-text);
+  font-weight: 700;
+
+  &:hover { background: var(--color-surface-muted); }
+}
+
+/* The whole name or none of it (never "Demo Cu…"): when it does not fit, the level hides it. */
+.accountName {
+  white-space: nowrap;
+}
+
+/* Anchored to the END edge of its button (right in English, left in Urdu), at most the window minus
+   8 px on each side; useStayInView moves it back inside if it would still reach past an edge. */
+.accountMenu {
+  position: absolute;
+  z-index: 40;
+  inset-inline-end: 0;
+  inset-block-start: calc(100% + 8px);
+  inline-size: 300px;
+  max-inline-size: calc(100vw - 16px);
+  max-block-size: calc(100dvh - var(--header-height) - 16px);
+  overflow-y: auto;
+  padding: var(--space-2);
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  animation: menu-in var(--duration-base) var(--ease-out);
+}
+
+.signedIn {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr); /* a long email may shrink and end with "…" */
+  gap: 2px;
+  padding: var(--space-2) var(--space-3) var(--space-3);
+  border-block-end: 1px solid var(--color-border);
+  font-size: var(--text-small);
+
+  & > span { color: var(--color-text-secondary); }
+}
+
+/* a long email ends with "…"; the whole address is in its title */
+.email {
+  display: block;
+  min-inline-size: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+  :root[dir='rtl'] & { text-align: right; } /* the address is left-to-right; it lines up with the other lines */
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  inline-size: 100%;
+  min-block-size: var(--touch-target);
+  margin-block-start: var(--space-1);
+  padding-inline: var(--space-3);
+  border: 0;
+  border-radius: var(--radius-md);
+  background: none;
+  font-weight: 700;
+  color: var(--color-text);
+
+  &:hover { background: var(--color-surface-muted); }
+}
+
+.menuToggle { display: none; }
+
+/* Visitors: "More" holds Sound, language and text size when the bar has no room */
+.moreButton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: var(--touch-target);
+  padding-inline: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: var(--text-small);
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+
+  &:hover, &[aria-expanded='true'] { border-color: var(--color-primary); background: var(--color-primary-soft); }
+}
+
+.barTool, .barTheme { display: inline-flex; }
+
+/* A moved control inside a menu: an icon and words, then the control */
+.rowLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  color: var(--color-text);
+  font-weight: 700;
+}
+.menuSection {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3) var(--space-3);
+  border-block-end: 1px solid var(--color-border);
+}
+
+.guest {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.mobileNav {
+  display: grid;
+  padding: var(--space-2) var(--gutter) var(--space-4);
+  border-block-start: 1px solid var(--color-border);
+  background: var(--color-surface);
+  animation: menu-in var(--duration-base) var(--ease-out);
+}
+
+.mobileSignedIn {
+  padding: var(--space-3) var(--space-3) var(--space-1);
+  font-size: var(--text-small);
+  color: var(--color-text-secondary);
+}
+
+.mobileLink {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: 48px;
+  padding-inline: var(--space-3);
+  border: 0;
+  border-radius: var(--radius-md);
+  background: none;
+  color: var(--color-text);
+  font-weight: 700;
+  text-decoration: none;
+  text-align: start;
+
+  &:hover { background: var(--color-surface-muted); color: var(--color-text); }
+  &.active { background: var(--color-primary-soft); }
+}
+
+@keyframes menu-in {
+  from { opacity: 0; transform: translateY(-6px); }
+}
+
+/* The collapse levels (headerFit.js). Before the first measurement nothing is set: the full header. */
+.header[data-fit-hint='off'] .paletteKbd { display: none; }
+.header[data-fit-account-name='off'] .accountName {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.header[data-fit-tools='menu'] .barTool { display: none; }
+.header:not([data-fit-tools='menu']) .moreWrap { display: none; }
+.header[data-fit-theme='menu'] .barTheme { display: none; }
+.header[data-fit-brand='mark'] [data-wordmark] { display: none; }
+.header[data-fit-create='off'] .createAccount { display: none; }
+.header[data-fit-nav='menu'] {
+  & .desktopNav, & .account { display: none; }
+  & .menuToggle { display: inline-grid; }
+}
+.header:not([data-fit-nav='menu']) .mobileNav { display: none; }
+
+/* A setting inside the account menu (text size). */
+.menuRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+/* Search pages and actions (command palette, Ctrl+K). The pill is the wrapper; the button covers all of it
+   (::after), so the hint next to it is clickable too but is not part of the button's name. */
+.palette {
+  position: relative; display: inline-flex; align-items: center; gap: var(--space-2); min-block-size: var(--touch-target); min-inline-size: var(--touch-target); justify-content: center;
+  padding-inline: var(--space-3); border: 1px solid var(--color-border); border-radius: var(--radius-full); background: var(--color-surface); color: var(--color-text-secondary);
+  &:hover { background: var(--color-surface-muted); color: var(--color-text); }
+  &:has(.paletteButton:focus-visible) {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 5px color-mix(in oklch, var(--color-focus-halo) 55%, transparent);
+  }
+}
+.paletteButton {
+  display: inline-grid; place-items: center; padding: 0; border: 0; background: none; color: inherit; cursor: pointer;
+  &::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+  &:focus-visible { outline: none; box-shadow: none; }
+}
+.paletteKbd { display: inline; white-space: nowrap; font-family: var(--font-latin); font-size: var(--text-caption); font-weight: 700; padding: 1px 6px; border-radius: 6px; background: var(--color-surface-muted); }
+/* the Ctrl K hint only where there is room for it (data-fit-hint, above); search itself from 640 px */
+@media (max-width: 639px) { .palette { display: none; } }

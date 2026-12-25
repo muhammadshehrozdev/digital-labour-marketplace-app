@@ -1,0 +1,43 @@
+.wrap {
+  display: block;
+}
+
+/* Every line fills the full width and starts at its own script's start edge (English and
+   Roman Urdu on the left, Urdu on the right), so letters are added without moving earlier ones. */
+.stage {
+  display: grid;
+  & > * {
+    grid-area: 1 / 1;
+    text-align: start;
+  }
+}
+
+.ghost {
+  visibility: hidden;
+}
+
+.line {
+  display: block;
+  line-height: var(--leading-tight);
+
+  &[lang='ur'] {
+    font-family: var(--font-urdu);
+    line-height: 1.7;
+    font-size: 0.7em;
+  }
+}
+
+.caret {
+  display: inline-block;
+  inline-size: 0.08em;
+  block-size: 0.9em;
+  margin-inline-start: 0.06em;
+  vertical-align: -0.08em;
+  background: var(--color-dark-accent);
+  border-radius: 2px;
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}

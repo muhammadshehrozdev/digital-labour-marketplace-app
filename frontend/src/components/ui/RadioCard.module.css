@@ -1,0 +1,59 @@
+.group { border: 0; padding: 0; min-inline-size: 0; display: grid; gap: var(--space-3); }
+.legend { font-weight: 700; margin-block-end: var(--space-3); padding: 0; }
+.grid { display: grid; gap: var(--space-3); }
+@media (min-width: 480px) { .two { grid-template-columns: 1fr 1fr; } }
+.card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  min-block-size: 76px;
+  padding: var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-input);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: border-color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out), transform var(--duration-base) var(--ease-out), box-shadow var(--duration-base) var(--ease-out);
+
+  &:hover { border-color: var(--color-primary); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+}
+/* Cards with an illustration (Create account): picture on top. */
+.card:has(.art) { flex-direction: column; }
+.checked {
+  border: 2px solid var(--color-primary);
+  background: var(--color-primary-soft);
+  padding: calc(var(--space-4) - 1px);
+  box-shadow: 0 8px 22px -12px var(--glow);
+}
+.disabled { opacity: 0.6; cursor: not-allowed; &:hover { transform: none; box-shadow: none; } }
+.input { position: absolute; opacity: 0; inline-size: 1px; block-size: 1px; }
+.card:has(.input:focus-visible) { outline: 2px solid var(--color-focus); outline-offset: 2px; box-shadow: 0 0 0 5px color-mix(in oklch, var(--color-focus-halo) 55%, transparent); }
+.icon { display: grid; place-items: center; inline-size: 44px; block-size: 44px; flex: none; border-radius: var(--radius-md); background: var(--color-primary-soft-strong); color: var(--color-primary-text); }
+.art { display: block; transition: transform var(--duration-base) var(--ease-spring); }
+.card:hover .art, .checked .art { transform: rotate(-3deg) scale(1.05); }
+.text { display: grid; gap: var(--space-1); flex: 1; min-inline-size: 0; }
+.title { font-weight: 700; }
+.description { font-size: var(--text-small); line-height: var(--leading-small); color: var(--color-text-secondary); }
+.dot {
+  inline-size: 20px; block-size: 20px; flex: none; border-radius: var(--radius-full);
+  border: 2px solid var(--color-border-input); background: var(--color-surface); margin-block-start: 2px;
+  transition: border-width var(--duration-fast) var(--ease-out);
+}
+.card:has(.art) .dot { position: absolute; inset-block-start: var(--space-4); inset-inline-end: var(--space-4); }
+.checked .dot { border: 6px solid var(--color-primary); }
+.error { color: var(--color-danger); font-size: var(--text-small); font-weight: 600; }
+:root[lang='ur'] :is(.description, .title) { line-height: 2; }
+
+/* A 🔊 next to the card (bottom corner); the card leaves room for it */
+.option { position: relative; display: grid; }
+.listenSpot { position: absolute; inset-block-end: var(--space-2); inset-inline-end: var(--space-2); }
+.withListen { padding-block-end: 60px; }
+.checked.withListen { padding-block-end: 59px; }
+.note { margin: 0; font-size: var(--text-small); color: var(--color-text-secondary); }
+/* tiles: picture choices (trade, availability), two per row on a phone */
+.tiles { grid-template-columns: repeat(auto-fill, minmax(min(100%, 128px), 1fr)); }
+.tile { flex-direction: column; align-items: center; text-align: center; gap: var(--space-2); min-block-size: 0; }
+.tile .text { justify-items: center; }
+.tile .title { font-size: var(--text-small); line-height: var(--leading-small); }
+.tile .dot { position: absolute; inset-block-start: var(--space-2); inset-inline-end: var(--space-2); margin: 0; }
+.tile .icon { inline-size: 56px; block-size: 56px; }

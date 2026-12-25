@@ -1,0 +1,218 @@
+{
+  "synthetic": true,
+  "benchmark": true,
+  "warning": "SYNTHETIC BENCHMARK, development file only: these counts choose δ of the reject option (Protocol changes 7 c); they are not results.",
+  "protocol": "Protocol changes 7 c",
+  "date": "2026-12-04T03:57:08.522Z",
+  "gitCommit": "3688f5db40331baf8847a7bb5b4f0b5509b64900",
+  "gitDirty": true,
+  "dataset": {
+    "file": "dev.benchmark.csv",
+    "sha256": "0cfb41f3bc7a05f1a36dcccc1b5a39dd7162073e932b9d6ee44b049842e65450",
+    "items": 480,
+    "itemsNone": 48,
+    "situations": 120
+  },
+  "fillerWords": {
+    "version": "2026-12-04-v1",
+    "words": 190
+  },
+  "grid": [
+    1,
+    1.5,
+    2,
+    2.5,
+    3
+  ],
+  "params": {
+    "alpha": 0.5,
+    "ngram": 2,
+    "minDf": 2
+  },
+  "folds": 5,
+  "seed": 20261124,
+  "rule": {
+    "maxNoneShare": 0.1,
+    "fallback": 3,
+    "text": "the smallest δ for which hybrid_gated suggests a trade for at most 10% of the development \"none\" items; if none qualifies, 3.0"
+  },
+  "items": 480,
+  "noneItems": 48,
+  "rulesTradeOnNone": 1,
+  "hybrid": {
+    "suggestionsOnNone": 38,
+    "correctTrade": 289,
+    "wrongTrade": 128,
+    "noTradeOnTradeItems": 15,
+    "classifier": {
+      "items": 228,
+      "onNone": 37,
+      "correct": 70,
+      "wrong": 96
+    }
+  },
+  "rows": [
+    {
+      "delta": 1,
+      "suggestionsOnNone": 24,
+      "correctTrade": 284,
+      "wrongTrade": 114,
+      "noTradeOnTradeItems": 34,
+      "classifier": {
+        "items": 228,
+        "onNone": 23,
+        "correct": 65,
+        "wrong": 82
+      }
+    },
+    {
+      "delta": 1.5,
+      "suggestionsOnNone": 16,
+      "correctTrade": 279,
+      "wrongTrade": 84,
+      "noTradeOnTradeItems": 69,
+      "classifier": {
+        "items": 228,
+        "onNone": 15,
+        "correct": 60,
+        "wrong": 52
+      }
+    },
+    {
+      "delta": 2,
+      "suggestionsOnNone": 3,
+      "correctTrade": 258,
+      "wrongTrade": 46,
+      "noTradeOnTradeItems": 128,
+      "classifier": {
+        "items": 228,
+        "onNone": 2,
+        "correct": 39,
+        "wrong": 14
+      }
+    },
+    {
+      "delta": 2.5,
+      "suggestionsOnNone": 1,
+      "correctTrade": 224,
+      "wrongTrade": 37,
+      "noTradeOnTradeItems": 171,
+      "classifier": {
+        "items": 228,
+        "onNone": 0,
+        "correct": 5,
+        "wrong": 5
+      }
+    },
+    {
+      "delta": 3,
+      "suggestionsOnNone": 1,
+      "correctTrade": 219,
+      "wrongTrade": 32,
+      "noTradeOnTradeItems": 181,
+      "classifier": {
+        "items": 228,
+        "onNone": 0,
+        "correct": 0,
+        "wrong": 0
+      }
+    }
+  ],
+  "chosen": {
+    "delta": 2,
+    "qualifying": [
+      2,
+      2.5,
+      3
+    ],
+    "reason": "the smallest δ with trades on at most 10% of the 48 \"none\" items (3 = 6.3%)"
+  },
+  "note": "re-run at a clean commit: the first run of the day was made before chooseGate.js was committed (same code, same file)",
+  "history": [
+    {
+      "date": "2026-12-04T03:56:24.373Z",
+      "gitCommit": "68a6e928fcf8809042792d552836ef088fc563a8",
+      "gitDirty": true,
+      "fillerWords": {
+        "version": "2026-12-04-v1",
+        "words": 190
+      },
+      "chosen": {
+        "delta": 2,
+        "qualifying": [
+          2,
+          2.5,
+          3
+        ],
+        "reason": "the smallest δ with trades on at most 10% of the 48 \"none\" items (3 = 6.3%)"
+      },
+      "rows": [
+        {
+          "delta": 1,
+          "suggestionsOnNone": 24,
+          "correctTrade": 284,
+          "wrongTrade": 114,
+          "noTradeOnTradeItems": 34,
+          "classifier": {
+            "items": 228,
+            "onNone": 23,
+            "correct": 65,
+            "wrong": 82
+          }
+        },
+        {
+          "delta": 1.5,
+          "suggestionsOnNone": 16,
+          "correctTrade": 279,
+          "wrongTrade": 84,
+          "noTradeOnTradeItems": 69,
+          "classifier": {
+            "items": 228,
+            "onNone": 15,
+            "correct": 60,
+            "wrong": 52
+          }
+        },
+        {
+          "delta": 2,
+          "suggestionsOnNone": 3,
+          "correctTrade": 258,
+          "wrongTrade": 46,
+          "noTradeOnTradeItems": 128,
+          "classifier": {
+            "items": 228,
+            "onNone": 2,
+            "correct": 39,
+            "wrong": 14
+          }
+        },
+        {
+          "delta": 2.5,
+          "suggestionsOnNone": 1,
+          "correctTrade": 224,
+          "wrongTrade": 37,
+          "noTradeOnTradeItems": 171,
+          "classifier": {
+            "items": 228,
+            "onNone": 0,
+            "correct": 5,
+            "wrong": 5
+          }
+        },
+        {
+          "delta": 3,
+          "suggestionsOnNone": 1,
+          "correctTrade": 219,
+          "wrongTrade": 32,
+          "noTradeOnTradeItems": 181,
+          "classifier": {
+            "items": 228,
+            "onNone": 0,
+            "correct": 0,
+            "wrong": 0
+          }
+        }
+      ]
+    }
+  ]
+}

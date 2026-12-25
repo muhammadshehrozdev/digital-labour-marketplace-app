@@ -1,0 +1,11 @@
+{
+  "note": "Hashes of the outputs on the 480 development texts of the synthetic benchmark (ids from results/BENCHMARK-split-2026-12-03-f3329b16.json), computed BEFORE the gate code was written, with the live model. tests/unit/jobGate.test.js recomputes them: without minEvidence nothing may change.",
+  "computedAt": "7183c82",
+  "model": "a6f9922d0660",
+  "items": 480,
+  "now": "2026-11-24T05:00:00.000Z",
+  "predictDetailed": "5b4b9105490b9afd45380df0addcb535df9b2ab266fe11ebe231b9aba1bb6ace",
+  "predict": "898005fb5ad3b693b9828f19d9cd3491d4580304705ba13e1630e74f40cb5ac2",
+  "nb": "3dba438b04ee808eac3e247f67cc6d4951ac741fb2cb6b00e63ab57552bc1a31",
+  "hybrid": "804bd63a8f2c62433eec2c1bb86587ce143f2df6d80d74134dbdcd0eb9a01013"
+}

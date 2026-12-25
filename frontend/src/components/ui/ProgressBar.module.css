@@ -1,0 +1,4 @@
+.wrap { display: grid; gap: var(--space-1); }
+.top { display: flex; justify-content: space-between; font-size: var(--text-small); color: var(--color-text-secondary); }
+.track { block-size: 8px; border-radius: var(--radius-full); background: var(--color-surface-muted); overflow: hidden; }
+.bar { block-size: 100%; background: var(--gradient-primary); border-radius: inherit; transition: inline-size var(--duration-slow) var(--ease-out); }

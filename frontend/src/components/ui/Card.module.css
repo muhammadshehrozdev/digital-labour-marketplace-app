@@ -1,0 +1,16 @@
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  min-inline-size: 0;
+  transition: box-shadow var(--duration-base) var(--ease-out), border-color var(--duration-base) var(--ease-out);
+}
+.none { padding: 0; }
+.sm { padding: var(--space-4); }
+.md { padding: var(--space-5); }
+.lg { padding: var(--space-6); }
+@media (min-width: 768px) {
+  .md { padding: var(--space-6); }
+  .lg { padding: var(--space-8); }
+}

@@ -1,0 +1,27 @@
+# Packages and builds
+node_modules/
+dist/
+
+# Settings and secrets: never commit
+.env
+.env.*
+!.env.example
+
+# Local data: MongoDB files, test output, coverage
+.local/
+
+# Logs
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Evaluation files made on this computer
+backend/evaluation/job-analysis/data/
+backend/evaluation/job-analysis/results/SYNTHETIC-*
+backend/evaluation/skill-extraction/results/
+backend/evaluation/reputation/results/
+backend/evaluation/price-range/results/

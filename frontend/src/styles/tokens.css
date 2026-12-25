@@ -1,0 +1,103 @@
+/* Design tokens v2: type, space, shape, depth,
+   motion, layout. Colours live in themes.css (three themes, one selected on <html data-theme>). */
+:root {
+  /* Typography. Display = headings (Bricolage Grotesque), sans = everything else (Manrope).
+     Urdu uses Noto Nastaliq Urdu (loaded only when Urdu is chosen) with line height 2. */
+  --font-latin: 'Manrope Variable', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-sans: var(--font-latin);
+  --font-display: 'Bricolage Grotesque Variable', var(--font-latin);
+  /* Nastaliq covers only Urdu letters (unicode-range), so Latin letters and digits inside Urdu
+     text fall through to Manrope; the local Arabic fonts are used only while Nastaliq loads. */
+  --font-urdu: 'Noto Nastaliq Urdu', 'Manrope Variable', 'Nastaliq Fallback', 'Noto Naskh Arabic', 'Jameel Noori Nastaleeq', serif;
+
+  /* Fluid sizes: grow smoothly between phone (360 px) and desktop (1280 px). */
+  --text-hero: clamp(2.5rem, 1.6rem + 4.2vw, 4.75rem);
+  --text-display: clamp(2.125rem, 1.6rem + 2.4vw, 3.5rem);
+  --text-h1: clamp(1.75rem, 1.45rem + 1.4vw, 2.5rem);
+  --text-h2: clamp(1.375rem, 1.22rem + 0.75vw, 1.875rem);
+  --text-h3: 1.25rem;
+  --text-lead: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --text-caption: 0.8125rem;
+  --leading-tight: 1.1;
+  --leading-heading: 1.2;
+  --leading-body: 1.55;
+  --leading-urdu: 2;
+  --leading-h1: 1.2; --leading-h2: 1.3; --leading-h3: 1.35; --leading-small: 1.45; --leading-caption: 1.35;
+
+  /* Space (4 px grid) and fluid section spacing. */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 20px;
+  --space-6: 24px; --space-8: 32px; --space-10: 40px; --space-12: 48px; --space-16: 64px; --space-20: 80px;
+  --space-section: clamp(3.5rem, 2rem + 6vw, 7rem);
+  --gutter: clamp(16px, 4vw, 32px);
+
+  /* Shape */
+  --radius-sm: 8px; --radius-md: 12px; --radius-lg: 16px; --radius-xl: 24px; --radius-2xl: 32px; --radius-full: 999px;
+
+  /* Depth: shadows tinted with the theme's text colour, so they match every theme. */
+  --shadow-color: var(--color-text);
+  --shadow-xs: 0 1px 2px color-mix(in oklch, var(--shadow-color) 6%, transparent);
+  --shadow-sm: 0 1px 2px color-mix(in oklch, var(--shadow-color) 6%, transparent), 0 2px 6px color-mix(in oklch, var(--shadow-color) 6%, transparent);
+  --shadow-md: 0 2px 4px color-mix(in oklch, var(--shadow-color) 5%, transparent), 0 8px 24px color-mix(in oklch, var(--shadow-color) 9%, transparent);
+  --shadow-lg: 0 4px 10px color-mix(in oklch, var(--shadow-color) 6%, transparent), 0 20px 48px color-mix(in oklch, var(--shadow-color) 14%, transparent);
+  --shadow-glow: 0 10px 30px -6px var(--glow), 0 0 0 1px color-mix(in oklch, var(--color-primary) 18%, transparent);
+
+  /* Motion (every animation stops with prefers-reduced-motion, see base.css). */
+  --duration-fast: 150ms; --duration-base: 220ms; --duration-slow: 420ms; --duration-reveal: 700ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Texture: a tiny grain drawn by an SVG filter (no image file). Used with a low opacity on
+     dark surfaces so gradients do not band. */
+  --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+
+  /* Layout */
+  --content-max: 1200px;
+  --header-height: 68px;
+  --touch-target: 44px;
+}
+
+/* Dark mode depth: black shadows are hard to see on dark surfaces, so they are stronger and every
+   raised surface also gets a hairline of light on its top edge. */
+:root[data-mode='dark'] {
+  --shadow-color: oklch(0 0 0);
+  --shadow-xs: 0 1px 2px oklch(0 0 0 / 0.35);
+  --shadow-sm: 0 1px 2px oklch(0 0 0 / 0.4), 0 2px 8px oklch(0 0 0 / 0.28), inset 0 1px 0 oklch(1 0 0 / 0.04);
+  --shadow-md: 0 2px 4px oklch(0 0 0 / 0.4), 0 10px 28px oklch(0 0 0 / 0.38), inset 0 1px 0 oklch(1 0 0 / 0.05);
+  --shadow-lg: 0 4px 12px oklch(0 0 0 / 0.45), 0 24px 56px oklch(0 0 0 / 0.5), inset 0 1px 0 oklch(1 0 0 / 0.06);
+  --shadow-glow: 0 10px 34px -8px var(--glow), 0 0 0 1px color-mix(in oklch, var(--color-primary) 30%, transparent);
+}
+
+/* Urdu (exactly "ur", never Roman Urdu "ur-Latn"): every text and heading uses the Urdu stack. */
+:root[lang='ur'] {
+  --font-sans: var(--font-urdu);
+  --font-display: var(--font-urdu);
+}
+
+/* Animatable custom properties (@property): the progress ring and the gradient border can
+   transition smoothly because the browser knows their type. */
+@property --ring-value {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --border-angle {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+
+/* Urdu fallback while Noto Nastaliq Urdu loads (Urdu only). Noto Naskh Arabic is the standard
+   Urdu font on Android. size-adjust 101.7% = measured in Chromium: the same Urdu sentence is 101.7%
+   as wide in Nastaliq as in Naskh. Latin text uses Manrope and
+   Bricolage with font-display: swap; no metric overrides are set for them, because their usual
+   fallback (Arial on Windows) is not available here to measure. The e2e test measures the real
+   layout shift instead (CLS < 0.1; measured below 0.002 in all three languages). */
+@font-face {
+  font-family: 'Nastaliq Fallback';
+  src: local('Noto Naskh Arabic Regular'), local('NotoNaskhArabic-Regular'), local('Noto Naskh Arabic');
+  size-adjust: 101.7%;
+}
