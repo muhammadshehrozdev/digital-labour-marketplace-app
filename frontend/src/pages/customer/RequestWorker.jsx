@@ -26,6 +26,7 @@ import PriceInfoCard from '../../features/wage/PriceInfoCard';
 import ProtectionCard from '../../features/wage/ProtectionCard';
 import wageStyles from '../../features/wage/Wage.module.css';
 import RequestWithJob from '../../features/jobs/RequestWithJob';
+import OfferReadBack from '../../features/record/OfferReadBack';
 
 // Module 6: /workers/:workerId/request?job=<id> sends the worker the customer's job request
 // (features/jobs/RequestWithJob.jsx). Without ?job it is the plain request page (RequestWorkerPlain).
@@ -175,6 +176,8 @@ function RequestWorkerPlain() {
         <TextField label={t('booking.request.city')} maxLength={50} value={city} onChange={(e) => set({ city: e.target.value })} error={errors.city} icon={MapPin} assist="request.city" urdu required />
         <TextField label={t('booking.request.area')} hint={t('booking.request.areaHint')} maxLength={80} value={form.area} onChange={(e) => set({ area: e.target.value })} error={errors.area} assist="request.area" urdu required />
         <TextArea label={t('booking.request.description')} hint={t('booking.request.descriptionHint')} maxLength={500} value={form.description} onChange={(e) => set({ description: e.target.value })} error={errors.description} assist="request.description" urdu />
+        {/* Module 8: with an offer, sending means yes: everything once more, with one 🔊 */}
+        <OfferReadBack offer={offerBody} facts={{ skillId: chosenSkill?.skillId, skillName: chosenSkill?.name, category: chosenSkill?.category ?? w.category, preferredDate, timeSlot: form.timeSlot, area: form.area, city }} />
         <p className={styles.notice}>{t('booking.request.phoneNote')}</p>
         {error && <Alert tone="danger">{te(error)}</Alert>}
         <div className={styles.actions}>

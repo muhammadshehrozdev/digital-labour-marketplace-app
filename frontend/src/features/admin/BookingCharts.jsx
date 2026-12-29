@@ -2,7 +2,7 @@
 // against jobs cancelled by the worker or missed, per week. Real counts only (GET /api/admin/stats/bookings);
 // every chart has a table view and an empty state. Uses the project's validated two-colour palette.
 import { Link } from 'react-router-dom';
-import { ArrowRight, Flag, Gavel, MessagesSquare } from 'lucide-react';
+import { ArrowRight, Flag, Gavel, MessagesSquare, ShieldAlert } from 'lucide-react';
 import { BarList, ColumnChart } from '../../components/charts';
 import { Skeleton } from '../../components/ui';
 import BookingStatusChip from '../booking/BookingStatusChip';
@@ -37,6 +37,8 @@ export default function BookingCharts({ days }) {
   return (
     <>
       <div className={styles.queues}>
+        {/* Module 10: reports about safety that nobody has read */}
+        <Queue icon={ShieldAlert} label={t('visits.admin.nav')} value={data.queues.openSafetyReports ?? 0} to="/admin/safety" />
         <Queue icon={Gavel} label={t('adminm4.dash.disputes')} value={data.queues.openDisputes} to="/admin/disputes" />
         <Queue icon={Flag} label={t('adminm4.dash.flags')} value={data.queues.openFlags} to="/admin/flags" />
         <Queue icon={MessagesSquare} label={t('adminm4.dash.reported')} value={data.queues.reportedReviews} to="/admin/reviews?reported=true" />

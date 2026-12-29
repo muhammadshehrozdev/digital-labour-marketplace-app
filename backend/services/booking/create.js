@@ -4,7 +4,7 @@
 //                             skill is in the job's trade), the date is allowed, not the same person, the customer's
 //                             open / pair / day limits
 //   2. createBookingRecord    writes the booking (an optional offer creates price terms version 1)
-//   3. afterBookingRequest    the terms.proposed audit entry (only with an offer) and the booking_requested notification
+//   3. afterBookingRequest    the seal of the offer (Module 8), the terms.proposed audit entry (only with an offer) and the booking_requested notification
 import Booking from '../../models/Booking.js';
 import User from '../../models/User.js';
 import WorkerProfile from '../../models/WorkerProfile.js';
@@ -13,6 +13,7 @@ import { BOOKING_RULES as RULES, OPEN_STATUSES } from '../../config/bookingRules
 import { regionOf } from '../../config/regions.js';
 import { notify } from '../notifications.js';
 import { writeAudit } from '../audit.js';
+import { sealStep } from '../record/record.js';
 import { isAllowedDate, scheduledStartFor, addHours } from './schedule.js';
 import { normalizePhone } from './contactInfo.js';
 import { nextBookingCode, trusted } from './lifecycle.js';
@@ -83,6 +84,7 @@ export async function createBookingRecord(customer, { profile, skill }, fields, 
 
 export async function afterBookingRequest(customer, { booking, offer }) {
   if (offer) {
+    await sealStep(booking.toObject(), ['offer:1'], booking.terms.proposedAt); // Module 8
     await writeAudit({
       actor: customer._id, actorRole: 'customer', action: 'terms.proposed', targetType: 'Booking', targetId: booking._id, toState: 'proposed',
       reason: `Price offer with the request ${booking.code}`, details: { code: booking.code, version: 1, amount: offer.amount, unit: offer.unit, total: offer.total },

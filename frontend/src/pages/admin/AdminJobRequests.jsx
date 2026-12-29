@@ -15,6 +15,7 @@ import BookingStatusChip from '../../features/booking/BookingStatusChip';
 import { dayWords } from '../../features/booking/bookingText';
 import JobStateChip from '../../features/jobs/JobStateChip';
 import JobSummary from '../../features/jobs/JobSummary';
+import MatchingNumbers from '../../features/jobs/MatchingNumbers';
 import UnderstoodTable from '../../features/jobs/UnderstoodTable';
 import { JOB_STATES, methodLine, tryRows } from '../../features/jobs/jobText';
 import { useJobOptions } from '../../features/jobs/useJobOptions';
@@ -61,6 +62,8 @@ function JobDrawer({ id, onClose }) {
               ))}
             </ul>
           )}
+          {/* Module 7: the numbers behind "Best match", for admins only */}
+          <MatchingNumbers jobId={job._id} />
         </div>
       )}
     </Drawer>

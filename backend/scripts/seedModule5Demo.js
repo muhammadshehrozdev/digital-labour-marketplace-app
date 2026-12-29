@@ -173,10 +173,11 @@ async function seed(uri) {
     //    proposes 2,400 with the materials included, waiting for the customer)
     const active = await Booking.findOne({ customer: demoCustomer._id, workerUser: plumberUser._id, status: 'accepted' }).lean();
     if (active) {
-      const at = new Date(new Date(active.acceptedAt).getTime() + HOUR);
+      // accepted one hour ago: agreed 20 minutes later, changed 20 minutes after that (never a time in the future)
+      const at = new Date(new Date(active.acceptedAt).getTime() + HOUR / 3);
       const money = agreedTerms({ amount: 2000, unit: 'job', duration: 'few_hours', materials: 'customer_buys', advance: 0, paymentTiming: 'after_work', paymentMethod: 'cash', visitCharge: 'included' }, at);
       const change = termsFields({ amount: 2400, unit: 'job', duration: 'few_hours', materials: 'included_in_price', advance: 0, paymentTiming: 'after_work', paymentMethod: 'cash', visitCharge: 'included', note: '[Demo] The new pipe and fittings are included.' });
-      const proposedAt = new Date(at.getTime() + HOUR);
+      const proposedAt = new Date(at.getTime() + HOUR / 3);
       const terms = { ...money.terms, ...change, status: 'proposed', version: 2, proposedBy: 'worker', proposedAt, agreed: money.terms.agreed };
       await setMoney(active, { terms, termsHistory: [...money.termsHistory, { version: 2, by: 'worker', action: 'proposed', at: proposedAt, snapshot: snapshotOf(change) }] });
       await notify(demoCustomer._id, 'terms_proposed', bookingParams(active, { amount: 2400, unit: 'job' }));

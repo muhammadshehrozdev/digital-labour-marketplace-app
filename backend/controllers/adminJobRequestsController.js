@@ -9,6 +9,7 @@ import { ACTIVE_JOB_STATES } from '../config/jobRules.js';
 import { stateOf, statesFor } from '../services/jobs/load.js';
 import { adminJobListView, adminJobView, jobBookingView } from '../services/jobs/views.js';
 import { keptStats } from '../services/jobs/stats.js';
+import { matchingForAdmin } from '../services/matching/matchWorkers.js';
 import { peopleFor } from './bookingsController.js';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -68,4 +69,13 @@ export const getJobForAdmin = async (req, res) => {
   const people = await peopleFor(bookings);
   res.set('Cache-Control', 'no-store');
   res.json({ job: adminJobView(job, { state, customerName: names.get(String(job.customer)), bookings: bookings.map((b) => jobBookingView(b, people(b))) }) });
+};
+
+// GET /api/admin/job-requests/:id/matching?method=live|formula|trained — the numbers behind "Best match" (Module 7).
+// Read-only, for any job state. The budget and the job's text are not even read.
+export const getJobMatchingForAdmin = async (req, res) => {
+  const job = await JobRequest.findById(req.validated.params.id).select('-budget -description -analysis').lean();
+  if (!job) throw httpError(404, 'JOB_NOT_FOUND');
+  res.set('Cache-Control', 'no-store');
+  res.json(await matchingForAdmin(job, req.validated.query.method));
 };

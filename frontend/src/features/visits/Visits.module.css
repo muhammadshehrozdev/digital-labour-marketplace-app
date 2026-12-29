@@ -1,0 +1,55 @@
+/* Module 10: arrival, code, safety and emergency. 360, 768 and 1280 px; logical properties for right-to-left; colours only from the theme tokens. */
+.page { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); padding-block-end: var(--space-16); }
+.page > a:first-child { justify-self: start; }
+.flow { display: grid; gap: var(--space-5); max-inline-size: 46rem; min-inline-size: 0; }
+.section { display: grid; gap: var(--space-4); padding: var(--space-5); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-xl); min-inline-size: 0; }
+@media (max-width: 30rem) { .section { padding: var(--space-4); } }
+.mustAct { border-color: var(--color-warning); border-width: 2px; }
+.stop { border: 3px solid var(--color-danger); background: var(--color-danger-soft); }
+.stop .title { color: var(--color-danger); }
+.title { display: flex; align-items: center; gap: var(--space-2); margin: 0; font-size: var(--text-h3); line-height: var(--leading-h3); overflow-wrap: anywhere; }
+.title svg { flex: none; }
+.title:focus { outline: none; }
+.muted { margin: 0; font-size: var(--text-small); color: var(--color-text-secondary); overflow-wrap: anywhere; }
+.plain { margin: 0; overflow-wrap: anywhere; }
+.strong { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
+.notice, .urgent { display: flex; align-items: flex-start; gap: var(--space-2); margin: 0; padding: var(--space-3); border-radius: var(--radius-md); background: var(--color-surface-subtle); overflow-wrap: anywhere; }
+.urgent { background: var(--color-warning-soft); color: var(--color-text); font-weight: 600; }
+.notice svg, .urgent svg { flex: none; margin-block-start: 3px; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; }
+/* a whole sentence can stand on a button, so its words may go to a second line */
+.actions button, .actions a, .pair button { max-inline-size: 100%; white-space: normal; text-align: start; }
+.actions svg, .pair svg { flex: none; }
+/* two answers of the same size */
+.pair { display: grid; gap: var(--space-3); }
+.pair button { inline-size: 100%; min-block-size: 4rem; justify-content: center; text-align: center; }
+@media (min-width: 480px) { .pair { grid-template-columns: 1fr 1fr; } }
+.code { margin: 0; font-size: clamp(3rem, 18vw, 4.5rem); line-height: 1.1; font-weight: 800; letter-spacing: 0.18em; font-variant-numeric: tabular-nums; text-align: center; color: var(--color-primary-text); }
+.codeField input { font-size: 2rem; min-block-size: 4rem; letter-spacing: 0.3em; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; }
+.bigLine { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); align-items: center; gap: var(--space-4); margin: 0; font-size: var(--text-h3); line-height: var(--leading-h3); font-weight: 700; overflow-wrap: anywhere; }
+.bigIcon { display: grid; place-items: center; inline-size: 3.5rem; block-size: 3.5rem; border-radius: var(--radius-full); background: var(--color-surface-subtle); color: var(--color-primary-text); }
+.good .bigIcon { background: var(--color-success-soft); color: var(--color-success); }
+.days, .list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+.day { display: grid; gap: var(--space-1); padding: var(--space-3); border: 1px solid var(--color-border); border-radius: var(--radius-lg); min-inline-size: 0; }
+.dayTitle { margin: 0; font-size: var(--text-body); line-height: var(--leading-body); }
+.facts { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4); margin: 0; }
+.proof { display: flex; align-items: flex-start; gap: var(--space-2); margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.proof svg { flex: none; margin-block-start: 3px; }
+.calls { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+.call {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: var(--space-1) var(--space-3); min-block-size: 6rem; padding: var(--space-4);
+  border-radius: var(--radius-xl); background: var(--color-danger); color: var(--color-on-primary); text-decoration: none; font-weight: 700;
+}
+.call:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.number { justify-self: start; font-size: 2.25rem; line-height: 1; font-weight: 800; }
+.callWhat { overflow-wrap: anywhere; }
+.cards { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.cards > li { align-content: start; }
+.important { display: inline-flex; align-items: center; gap: var(--space-1); margin: 0; font-size: var(--text-small); font-weight: 700; color: var(--color-danger); }
+.link { display: inline-flex; align-items: center; gap: var(--space-2); min-block-size: var(--touch-target); font-weight: 700; color: var(--color-primary-text); overflow-wrap: anywhere; }
+.link:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; border-radius: var(--radius-sm); }
+.words { margin: 0; padding: var(--space-3); border-radius: var(--radius-md); background: var(--color-surface-subtle); white-space: pre-wrap; overflow-wrap: anywhere; }
+.whatsapp { display: inline-flex; align-items: center; gap: var(--space-2); min-block-size: var(--touch-target); padding: var(--space-2) var(--space-4); border-radius: var(--radius-lg); font-weight: 700; text-decoration: none; border: 2px solid var(--color-success); color: var(--color-success); background: var(--color-surface); }
+.whatsapp:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.notices { display: grid; gap: var(--space-3); margin-block-end: var(--space-4); }
+.placeBox { display: grid; gap: var(--space-3); padding: var(--space-4); border: 1px dashed var(--color-border); border-radius: var(--radius-lg); min-inline-size: 0; }

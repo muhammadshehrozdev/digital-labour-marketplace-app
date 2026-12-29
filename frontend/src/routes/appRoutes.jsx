@@ -14,6 +14,8 @@ import NotFound from '../pages/public/NotFound';
 import Onboarding from '../pages/onboarding/Onboarding';
 import WorkerDashboard from '../pages/worker/WorkerDashboard';
 import WorkerProfileView from '../pages/worker/WorkerProfileView';
+import Arrive from '../pages/visits/Arrive';
+import Emergency from '../pages/public/Emergency';
 import FindWorkers from '../pages/customer/FindWorkers';
 import WorkerPublicProfile from '../pages/customer/WorkerPublicProfile';
 
@@ -47,8 +49,21 @@ const AdminFlags = lazyPage(() => import('../pages/admin/AdminFlags'));
 const MyEarnings = lazyPage(() => import('../pages/worker/MyEarnings'));
 const PriceInfo = lazyPage(() => import('../pages/wage/PriceInfo'));
 const PaymentRecord = lazyPage(() => import('../pages/wage/PaymentRecord'));
+// Module 8: the work record and the public receipt check
+const WorkRecord = lazyPage(() => import('../pages/record/WorkRecord'));
+const CheckReceipt = lazyPage(() => import('../pages/public/CheckReceipt'));
+const AdminRecords = lazyPage(() => import('../pages/admin/AdminRecords'));
 const AdminPriceGuide = lazyPage(() => import('../pages/admin/AdminPriceGuide'));
 const AdminPayments = lazyPage(() => import('../pages/admin/AdminPayments'));
+// Module 9: cases
+const ReportProblem = lazyPage(() => import('../pages/cases/ReportProblem'));
+const CasePage = lazyPage(() => import('../pages/cases/CasePage'));
+const AdminCases = lazyPage(() => import('../pages/admin/AdminCases'));
+const AdminCase = lazyPage(() => import('../pages/admin/AdminCase'));
+// Module 10: arrival and safety. Arrive, Emergency and the offline page are part of the first file of the app: they open without internet.
+const AdminSafety = lazyPage(() => import('../pages/admin/AdminSafety'));
+const TellAdmin = lazyPage(() => import('../pages/visits/TellAdmin'));
+const Safety = lazyPage(() => import('../pages/public/Safety'));
 // Module 6: job requests
 const MyJobRequests = lazyPage(() => import('../pages/jobs/MyJobRequests'));
 const DescribeJob = lazyPage(() => import('../pages/jobs/DescribeJob'));
@@ -69,6 +84,9 @@ export const appRoutes = (
       <Route element={<AppShell />}>
         <Route path="help" element={<HelpCentre />} />
         <Route path="voice-check" element={<VoiceCheck />} />
+        <Route path="check" element={<CheckReceipt />} />
+        <Route path="emergency" element={<Emergency />} />
+        <Route path="safety" element={<Safety />} />
         <Route element={<GuestOnly />}>
           <Route index element={<Landing />} />
           <Route path="login" element={<Login />} />
@@ -78,6 +96,8 @@ export const appRoutes = (
         <Route element={<RequireRole role="worker" />}>
           <Route path="onboarding" element={<Navigate to="/onboarding/about" replace />} />
           <Route path="onboarding/:step" element={<Onboarding />} />
+          {/* outside the onboarding check, which needs the server */}
+          <Route path="worker/jobs/:id/arrive" element={<Arrive />} />
           <Route element={<RequireOnboarding />}>
             <Route path="worker" element={<WorkerDashboard />} />
             <Route path="worker/profile" element={<WorkerProfileView />} />
@@ -90,6 +110,10 @@ export const appRoutes = (
             <Route path="worker/reputation" element={<MyReputation />} />
             <Route path="worker/earnings" element={<MyEarnings />} />
             <Route path="worker/jobs/:id/payment-record" element={<PaymentRecord />} />
+            <Route path="worker/jobs/:id/record" element={<WorkRecord />} />
+            <Route path="worker/jobs/:id/tell-admin" element={<TellAdmin />} />
+            <Route path="worker/jobs/:id/problem" element={<ReportProblem />} />
+            <Route path="worker/jobs/:id/cases/:caseId" element={<CasePage />} />
           </Route>
         </Route>
 
@@ -110,6 +134,10 @@ export const appRoutes = (
           <Route path="bookings/:id" element={<BookingDetail />} />
           <Route path="bookings/:id/rate" element={<RateWork />} />
           <Route path="bookings/:id/payment-record" element={<PaymentRecord />} />
+          <Route path="bookings/:id/record" element={<WorkRecord />} />
+          <Route path="bookings/:id/tell-admin" element={<TellAdmin />} />
+          <Route path="bookings/:id/problem" element={<ReportProblem />} />
+          <Route path="bookings/:id/cases/:caseId" element={<CasePage />} />
           {/* Module 6: the customer's job requests (workers never see a list of jobs) */}
           <Route path="job-requests" element={<MyJobRequests />} />
           <Route path="job-requests/new" element={<DescribeJob />} />
@@ -129,12 +157,17 @@ export const appRoutes = (
             <Route path="exports" element={<AdminExports />} />
             <Route path="bookings" element={<AdminBookings />} />
             <Route path="disputes" element={<AdminDisputes />} />
+            <Route path="cases" element={<AdminCases />} />
+            <Route path="safety" element={<AdminSafety />} />
+            <Route path="cases/:id" element={<AdminCase />} />
             <Route path="reviews" element={<AdminReviews />} />
             <Route path="flags" element={<AdminFlags />} />
             <Route path="payments" element={<AdminPayments />} />
             <Route path="price-guide" element={<AdminPriceGuide />} />
             {/* Module 6: job requests, how suggestions were used, try the analyzer (read-only) */}
             <Route path="job-requests" element={<AdminJobRequests />} />
+            {/* Module 8: the seals, the checks, the checkpoint file, reported photos */}
+            <Route path="records" element={<AdminRecords />} />
           </Route>
         </Route>
 

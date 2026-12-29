@@ -9,7 +9,7 @@ import { useEffect, useId, useRef, useState } from 'react';
 import { Volume2 } from 'lucide-react';
 import { skillNameIn } from '../../hooks/useTaxonomy';
 import { useT } from '../../i18n';
-import { getAudioState, stopSound, subscribeAudio } from '../assist/audio';
+import { stopSound, whenSoundEnds } from '../assist/audio';
 import { useAudioState } from '../assist/useAudioState';
 import { useSay } from '../assist/useSay';
 import { dayKey } from './bookingText';
@@ -61,17 +61,7 @@ export default function HearRequest({ booking: b }) {
     }
     if (!b.description) return;
     // when the sentence has ended by itself (not stopped, not replaced by another sound), read the text
-    let started = getAudioState().playingId === id; // say() returns once the sentence has started
-    const unsubscribe = subscribeAudio(() => {
-      const state = getAudioState(); // listeners are called without arguments
-      if (state.playingId === id) started = true;
-      else if (started || state.playingId !== null) {
-        unsubscribe();
-        cleanup.current = null;
-        if (state.playingId === null) readBack(id, b.description);
-      }
-    });
-    cleanup.current = () => { unsubscribe(); cleanup.current = null; };
+    cleanup.current = whenSoundEnds(id, () => readBack(id, b.description));
   };
 
   return (

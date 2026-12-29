@@ -1,11 +1,13 @@
-// /job-requests/:id/workers — "Workers for this job" (Module 6): a FILTER, not a ranking. The
-// server lists listed, not-suspended workers who offer a skill of the job's trade in the job's city, in the order the
-// customer chooses (the directory's sorts), with the reasons each one is listed. Public fields only (WorkerCard): never
-// a phone, WhatsApp, email, address or CNIC. "Send this job" opens the request page in job mode.
+// /job-requests/:id/workers — "Workers for this job". The first order and the default is "Best match" (Module 7):
+// the workers who fit this job best first, each with the reasons in words, also from nearby cities. The directory's four
+// orders (Module 6) are a FILTER, not a ranking, of the job's own city, as before. Public fields only
+// (WorkerCard): never a phone, WhatsApp, email, address or CNIC, and never a score or a weight. "Send this job" opens the
+// request page in job mode.
 import { useSearchParams, useParams } from 'react-router-dom';
 import { ArrowDownUp, ArrowLeft, BadgeCheck, LayoutGrid, MapPin, Search, Send, Pencil } from 'lucide-react';
 import { Alert, Button, EmptyState, PageHeader, Pagination, RadioCardGroup, Select, Skeleton, Switch } from '../../components/ui';
 import WorkerCard from '../../features/customer/WorkerCard';
+import MatchReasons, { MatchPlace } from '../../features/jobs/MatchReasons';
 import { AVAILABILITY, AVAILABILITY_ICONS } from '../../features/profile/availability';
 import { useApiQuery } from '../../hooks/useApiQuery';
 import { useTaxonomy } from '../../hooks/useTaxonomy';
@@ -13,9 +15,10 @@ import { useDocumentTitle, useT } from '../../i18n';
 import { PageLoading } from '../../routes/guards';
 import styles from '../../features/jobs/Jobs.module.css';
 
-// the same sorts and labels as /find (FindWorkers.jsx)
-const SORTS = ['updated', 'experience', 'evidence', 'track_record'];
-const sortLabel = (s) => (s === 'track_record' ? 'reputation.sortTrack' : `customerx.sort.${s}`);
+// Best match first, then the same sorts and labels as /find (FindWorkers.jsx)
+const SORTS = ['match', 'updated', 'experience', 'evidence', 'track_record'];
+const SORT_LABELS = { match: 'jobs.match.sort', track_record: 'reputation.sortTrack' };
+const sortLabel = (s) => SORT_LABELS[s] ?? `customerx.sort.${s}`;
 const PAGE_SIZE = 20;
 
 // done, expired or closed: the server lists nobody (409 JOB_NOT_OPEN); the page says why
@@ -33,15 +36,58 @@ function NotOpen({ job }) {
   );
 }
 
+// One worker with the reasons and "Send this job". Best match: the place and why; the other orders: why the worker is listed.
+function JobWorkerCard({ worker: w, index, job, city }) {
+  const { t } = useT();
+  const { skillName } = useTaxonomy();
+  const name = w.user?.name ?? t('common.worker');
+  return (
+    <WorkerCard worker={w} index={index} top={w.match && <MatchPlace match={w.match} />}>
+      {w.match ? <MatchReasons match={w.match} name={name} /> : (
+        <ul className={styles.reasons} aria-label={t('jobs.workers.reasons', { name })}>
+          {(w.matchedSkills ?? []).length > 0 && <li><BadgeCheck size={16} aria-hidden="true" /> {t('jobs.workers.offers', { skills: w.matchedSkills.map((s) => skillName(s)).join(t('common.listSeparator')) })}</li>}
+          {w.sameCity && <li><MapPin size={16} aria-hidden="true" /> {t('jobs.workers.sameCity', { city })}</li>}
+        </ul>
+      )}
+      <Button size="sm" icon={Send} to={`/workers/${encodeURIComponent(w.workerIdCode)}/request?job=${encodeURIComponent(job._id)}`}>
+        {t('jobs.workers.send')}<span className="visually-hidden">: {name}</span>
+      </Button>
+    </WorkerCard>
+  );
+}
+
+// The list in its order. Best match has a second group: other workers of the trade, under their own heading.
+function WorkerList({ data, job, city }) {
+  const { t } = useT();
+  const first = data.workers.filter((w) => w.match?.group !== 2);
+  const others = data.workers.filter((w) => w.match?.group === 2);
+  const cards = (workers, start) => (
+    <ul className={styles.list}>{workers.map((w, i) => <JobWorkerCard key={w.workerIdCode} worker={w} index={start + i} job={job} city={city} />)}</ul>
+  );
+  return (
+    <>
+      {first.length > 0 && cards(first, 0)}
+      {others.length > 0 && (
+        <>
+          {others[0].match.place === 1 && <p className={styles.notice} data-testid="nobody-with-skill">{t('jobs.match.nobodyWithSkill')}</p>}
+          <h3 className={styles.groupTitle}>{t('jobs.match.otherTrade')}</h3>
+          {cards(others, first.length)}
+        </>
+      )}
+    </>
+  );
+}
+
 export default function JobWorkers() {
   const { id } = useParams();
   const { t, te } = useT();
-  const { categoryLabel, skillName } = useTaxonomy();
+  const { categoryLabel } = useTaxonomy();
   useDocumentTitle(t('jobs.titles.workers'));
   const [params, setParams] = useSearchParams();
   const jobQuery = useApiQuery(`/job-requests/${encodeURIComponent(id)}`);
   const value = {
-    sort: SORTS.includes(params.get('sort')) ? params.get('sort') : 'updated',
+    sort: SORTS.includes(params.get('sort')) ? params.get('sort') : 'match',
+    nearby: params.get('nearby') !== 'no',
     availability: AVAILABILITY.includes(params.get('availability')) ? params.get('availability') : 'All',
     identity: params.get('identity') === 'verified',
     skills: params.get('skills') === 'verified',
@@ -51,13 +97,15 @@ export default function JobWorkers() {
     const next = new URLSearchParams(params);
     if (!('page' in changes)) next.delete('page');
     for (const [key, v] of Object.entries(changes)) {
-      if (v && v !== 'All' && !(key === 'sort' && v === 'updated') && !(key === 'page' && v === 1)) next.set(key, String(v)); else next.delete(key);
+      if (v && v !== 'All' && !(key === 'sort' && v === 'match') && !(key === 'page' && v === 1)) next.set(key, String(v)); else next.delete(key);
     }
     setParams(next, { replace: true });
   };
   const job = jobQuery.data?.job ?? null;
   const canList = Boolean(job && (job.actions ?? []).includes('find_workers'));
   const query = { sort: value.sort, page: String(value.page), limit: String(PAGE_SIZE) };
+  const best = value.sort === 'match';
+  if (best && !value.nearby) query.nearby = 'no';
   if (value.availability !== 'All') query.availability = value.availability;
   if (value.identity) query.identity = 'verified';
   if (value.skills) query.skills = 'verified';
@@ -71,6 +119,7 @@ export default function JobWorkers() {
   const notOpen = !canList || list.error?.code === 'JOB_NOT_OPEN';
   const data = list.data;
   const city = data?.filter?.city ?? job.city;
+  const hasNearby = best && (data?.matching?.nearbyCities ?? []).length > 0;
 
   return (
     <div className={styles.page}>
@@ -82,13 +131,16 @@ export default function JobWorkers() {
       />
       {notOpen ? <NotOpen job={job} /> : (
         <>
-          <p className={styles.notice} data-testid="not-ranked">{t('jobs.workers.lead')}</p>
+          {best
+            ? <p className={styles.notice} data-testid="match-lead">{t('jobs.match.matchLead')} {t('jobs.match.matchNotUsed')}</p>
+            : <p className={styles.notice} data-testid="not-ranked">{t('jobs.workers.lead')}</p>}
           {data?.truncated && <Alert tone="info">{t('jobs.workers.truncated')}</Alert>}
           <div className={styles.workersLayout}>
             <section className={styles.section} aria-labelledby="worker-filters">
               <h2 id="worker-filters" className={styles.sectionTitle}>{t('jobs.workers.filters')}</h2>
               <div className={styles.filters}>
                 <Select label={t('customerx.sort.label')} value={value.sort} onChange={(e) => set({ sort: e.target.value })} options={SORTS.map((s) => ({ value: s, label: t(sortLabel(s)) }))} assist="jobs.workersSort" icon={ArrowDownUp} />
+                {hasNearby && <Switch label={t('jobs.match.onlyCity', { city })} checked={!value.nearby} onChange={(on) => set({ nearby: on ? 'no' : '' })} />}
                 <RadioCardGroup
                   legend={t('find.availability')}
                   name="availability"
@@ -111,7 +163,7 @@ export default function JobWorkers() {
                 <EmptyState
                   art="empty-search"
                   headingLevel={3}
-                  title={t('jobs.workers.empty', { city })}
+                  title={t(hasNearby && value.nearby ? 'jobs.match.emptyNearby' : 'jobs.workers.empty', { city })}
                   description={t('jobs.workers.emptyText')}
                   action={(
                     <div className={styles.actions}>
@@ -121,24 +173,7 @@ export default function JobWorkers() {
                   )}
                 />
               )}
-              {data && data.workers.length > 0 && (
-                <ul className={styles.list}>
-                  {data.workers.map((w, i) => {
-                    const name = w.user?.name ?? t('common.worker');
-                    return (
-                      <WorkerCard key={w.workerIdCode} worker={w} index={i}>
-                        <ul className={styles.reasons} aria-label={t('jobs.workers.reasons', { name })}>
-                          {(w.matchedSkills ?? []).length > 0 && <li><BadgeCheck size={16} aria-hidden="true" /> {t('jobs.workers.offers', { skills: w.matchedSkills.map((s) => skillName(s)).join(t('common.listSeparator')) })}</li>}
-                          {w.sameCity && <li><MapPin size={16} aria-hidden="true" /> {t('jobs.workers.sameCity', { city })}</li>}
-                        </ul>
-                        <Button size="sm" icon={Send} to={`/workers/${encodeURIComponent(w.workerIdCode)}/request?job=${encodeURIComponent(job._id)}`}>
-                          {t('jobs.workers.send')}<span className="visually-hidden">: {name}</span>
-                        </Button>
-                      </WorkerCard>
-                    );
-                  })}
-                </ul>
-              )}
+              {data && data.workers.length > 0 && <WorkerList data={data} job={job} city={city} />}
               {data && <Pagination page={data.page} pages={Math.max(1, Math.ceil(data.total / PAGE_SIZE))} onChange={(p) => set({ page: p })} label={t('find.resultPages')} />}
             </section>
           </div>

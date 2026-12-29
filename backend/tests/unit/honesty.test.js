@@ -6,7 +6,7 @@ import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
 const ROOT = resolve(process.cwd());
-const DIRS = ['app.js', 'server.js', 'config', 'controllers', 'middleware', 'models', 'routes', 'services', 'validators', 'scripts', 'evaluation/skill-extraction', 'evaluation/reputation', 'evaluation/price-range', 'evaluation/job-analysis'];
+const DIRS = ['app.js', 'server.js', 'config', 'controllers', 'middleware', 'models', 'routes', 'services', 'validators', 'scripts', 'evaluation/skill-extraction', 'evaluation/reputation', 'evaluation/price-range', 'evaluation/job-analysis', 'evaluation/matching', 'evaluation/sealed-record', 'evaluation/claims', 'evaluation/check-in'];
 const files = [];
 function walk(path) {
   if (statSync(path).isDirectory()) for (const n of readdirSync(path)) walk(join(path, n));

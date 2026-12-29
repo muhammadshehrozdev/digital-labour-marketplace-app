@@ -33,8 +33,10 @@ export function subscribeAudio(fn) {
 
 let stopSoundNow = null;
 let stopMicNow = null;
+let stops = 0; // how often a sound was stopped on purpose (by the person, another sound, or the microphone)
 
 export function stopSound() {
+  stops += 1;
   const stop = stopSoundNow;
   stopSoundNow = null;
   stop?.();
@@ -51,6 +53,21 @@ export function stopMic() {
 export function stopAll() {
   stopSound();
   stopMic();
+}
+
+// Calls next() once when the sound of `id` has ended BY ITSELF; never when it was stopped or replaced.
+// Call it right after say() or play(). Returns a function that takes the wish back.
+export function whenSoundEnds(id, next) {
+  const before = stops;
+  let started = state.playingId === id;
+  const unsubscribe = subscribeAudio(() => {
+    if (state.playingId === id) started = true;
+    else if (started || state.playingId !== null) {
+      unsubscribe();
+      if (state.playingId === null && stops === before) next();
+    }
+  });
+  return unsubscribe;
 }
 
 // The voice typing hook reports its microphone here, so a sound and a microphone never overlap.

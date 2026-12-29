@@ -1,5 +1,5 @@
 // Admin: Payments (Module 5) — bookings by payment state, disputed first. READ-ONLY: a disputed payment is only
-// marked and shown here; Module 9 will decide payment disputes. Each row opens the booking drawer with its
+// marked and shown here; it is decided as a case (Module 9, /admin/cases), which the drawer links to. Each row opens the booking drawer with its
 // timeline, price history and payment records. No phone numbers.
 import { useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
@@ -37,7 +37,7 @@ export default function AdminPayments() {
   return (
     <div>
       <PageHeader title={t('wage.admin.payments.title')} description={t('wage.admin.payments.lead')} />
-      <Alert tone="info">{t('wage.admin.payments.readOnly')}</Alert>
+      <Alert tone="info">{t('cases.admin.paymentsNote')}</Alert>
       <div className={styles.filters}>
         <Select label={t('wage.admin.payments.state')} value={state} onChange={(e) => setState(e.target.value)} options={STATES.map((s) => ({ value: s, label: s === 'all' ? t('wage.admin.payments.all') : t(`wage.state.${s}`) }))} />
       </div>

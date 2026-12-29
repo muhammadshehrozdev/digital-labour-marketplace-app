@@ -14,7 +14,8 @@ import { CalendarPlus } from 'lucide-react';
 import styles from './Customer.module.css';
 
 // children: extra content at the end of the card ("Workers for this job": the reasons and "Send this job").
-export default function WorkerCard({ worker: w, index = 0, query = '', saved, onToggleSave, compare, onToggleCompare, compareDisabled, showRequest = false, children }) {
+// top: one line above the name ("Best match": the place in the list).
+export default function WorkerCard({ worker: w, index = 0, query = '', saved, onToggleSave, compare, onToggleCompare, compareDisabled, showRequest = false, top = null, children }) {
   const { t, formatNumber } = useT();
   const { categoryLabel, categoryOccupation, skillName } = useTaxonomy();
   const name = w.user?.name ?? t('common.worker');
@@ -25,6 +26,7 @@ export default function WorkerCard({ worker: w, index = 0, query = '', saved, on
 
   return (
     <li className={styles.card} data-testid="worker-card" style={{ '--i': index }} data-spotlight>
+      {top}
       <div className={styles.cardTop}>
         <Avatar name={name} size="lg" transitionName={`worker-${w.workerIdCode}`} />
         <div className={styles.cardName}>

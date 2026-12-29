@@ -1,4 +1,4 @@
-// Module 6 demo data (scripts/seedModule6Demo.js, run by preview.sh demo / reset-demo after the Module 4 and 5 seeds):
+// Module 6 demo data (scripts/seedModule6Demo.js, part of `npm run demo:setup`, after the Module 4 and 5 seeds):
 // only a local "_demo" database; afterwards the demo customer has one job request in every state (open, requested,
 // accepted, done, expired, closed), each analysed by the real live analyzer for its own words; the linked bookings
 // keep the job's words and never hold a budget; the booking rules stay true (one open booking per pair, room for

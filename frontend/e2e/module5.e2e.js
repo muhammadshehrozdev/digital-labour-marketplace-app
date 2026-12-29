@@ -6,7 +6,7 @@
 // and both themes. Synthetic accounts, the e2e database only; every amount is synthetic test data.
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import { LANGS, T, login, readyWorker, registerUser, setLanguage, setMode, skipTour, uniqueEmail, watchConsole } from './helpers.js';
+import { LANGS, T, arrive, login, readyWorker, registerUser, setLanguage, setMode, skipTour, uniqueEmail, watchConsole } from './helpers.js';
 import { E2E_ADMIN } from './accounts.js';
 
 const t = T('en');
@@ -47,6 +47,7 @@ async function completedWithPrice(customer, worker, amount = 2500) {
   const b = await apiBooking(customer, worker, { offer: { amount, unit: 'job', duration: 'few_hours' } });
   await post(worker, `/api/bookings/${b._id}/accept`);
   await post(worker, `/api/bookings/${b._id}/terms/agree`, { version: 1 });
+  await arrive(worker, b._id);
   await post(worker, `/api/bookings/${b._id}/confirm-done`);
   await post(customer, `/api/bookings/${b._id}/confirm-done`);
   return b;
@@ -90,6 +91,8 @@ test('offer -> hear and accept -> agree -> Work done -> the customer records the
   await expect(customer.page.getByTestId('price-agreed')).toContainText('Price agreed: Rs 2,500 for the whole job');
 
   // both press "Work done"
+  await arrive(worker, bookingId);
+  await worker.page.reload();
   await worker.page.getByRole('button', { name: t('booking.action.workDone') }).first().click();
   await worker.page.getByRole('dialog').getByRole('button', { name: t('booking.action.workDone') }).click();
   await expect(worker.page.getByText(t('booking.done.confirmed'))).toBeVisible();
@@ -210,7 +213,7 @@ test('a disputed payment shows on both sides and on the admin Payments page (rea
   await setLanguage(admin, 'en');
   await login(admin, E2E_ADMIN.email, E2E_ADMIN.password);
   await admin.goto('/admin/payments?state=has_dispute');
-  await expect(admin.getByText(t('wage.admin.payments.readOnly'))).toBeVisible();
+  await expect(admin.getByText(t('cases.admin.paymentsNote'))).toBeVisible();
   await admin.getByRole('button', { name: t('adminm4.bookings.open', { code: b.code }) }).click();
   const drawer = admin.getByRole('dialog');
   await expect(drawer.getByTestId('payments-card')).toContainText(t('wage.record.disputed'));

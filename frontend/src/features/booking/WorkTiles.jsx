@@ -4,6 +4,7 @@ import { Award, BriefcaseBusiness, Inbox, Wallet } from 'lucide-react';
 import { Button } from '../../components/ui';
 import Reveal from '../../components/motion/Reveal';
 import RatingBadge from '../reputation/RatingBadge';
+import { useSaveJobs } from '../visits/useSaveJobs';
 import { useApiQuery } from '../../hooks/useApiQuery';
 import { useT } from '../../i18n';
 import styles from './Booking.module.css';
@@ -11,7 +12,8 @@ import { monthWords, rupees } from '../wage/wageText';
 
 export default function WorkTiles({ reputation, className }) {
   const { t, formatNumber, formatDate } = useT();
-  const { data } = useApiQuery('/bookings/mine', { status: 'active', limit: '1' });
+  const { data } = useApiQuery('/bookings/mine', { status: 'active', limit: '50' });
+  useSaveJobs(data?.bookings); // Module 10: the jobs of these days, for an app that is opened without internet
   const counts = data?.counts;
   // Module 5: this month's confirmed money (only shown when the earnings answer)
   const earnings = useApiQuery('/workers/me/earnings').data;

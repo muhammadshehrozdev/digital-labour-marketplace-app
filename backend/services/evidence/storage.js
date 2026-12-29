@@ -4,8 +4,9 @@
 import mongoose from 'mongoose';
 import EvidenceFile from '../../models/EvidenceFile.js';
 
-export async function save(buffer, { contentType }) {
-  const doc = await EvidenceFile.create({ data: buffer, contentType, size: buffer.length });
+// use: 'work_photo' for the photos of the work (Module 8), so its clean-up can never touch a proof photo
+export async function save(buffer, { contentType, use }) {
+  const doc = await EvidenceFile.create({ data: buffer, contentType, size: buffer.length, ...(use ? { use } : {}) });
   return doc._id;
 }
 

@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
-import { ChevronDown, Globe, LogOut, Menu, MoonStar, Search, SlidersHorizontal, Type, Volume2, X } from 'lucide-react';
+import { ChevronDown, Globe, LogOut, Menu, MoonStar, Search, Siren, SlidersHorizontal, Type, Volume2, X } from 'lucide-react';
 import { OPEN_PALETTE } from '../../features/app/AppCommands';
 import Logo from '../brand/Logo';
 import { Avatar, Button, IconButton } from '../ui';
@@ -98,6 +98,7 @@ function MoreMenu({ level }) {
       {open && (
         <div id="more-menu" ref={menuRef} className={styles.accountMenu} role="group" aria-label={t('b6b.header.moreMenu')}>
           <MovedControls level={level} withTextSize onNavigate={() => setOpen(false)} />
+          <Link to="/emergency" className={`${styles.menuItem} ${styles.emergency}`} onClick={() => setOpen(false)}><Siren size={18} aria-hidden="true" /> {t('safety.emergency.title')}</Link>
         </div>
       )}
     </div>
@@ -191,6 +192,7 @@ export default function AppHeader() {
                       <span className={styles.rowLabel}><Type size={18} aria-hidden="true" /> {t('textSize.label')}</span>
                       <TextSizeControl />
                     </div>
+                    <Link to="/emergency" className={`${styles.menuItem} ${styles.emergency}`}><Siren size={18} aria-hidden="true" /> {t('safety.emergency.title')}</Link>
                     <button type="button" className={styles.menuItem} onClick={handleLogout}>
                       <LogOut size={18} aria-hidden="true" /> {t('header.logout')}
                     </button>
@@ -222,6 +224,7 @@ export default function AppHeader() {
           {links.map((l) => (
             <NavLink key={l.to} to={l.to} end={l.end} className={linkClass(styles.mobileLink)}>{t(l.label)}{l.badge === 'requests' && <RequestsCount />}{l.badge === 'notifications' && <NotificationsCount />}</NavLink>
           ))}
+          <NavLink to="/emergency" className={`${styles.mobileLink} ${styles.emergency}`}><Siren size={18} aria-hidden="true" /> {t('safety.emergency.title')}</NavLink>
           {inMenu && <MovedControls level={level} onNavigate={() => setMenuOn(null)} />}
           <div className={styles.menuRow}>
             <span>{t('textSize.label')}</span>

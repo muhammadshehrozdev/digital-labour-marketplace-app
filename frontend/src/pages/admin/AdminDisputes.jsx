@@ -3,6 +3,7 @@
 // note (saved reasons can be inserted). Every decision is audited, tells both people and rebuilds the
 // worker's reputation (server side). J / K move to the next or previous dispute.
 import { useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Gavel } from 'lucide-react';
 import API from '../../api';
 import { Alert, Button, DataTable, EmptyState, PageHeader, RadioCardGroup, Skeleton, TextArea, useToast } from '../../components/ui';
@@ -16,6 +17,7 @@ import { useApiQuery } from '../../hooks/useApiQuery';
 import { useTaxonomy } from '../../hooks/useTaxonomy';
 import { apiError } from '../../utils/apiErrors';
 import { useDocumentTitle, useT } from '../../i18n';
+import parts from '../../features/cases/Cases.module.css';
 import styles from './Admin.module.css';
 
 function DecisionForm({ booking: b, onDone }) {
@@ -80,6 +82,8 @@ export default function AdminDisputes() {
   return (
     <div>
       <PageHeader title={t('adminm4.disputes.title')} description={t('adminm4.disputes.lead')} actions={<ShortcutsButton onClick={() => setHelp(true)} />} />
+      {/* Module 9: every new dispute is also a case, with the answer of the other person */}
+      <div className={parts.above}><Alert tone="info">{t('cases.admin.toCases')} <Link to="/admin/cases">{t('cases.admin.toCasesLink')}</Link></Alert></div>
       <div className={styles.filters}>
         <RadioCardGroup legend={t('adminm4.disputes.show')} name="dispute-status" value={status} onChange={setStatus} columns={2}
           options={['open', 'decided', 'all'].map((s) => ({ value: s, title: t(`adminm4.disputes.filter.${s}`) }))} />

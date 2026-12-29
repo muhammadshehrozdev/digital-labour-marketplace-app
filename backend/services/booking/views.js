@@ -2,6 +2,7 @@
 // here: they come only from contact.js, and only in GET /api/bookings/:id.
 import { availableActions } from './transitions.js';
 import { termsListView, wageDetailView } from '../wage/views.js';
+import { visitListView } from '../visits/views.js';
 
 // "Sara Khan" -> "Sara K.": the first word and the first letter of the last word that starts with a
 // letter ("Demo Customer (synthetic)" -> "Demo C."). Never the phone number, email or account id.
@@ -55,6 +56,10 @@ function base(b) {
   };
 }
 
+const matchRecordView = (m) => ({
+  method: m.method, modelId: m.modelId ?? null, place: m.place ?? null, considered: m.considered, newWorkerPlace: m.newWorkerPlace === true, factors: m.factors ? { ...m.factors } : null,
+});
+
 // people: { workerName, workerIdCode, customerName } (loaded by the controller)
 // range (Module 5, detail only): the platform price range for the current terms' unit, loaded by the caller
 export function bookingView(b, { viewer, now, people = {}, hasReview = false, detail = false, range = null }) {
@@ -80,10 +85,13 @@ export function bookingView(b, { viewer, now, people = {}, hasReview = false, de
     // Module 5: terms, history, payments, summary, checks and the terms / payment buttons (separate from
     // `actions`, so the Module 4 buttons are unchanged)
     Object.assign(view, wageDetailView(b, { viewer, now, range }));
+    // Module 7: the match record is for admins only (never a worker or a customer)
+    if (viewer === 'admin' && b.match) view.match = matchRecordView(b.match);
   } else {
     // Module 5 in lists: only the terms state, the agreed total, a waiting offer's price and the payment state
     view.terms = termsListView(b);
     view.paymentSummary = { state: b.paymentState ?? 'no_price' };
+    view.visit = visitListView(b); // Module 10: null for a booking from before it (the detail gets its own, services/visits/load.js)
   }
   return view;
 }

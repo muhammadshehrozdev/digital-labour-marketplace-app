@@ -22,6 +22,12 @@ Thumbs.db
 # Evaluation files made on this computer
 backend/evaluation/job-analysis/data/
 backend/evaluation/job-analysis/results/SYNTHETIC-*
+backend/evaluation/claims/data/
+backend/evaluation/claims/results/
+backend/evaluation/matching/results/*
+!backend/evaluation/matching/results/SIMULATION-match-test-2026-12-26-28a13e30.json
+backend/evaluation/sealed-record/results/
+backend/evaluation/check-in/results/SIMULATION-checkin-test-*
 backend/evaluation/skill-extraction/results/
 backend/evaluation/reputation/results/
 backend/evaluation/price-range/results/

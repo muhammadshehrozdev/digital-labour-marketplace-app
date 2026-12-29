@@ -9,7 +9,7 @@
 // accounts, the e2e database only.
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import { LANGS, T, login, readyWorker, registerUser, setLanguage, setMode, skipTour, uniqueEmail, watchConsole } from './helpers.js';
+import { LANGS, T, arrive, login, readyWorker, registerUser, setLanguage, setMode, skipTour, uniqueEmail, watchConsole } from './helpers.js';
 import { E2E_ADMIN } from './accounts.js';
 
 const t = T('en');
@@ -89,6 +89,9 @@ test('describe by typing -> check -> save (Open) -> workers for this job -> send
 
   // 3. Workers for this job: our plumber with the reasons; "Send this job" opens the request in job mode
   await p.getByTestId('next-step').getByRole('link', { name: t('jobs.card.chooseWorker') }).click();
+  // The page opens with "Best match" (module7.e2e.js); the "does not rank" line belongs to the four other orders
+  await expect(p.getByTestId('match-lead')).toBeVisible();
+  await p.getByRole('combobox', { name: new RegExp(t('customerx.sort.label')) }).selectOption('updated');
   await expect(p.getByTestId('not-ranked')).toContainText(t('jobs.workers.lead'));
   const card = p.getByTestId('worker-card').filter({ hasText: workerName });
   await expect(card).toContainText('Offers: Water leak repair');
@@ -130,6 +133,8 @@ test('describe by typing -> check -> save (Open) -> workers for this job -> send
   await expect(p.getByText(t('jobs.meaning.accepted')).first()).toBeVisible();
 
   // 6. both press "Work done": the job is Done; the customer closes it; the booking is unchanged
+  await arrive(worker, bookingId);
+  await w.reload();
   await w.getByRole('button', { name: t('booking.action.workDone') }).first().click();
   await w.getByRole('dialog').getByRole('button', { name: t('booking.action.workDone') }).click();
   await expect(w.getByText(t('booking.done.confirmed'))).toBeVisible();
@@ -303,7 +308,7 @@ for (const lang of LANGS) for (const mode of ['light', 'dark']) {
     await p.goto(`/job-requests/${job._id}/edit`);
     await expect(p.getByTestId('job-budget-step')).toBeVisible();
     await check('edit');
-    await p.goto(`/job-requests/${job._id}/workers`);
+    await p.goto(`/job-requests/${job._id}/workers?sort=updated`); // Best match has its own check in module7.e2e.js
     await expect(p.getByTestId('not-ranked')).toBeVisible();
     await check('workers for this job');
     await p.goto(`/workers/${worker.code}/request?job=${job._id}`);

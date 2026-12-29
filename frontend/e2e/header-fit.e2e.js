@@ -144,6 +144,30 @@ for (const lang of ['en', 'ur']) {
   });
 }
 
+// 27 Dec 2026: on a slow connection the Urdu font arrives while the menu is already open. The header then chooses another layout
+// and the open menu moved to 1.7 px from the edge.
+test('the account menu stays inside the window when the font arrives after it was opened (ur)', async ({ browser }) => {
+  test.setTimeout(90_000);
+  const t = T('ur');
+  const { context, page } = await openRole(browser, 'customer', 'ur');
+  let fontsMayCome;
+  const wait = new Promise((resolve) => { fontsMayCome = resolve; });
+  await page.route(/\.woff2?(\?|$)/, async (route) => { await wait; await route.continue(); });
+  await page.setViewportSize({ width: 1024, height: 800 });
+  await page.goto('/find', { waitUntil: 'commit' });
+  await expect(page.getByRole('heading', { level: 1 }).first()).toBeVisible();
+  await page.getByRole('banner').getByRole('button', { name: new RegExp(t('header.accountMenu')) }).click();
+  const menu = page.locator('#account-menu');
+  await expectInside(page, menu, 'before the font');
+  fontsMayCome();
+  await page.waitForFunction(() => document.fonts.status === 'loaded');
+  await page.evaluate(() => new Promise((done) => { requestAnimationFrame(() => requestAnimationFrame(done)); })); // two frames: measured and drawn
+  await expectInside(page, menu, 'after the font');
+  await expectFits(page, 'after the font, with the account menu open');
+  await page.request.patch('/api/users/me/preferences', { data: { preferredLanguage: 'en' } });
+  await context.close();
+});
+
 test('axe: the account menu with Sound and language moved into it has no serious or critical problems (en, ur)', async ({ browser }) => {
   test.setTimeout(120_000);
   for (const lang of ['en', 'ur']) {

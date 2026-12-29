@@ -6,6 +6,94 @@
 
 export const MODULE_TIMELINE = Object.freeze([
   {
+    module: 10,
+    date: '2026-12-29',
+    title: { en: 'Arrival and safety', ur: 'آمد اور حفاظت', 'ur-Latn': 'Aamad aur hifazat' },
+    points: {
+      en: [
+        'The worker presses "I have arrived" at the place of work, and the customer confirms it with a code or a "Yes".',
+        'Before the work starts, a short list shows the worker what to check to stay safe.',
+        'The new page "Emergency" has the numbers to call and first help, and it opens without internet too.',
+      ],
+      ur: [
+        'کاریگر کام کی جگہ پر "کام پر پہنچ گئے" دباتا ہے، اور گاہک کوڈ یا "ہاں" سے اس کی تصدیق کرتا ہے۔',
+        'کام شروع ہونے سے پہلے ایک چھوٹی فہرست بتاتی ہے کہ اپنی حفاظت کے لیے کیا دیکھنا ہے۔',
+        'نئے صفحے "ایمرجنسی" پر کال کرنے کے نمبر اور ابتدائی مدد ہے، اور یہ انٹرنیٹ کے بغیر بھی کھلتا ہے۔',
+      ],
+      'ur-Latn': [
+        'Karigar kaam ki jagah par "Kaam par pohanch gaye" dabata hai, aur gahak code ya "Haan" se is ki tasdeeq karta hai.',
+        'Kaam shuru hone se pehle aik choti list batati hai ke apni hifazat ke liye kya dekhna hai.',
+        'Naye safhe "Emergency" par call karne ke number aur ibtedai madad hai, aur yeh internet ke baghair bhi khulta hai.',
+      ],
+    },
+  },
+  {
+    module: 9,
+    date: '2026-12-27',
+    title: { en: 'Report a problem', ur: 'مسئلہ بتائیں', 'ur-Latn': 'Masla batayein' },
+    points: {
+      en: [
+        'When something went wrong with a job, you can say it in your own words or only by choosing cards.',
+        'The other person can answer, and the admin sees what both said next to the record.',
+        'A person decides, not the website, and you can read and hear the decision and the reason.',
+      ],
+      ur: [
+        'اگر کسی کام میں کچھ غلط ہوا تو آپ اپنے الفاظ میں یا صرف کارڈ چن کر بتا سکتے ہیں۔',
+        'دوسرا شخص جواب دے سکتا ہے، اور ایڈمن دونوں کی بات ریکارڈ کے ساتھ دیکھتا ہے۔',
+        'فیصلہ ویب سائٹ نہیں، ایک انسان کرتا ہے، اور آپ فیصلہ اور اس کی وجہ پڑھ اور سن سکتے ہیں۔',
+      ],
+      'ur-Latn': [
+        'Agar kisi kaam mein kuch ghalat hua to aap apne alfaaz mein ya sirf card chun kar bata sakte hain.',
+        'Doosra shakhs jawab de sakta hai, aur admin dono ki baat record ke saath dekhta hai.',
+        'Faisla website nahi, aik insaan karta hai, aur aap faisla aur us ki wajah parh aur sun sakte hain.',
+      ],
+    },
+  },
+  {
+    module: 8,
+    date: '2026-12-26',
+    title: { en: 'Work record and photos', ur: 'کام کا ریکارڈ اور تصویریں', 'ur-Latn': 'Kaam ka record aur tasveerein' },
+    points: {
+      en: [
+        'When a customer and a worker agree a price, the website writes down what they agreed, and both can hear all of it first.',
+        'Both can add photos from before and after the work, and other users never see them.',
+        'Every step gets a seal, and a receipt on your phone can show if the record was changed later.',
+      ],
+      ur: [
+        'جب گاہک اور کاریگر قیمت طے کرتے ہیں تو ویب سائٹ لکھ لیتی ہے کہ کیا طے ہوا، اور دونوں پہلے سب کچھ سن سکتے ہیں۔',
+        'دونوں کام سے پہلے اور بعد کی تصویریں لگا سکتے ہیں، اور دوسرے صارفین انہیں کبھی نہیں دیکھتے۔',
+        'ہر قدم پر مہر لگتی ہے، اور آپ کے فون میں رکھی رسید دکھا سکتی ہے کہ ریکارڈ بعد میں بدلا گیا یا نہیں۔',
+      ],
+      'ur-Latn': [
+        'Jab gahak aur karigar qeemat tay karte hain to website likh leti hai ke kya tay hua, aur dono pehle sab kuch sun sakte hain.',
+        'Dono kaam se pehle aur baad ki tasveerein laga sakte hain, aur doosre users unhein kabhi nahi dekhte.',
+        'Har qadam par mohar lagti hai, aur aap ke phone mein rakhi raseed dikha sakti hai ke record baad mein badla gaya ya nahi.',
+      ],
+    },
+  },
+  {
+    module: 7,
+    date: '2026-12-26',
+    title: { en: 'Explainable Matching', ur: 'موزوں کاریگر، وجہ کے ساتھ', 'ur-Latn': 'Munasib karigar, wajah ke saath' },
+    points: {
+      en: [
+        'When a customer describes a job, the workers who fit it best come first, and the reasons are written under each worker.',
+        'New workers also get a place near the top, so that they can start.',
+        'The price and the name are never used for this order, and nobody can pay for a higher place.',
+      ],
+      ur: [
+        'جب گاہک کام بتاتا ہے تو اس کام کے سب سے موزوں کاریگر پہلے آتے ہیں، اور ہر کاریگر کے نیچے وجہ لکھی ہوتی ہے۔',
+        'نئے کاریگروں کو بھی اوپر کے قریب ایک جگہ ملتی ہے، تاکہ وہ کام شروع کر سکیں۔',
+        'اس ترتیب میں قیمت اور نام کبھی استعمال نہیں ہوتے، اور کوئی پیسے دے کر اوپر نہیں آ سکتا۔',
+      ],
+      'ur-Latn': [
+        'Jab gahak kaam batata hai to us kaam ke sab se munasib karigar pehle aate hain, aur har karigar ke neeche wajah likhi hoti hai.',
+        'Naye karigaron ko bhi oopar ke qareeb aik jagah milti hai, taake woh kaam shuru kar sakein.',
+        'Is tarteeb mein qeemat aur naam kabhi istemaal nahi hote, aur koi paise de kar oopar nahi aa sakta.',
+      ],
+    },
+  },
+  {
     module: 6,
     date: '2026-11-24',
     // the hybrid went live. Only "updated", never "better" (on the synthetic test file the

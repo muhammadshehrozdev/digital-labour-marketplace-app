@@ -108,3 +108,26 @@
 /* a booking from a job (card and detail) */
 .fromJob { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-3); align-items: center; margin: 0; font-size: var(--text-small); }
 .fromJob svg { flex: none; }
+
+/* Module 7: "Best match". One card on a phone is 320 px wide: everything wraps, nothing scrolls sideways */
+.place { display: grid; gap: var(--space-1); min-inline-size: 0; }
+.placeLine { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; margin: 0; }
+.points { display: grid; gap: var(--space-1); min-inline-size: 0; }
+.pointsTitle { margin: 0; font-weight: 700; font-size: var(--text-small); }
+.reasons li > span { min-inline-size: 0; }
+.toKnow svg { color: var(--color-warning); }
+/* above the card-wide link of WorkerCard: a tap here must not open the worker's profile */
+.matchControls { position: relative; z-index: 1; display: grid; gap: var(--space-3); min-inline-size: 0; }
+.groupTitle { margin: 0; font-size: var(--text-body); line-height: var(--leading-body); }
+.how .table { table-layout: fixed; margin-block-start: var(--space-2); }
+.how .table th, .how .table td { padding-inline: var(--space-1); }
+.how .table thead th:last-child { inline-size: 40%; }
+.pointName { display: block; color: var(--color-text); }
+.pointFact { display: block; font-weight: 400; color: var(--color-text-secondary); }
+.effect { display: inline-flex; gap: var(--space-1); align-items: center; }
+.effect svg { flex: none; }
+.effect[data-effect='raises_a_lot'] svg, .effect[data-effect='raises'] svg { color: var(--color-success); }
+/* the admin's table: 12 columns, scrolls inside its own box */
+.numbers th, .numbers td { white-space: nowrap; }
+.numbersHead { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+.numbersHead p { margin: 0; overflow-wrap: anywhere; }

@@ -1,0 +1,1202 @@
+# SYNTHETIC: written for this project, not collected from people.
+id,situation,by,script,text,tags
+S001-customer-english,S001,customer,english,The paint is already peeling near the window and you can see brush marks everywhere. We had settled on 15000 for both rooms and for that money I expected proper work.,
+S001-customer-roman_urdu,S001,customer,roman_urdu,15000 me baat hui thi aur rang abhi se utar raha ha,
+S001-customer-urdu,S001,customer,urdu,پندرہ ہزار طے ہوئے رنگ خراب کر گیا,amount_in_words
+S001-customer-mixed,S001,customer,mixed,"Yaar finishing dekho zara, patches hi patches hain, ek coat bhi sahi se nahi lagaya. Deal 15 hazar ki thi aur result aisa jaise kisi bachay ne brush chalaya ho",amount_in_words
+S001-worker-english,S001,worker,english,"work is complete sir, she chose another colour later and that was extra",
+S001-worker-roman_urdu,S001,worker,roman_urdu,"dono kamray mukammal kar k diye hain ji. baji ne beech me rang tabdeel karwaya to us ka kharcha alag bana tha, ye baat main ne un ko usi waqt bata di thi",
+S001-worker-urdu,S001,worker,urdu,رنگ کا کام پورا ہے نئے شیڈ کے پیسے اوپر سے بنے,
+S001-worker-mixed,S001,worker,mixed,paint compelte hai shade change ka extra tha,typo
+S002-customer-english,S002,customer,english,I paid him in cash the same evening,
+S002-customer-roman_urdu,S002,customer,roman_urdu,"payment kr di thi bhai us k hath me di thi, ab mukar raha hai. Meri biwi bhi wahan khari thi us se pooch lo. Qasam se mene aik rupya bhi nahi rakha",
+S002-customer-urdu,S002,customer,urdu,پیسے تو اسی دن دے دیے تھے۔,
+S002-customer-mixed,S002,customer,mixed,Maine to usi waqt full amount hand over kar di thi ab kehta hai mili hi nahi,
+S002-worker-english,S002,worker,english,"He agreed for 5400 on the phone. Motor was totally burnt and needed new winding and now he says payment is done. No sir, nothing came in my hand, not one rupee.",
+S002-worker-roman_urdu,S002,worker,roman_urdu,mujhe kuch nahi mila 5400 tay tha,
+S002-worker-urdu,S002,worker,urdu,صاحب میری مزدوری رکی ہوئی ہے، چون سو روپے پر بات پکی ہوئی تھی۔,amount_in_words
+S002-worker-mixed,S002,worker,mixed,bhai 5400 final hua tha us ne confirm bhi kia tha lekn payment abi tk pending hai koi transfer nai aya mere acount me,typo
+S003-customer-english,S003,customer,english,Nobody turned up for the basin,
+S003-customer-roman_urdu,S003,customer,roman_urdu,sara din intezar krti rhai chai b rakhi thi us k lye wo aya hi nhi bas,typo
+S003-customer-urdu,S003,customer,urdu,مستری آیا ہی نہیں، میں نے دفتر سے چھٹی بھی لی تھی۔,
+S003-customer-mixed,S003,customer,mixed,"Sir plumber ne site visit hi nahi ki. Main ghar par tha, mera bhai bhi tha, CCTV bhi laga hua hai, kisi ne bell nahi di. Uski story bilkul made up hai, please check kar lein.",
+S003-worker-english,S003,worker,english,"I went to the house at 11, rang the bell again and again, nobody opened. I waited in the sun for almost one hour and then I cancelled it from my side. What else could I do?",other_number
+S003-worker-roman_urdu,S003,worker,roman_urdu,me pohancha tha darwaza band tha is liye khud cancel kia,
+S003-worker-urdu,S003,worker,urdu,میں سامان لے کر ان کے گھر گیا تھا تالا لگا ہوا تھا فون بھی بند مجبوراً میں نے ہی بکنگ ختم کر دی,
+S003-worker-mixed,S003,worker,mixed,"Gaya tha, gate locked, to maine cancel kardi",
+S004-customer-english,S004,customer,english,6000 was fixed now he wants 9500,
+S004-customer-roman_urdu,S004,customer,roman_urdu,"Baat chay hazar ki hui thi. Gas dalne ke baad us ne app me saarhe nau hazar likh ke bhej diya, ye kahan ka insaf hai? Garmi me bachay bemar hain warna main usi waqt chalta karta",amount_in_words
+S004-customer-urdu,S004,customer,urdu,۶۰۰۰ پر راضی تھا پھر ۹۵۰۰ مانگنے لگا,
+S004-customer-mixed,S004,customer,mixed,AC technician ne 6000 me deal ki thi and then suddenly 9500 ki demand is this even fair,
+S004-worker-english,S004,worker,english,"Price was 6500 madam. There was a leak in the copper pipe also, welding and new nut cost separate, I showed her everything before touching it.",
+S004-worker-roman_urdu,S004,worker,roman_urdu,hamari baat 6500 ki thi leakage ka kaam us se alag h,
+S004-worker-urdu,S004,worker,urdu,جناب ساڑھے چھ ہزار طے تھے۔ پائپ لیک نکلا تو اس کی مرمت کا خرچہ اضافی ہے، گیس ایسے ہی تو نہیں ٹھہرتی۔ میں غریب آدمی ہوں اپنی جیب سے کیسے ڈالوں، آپ خود انصاف کریں۔,amount_in_words
+S004-worker-mixed,S004,worker,mixed,6500 ka rate done tha aur pipe reparing ka charge us k ilawa banta h,typo
+S005-customer-english,S005,customer,english,"The maid kept coming at noon although I needed her at 8 in the morning, every single day the same story. Also it was 1000 for a day, not what she is telling people now.",other_number
+S005-customer-roman_urdu,S005,customer,roman_urdu,roz dair se aati thi aur rate 1000 rozana tha,
+S005-customer-urdu,S005,customer,urdu,ہزار روپے دیہاڑی کی بات تھی کبھی دس بجے کبھی گیارہ بجے دیر سے پہنچتی تھی میرا دفتر نکل جاتا تھا,amount_in_words;other_number
+S005-customer-mixed,S005,customer,mixed,"Daily 1k final tha, timing uski hamesha late.",amount_in_words
+S005-worker-english,S005,worker,english,she shouted at me in front of guests and my wages are still not given,
+S005-worker-roman_urdu,S005,worker,roman_urdu,"Mujhe chorni kaha gaya, gandi gaaliyan di gayi. Itni garmi me 5 din jhaaru pocha kia aur mazdoori manngi to kaha nikal jao. Abhi tak kuch nahi mila, ghar me bachay bhookay hain.",other_number;typo
+S005-worker-urdu,S005,worker,urdu,باجی گالیاں دیتی ہیں پیسے بھی روک لیے,
+S005-worker-mixed,S005,worker,mixed,"Un ka attitude boht rude tha mujhe idoit bola or dhakka dia, salary b clear nahi ki",typo
+S006-customer-english,S006,customer,english,"Twelve thousand has gone to him from my pocket already! The rate he himself accepted was 2500 a day. I keep my own diary, every date is written in it, and I am an old man, why would I lie about such a thing?",amount_in_words
+S006-customer-roman_urdu,S006,customer,roman_urdu,2500 dehari pe razi tha me 12000 de chuka hun,
+S006-customer-urdu,S006,customer,urdu,یومیہ ۲۵۰۰ طے تھا، ۱۲۰۰۰ ادا کر دیے۔,
+S006-customer-mixed,S006,customer,mixed,Rate 2500 per day agree hua tha and I have already transferred 12k to him ab aur kitna chahiye,amount_in_words
+S006-worker-english,S006,worker,english,"Total I got is 5000 and 11000 is still with him, our rate was 2800 daily",
+S006-worker-roman_urdu,S006,worker,roman_urdu,"dehari 2800 thi. us ne mujhe sirf 5000 diye baqi 11000 daba k betha hai, roz kehta hai kal aana. mera beta school ki fees k liye ro raha hai aur ye sahab nayi gaari chala rahe hain",
+S006-worker-urdu,S006,worker,urdu,اٹھائیس سو دیہاڑی تھی پانچ ہزار ملے گیارہ ہزار باقی,amount_in_words
+S006-worker-mixed,S006,worker,mixed,"per day 2800 fix tha, recieve hue 5000, remaining 11000 nahi diye abhi tak. Plz help",typo
+S007-customer-english,S007,customer,english,Why did he break my solar panel?,
+S007-customer-roman_urdu,S007,customer,roman_urdu,tanki saaf krtay huay sirhi gira di chhat wali batti tut gai aur cement ki chadr me b darar hai,typo
+S007-customer-urdu,S007,customer,urdu,ان لوگوں نے ٹینک صاف کرتے ہوئے چھت پر رکھے گملے توڑ دیے اور پانی کا پائپ بھی کھینچ کر اکھاڑ دیا، نقصان کون بھرے گا؟ میری والدہ نے وہ پودے بیس سال سے پالے ہوئے تھے۔,other_number
+S007-customer-mixed,S007,customer,mixed,cleaning ke dauran mera dish antenna tod dia,
+S007-worker-english,S007,worker,english,"Tank is fully cleaned, job done. I did not break anything, that pot was already cracked.",
+S007-worker-roman_urdu,S007,worker,roman_urdu,kaam poora kia hai tootna mujh se kuch nhi hua,
+S007-worker-urdu,S007,worker,urdu,ٹینکی مکمل صاف کر کے دی ہے,
+S007-worker-mixed,S007,worker,mixed,"Sir tank ka kaam 100 percent complete hai mene khud photo le kar bheji. Ab antenna ka ilzam mujh pe daal rahe hain, us raat itni tez aandhi chali thi poore mohallay ke antenna hil gaye thay.",other_number
+S008-customer-english,S008,customer,english,He left a whole wall without tiles and the floor is half done. I have given 16000 so far and now his phone is off since Friday,
+S008-customer-roman_urdu,S008,customer,roman_urdu,"adhoora chor gaya hai bathroom. 16 hazar le chuka hai mujh se, gharwale parosiyon k ghar nahane jate hain, mehman anay wale hain, 9 din ho gaye is museebat ko. jaldi kuch karo bhai",amount_in_words;other_number
+S008-customer-urdu,S008,customer,urdu,سولہ ہزار دے دیے ٹائلیں آدھی لگی ہیں,amount_in_words
+S008-customer-mixed,S008,customer,mixed,Washroom incomplete hai grouting baqi hai aur drain side khali pari hai maine 16000 pay kar diye hue hain,
+S008-worker-english,S008,worker,english,"All tiles are fixed, everything ready to use. Cement and tiles she bought on my list, that money was over and above my labour, it was never included.",
+S008-worker-roman_urdu,S008,worker,roman_urdu,kam mukamal hai pihsle hafte se matrial ka kharcha alag tha wo labour me shamil nai,typo
+S008-worker-urdu,S008,worker,urdu,کام ختم کر دیا تھا سامان کا خرچہ الگ ہے,
+S008-worker-mixed,S008,worker,mixed,Bathroom ready hai boss. Material extra tha.,
+S009-customer-english,S009,customer,english,"I gave him 1800 first and 800 later. That makes 2600, I do not owe anything.",
+S009-customer-roman_urdu,S009,customer,roman_urdu,2600 de diye hain hisab saf hai,
+S009-customer-urdu,S009,customer,urdu,کل ملا کر چھبیس سو روپے اس کے ہاتھ میں رکھے تھے، قسم اٹھانے کو تیار ہوں۔,amount_in_words
+S009-customer-mixed,S009,customer,mixed,bhai total 2600 clear kr chuka hon ek rupee bhi pending nahi hai pata nahi ye banda kis cheez ka disupte kr raha hai mera time waste ho raha hai office se chutti le k betha hon,typo
+S009-worker-english,S009,worker,english,The new hinge was extra work for 800 and those 800 I never received,
+S009-worker-roman_urdu,S009,worker,roman_urdu,"kundi ka kam alag se karwaya tha 800 ka, wohi 800 nahi deye",typo
+S009-worker-urdu,S009,worker,urdu,آٹھ سو روپے اضافی کام کے بنتے تھے، وہ آج تک نہیں ملے۔ چھوٹی رقم ہے مگر ہم جیسے لوگوں کے لیے یہی آٹا اور دال ہے بھائی صاحب، اللہ کے واسطے دلوا دیں۔,amount_in_words
+S009-worker-mixed,S009,worker,mixed,Extra kaam ka 800 abhi tak pending hai,
+S010-customer-english,S010,customer,english,"Two drawers are still to be made and the doors do not close, the wood is cheap and swollen. I said yes only because he promised to return on Sunday with the rest.",other_number
+S010-customer-roman_urdu,S010,customer,roman_urdu,cabinet adhoori hain or jo bnai hain wo b terhi,typo
+S010-customer-urdu,S010,customer,urdu,کام بیچ میں چھوڑ گئے لکڑی گھٹیا لگائی,
+S010-customer-mixed,S010,customer,mixed,Upper cabinets abhi lagne baqi hain aur jo install kiye un ki laminate sheet do hafte me nikal gayi quality zero hai,other_number
+S010-worker-english,S010,worker,english,cabinets are complete 10000 is remaining from customer,
+S010-worker-roman_urdu,S010,worker,roman_urdu,"Janab tamam kaam khatam kar dia tha, ghar walon ne khud dekh kar shabash di. mere das hazar abhi baqi hain, dene ki bari aayi to nuqs nikal rahe hain, lakri wohi lagi jo unho ne pasand ki thi.",amount_in_words
+S010-worker-urdu,S010,worker,urdu,الماریاں پوری لگا دی ہیں میرے ۱۰۰۰۰ ابھی نہیں دیے,
+S010-worker-mixed,S010,worker,mixed,kitchen ka work finish ho gya tha last month balnce 10000 nahi mila,typo
+S011-customer-english,S011,customer,english,"It is not true that he came, my shop was open till 9 at night and two boys were sitting here",other_number
+S011-customer-roman_urdu,S011,customer,roman_urdu,koi nai aya dukan pe,
+S011-customer-urdu,S011,customer,urdu,بجلی والا پہنچا ہی نہیں میں اندھیرے میں شٹر کھول کر بیٹھا رہا گاہک واپس جاتے رہے,
+S011-customer-mixed,S011,customer,mixed,"Electrician was a no show. Maine teen dafa call ki, har dafa bola raste me hun, shaam ho gayi, phir number off. Aise log app pe hone hi nahi chahiye, meri poori evening waste ho gayi.",other_number
+S011-worker-english,S011,worker,english,"He is telling you I did not come. I was there, standing outside his shop with my tool bag, the shutter was down. And the rate was 2500, he is changing that also.",
+S011-worker-roman_urdu,S011,worker,roman_urdu,me gya tha bhai jan dukan band mili. 2500 ki bat hui thi,
+S011-worker-urdu,S011,worker,urdu,پچیس سو طے تھے اور میں دکان پر پہنچا بھی تھا,amount_in_words
+S011-worker-mixed,S011,worker,mixed,"2500 agreed tha, main shop pe aya tha",
+S012-customer-english,S012,customer,english,"I paid 10,000 and she stopped halfway, the last week nobody cooked for us",
+S012-customer-roman_urdu,S012,customer,roman_urdu,10000 diye thay. beech me chhor gai.,
+S012-customer-urdu,S012,customer,urdu,دس ہزار ادا کر چکے ہیں مگر باورچن نے دن پورے نہیں کیے آخری چھ دن ہم نے باہر سے کھانا منگوایا,amount_in_words;other_number
+S012-customer-mixed,S012,customer,mixed,"Dekhein main ne 10000 transfer kar dia tha jitne din us ne kaam kia. Duration complete nahi ki, apne gaon chali gayi bina bataye, aur hum log office walay hain, hamare liye daily khana banana possible nahi.",
+S012-worker-english,S012,worker,english,I completed all my days in her kitchen but my money is still stuck please do something,
+S012-worker-roman_urdu,S012,worker,roman_urdu,saray din poray kiye khana pakaya bartan dhoye or mujhe piase nahi diye gaye main ne akhri din b raat tak kaam kia tha un k ghar dawat thi phir b yeh sila mila,typo
+S012-worker-urdu,S012,worker,urdu,میرا کام پورا ہوا، تنخواہ پوری نہیں ملی۔,
+S012-worker-mixed,S012,worker,mixed,Duty maine 20 din ki complete ki hai payment unho ne hold pe rakhi hui hai,other_number
+S013-customer-english,S013,customer,english,"We agreed 500 per hour. In the middle of the job he sent a new rate and wants 2400 more from me, as if money grows on trees in my garden.",
+S013-customer-roman_urdu,S013,customer,roman_urdu,ghnate ka 500 tay tha ab uper se 2400 mang raha h,typo
+S013-customer-urdu,S013,customer,urdu,فی گھنٹہ پانچ سو پر ہاں کی تھی، اب چوبیس سو زیادہ مانگتا ہے۔,amount_in_words
+S013-customer-mixed,S013,customer,mixed,hourly 500 decide tha phir 2400 zyada maange,
+S013-worker-english,S013,worker,english,Rate was 800 an hour.,
+S013-worker-roman_urdu,S013,worker,roman_urdu,800 ghanta pe zuban hui thi,
+S013-worker-urdu,S013,worker,urdu,انہوں نے خود فون پر آٹھ سو روپے گھنٹہ مانا تھا اب مکر رہے ہیں,amount_in_words
+S013-worker-mixed,S013,worker,mixed,"Bhai meri baat suno pehle din hi clear kar dia tha ke hour ka 800 loon ga aur sir ne ok bola tha, witness mera helper hai. Ab bill dekh ke heart attack aa raha hai un ko to main kya karon",
+S014-customer-english,S014,customer,english,Same pipe is leaking again after three days and I had already given him his money,other_number
+S014-customer-roman_urdu,S014,customer,roman_urdu,paise le gya pani phir b tapak raha,
+S014-customer-urdu,S014,customer,urdu,پیسے دے کر بھی پائپ ویسے کا ویسا رس رہا ہے۔ پچھلے سال اسی نے میرے بھائی کے گھر اچھا کام کیا تھا اسی لیے بلایا، اس بار تو لگتا ہے بس ٹیپ لپیٹ کر چلا گیا۔,
+S014-customer-mixed,S014,customer,mixed,Payment ho chuki hai but leakage is still there repair bilkul bekar nikli,
+S014-worker-english,S014,worker,english,repair was finished same day she gave 2000,
+S014-worker-roman_urdu,S014,worker,roman_urdu,"Kaam mukammal kar ke nikla tha main. Us ne do hazar pakraye aur kaha shukriya. Ab agar naya joint kisi ne hilaya hai to is me mera kya qasoor, jhoot bolna gunah hai mein apne bachon ko halal khilata hun",amount_in_words
+S014-worker-urdu,S014,worker,urdu,پائپ پورا ٹھیک کر دیا، ۲۰۰۰ روپے ملے تھے۔,
+S014-worker-mixed,S014,worker,mixed,job complete ki thi or mjhe 2000 cash mila tha baqi unka pani ka presure zada hai wo mera masla ni,typo
+S015-customer-english,S015,customer,english,he showed up a day after the date and then cancelled by himself,
+S015-customer-roman_urdu,S015,customer,roman_urdu,"Jumme ko bulaya tha hafte ko pohncha. phir khud hi booking kensal kr di us ny, main thanday pani se naha raha hun in sardion me aur meri walida bemar hain. 2 din se geyser dabbay me para hai",other_number;typo
+S015-customer-urdu,S015,customer,urdu,اسی نے منسوخ کیا، آیا بھی اگلے دن,
+S015-customer-mixed,S015,customer,mixed,Geyser wala 4 hours late tha aur us k baad booking bhi usi ne cancel ki,other_number
+S015-worker-english,S015,worker,english,"The customer cancelled, not me. He called me a thief on the phone and used very dirty words about my mother, I have never been treated like this in fifteen years of work.",other_number
+S015-worker-roman_urdu,S015,worker,roman_urdu,us ne khud booking khatam ki aur mujhe dhamkian dee,typo
+S015-worker-urdu,S015,worker,urdu,کینسل گاہک نے کی ہے اور اوپر سے بدتمیزی بھی کی,
+S015-worker-mixed,S015,worker,mixed,"Cancel customer ne kia, saath gaali bhi di.",
+S016-customer-english,S016,customer,english,"My glass dressing table is broken because of these bed people. The deal was Rs 4000 only. Who will pay for the mirror now, it was a gift from my late father and I cried the whole night",
+S016-customer-roman_urdu,S016,customer,roman_urdu,4000 me gal pakki thi sath wali almari pe gehri ragar daal di,
+S016-customer-urdu,S016,customer,urdu,چار ہزار طے تھے ٹائل بھی توڑ دی,amount_in_words
+S016-customer-mixed,S016,customer,mixed,Bed fix karte waqt drill se wall ki wiring damage kar di poore room ki light chali gayi raat bhar bacha rota raha aur rate 4000 likha tha hum dono ne ok kia tha,
+S016-worker-english,S016,worker,english,Sir my payment is still due.,
+S016-worker-roman_urdu,S016,worker,roman_urdu,toot phoot ka mujhe nai pata mere paisay dabaye bethay hain,
+S016-worker-urdu,S016,worker,urdu,مجھے ابھی تک ایک روپیہ نہیں ملا۔,
+S016-worker-mixed,S016,worker,mixed,"Dekho ji damage wali baat jhooti hai, woh scratch pehle se tha. Asal issue ye hai ke in logon ne meri payment nahi ki aur bachne ke liye bahane bana rahe hain, do dafa ghar bhi bulaya aur khali haath bheja.",other_number
+S017-customer-english,S017,customer,english,I paid full 7000 even though the store room and the stairs were never cleaned,
+S017-customer-roman_urdu,S017,customer,roman_urdu,"saat hazar poray diye, safai adhuri chori.",amount_in_words
+S017-customer-urdu,S017,customer,urdu,۷۰۰۰ روپے میں خود اس کو دے چکا ہوں اور کام بھی پورا نہیں کیا تھا اوپر والی منزل ویسی کی ویسی گندی پڑی ہے اب کہتا ہے پیسے نہیں ملے یہ تو حد ہے بھائی,
+S017-customer-mixed,S017,customer,mixed,"Total 7000 diye easypaisa se, kitchen chimney aur 2 bathrooms reh gaye thay, incomplete kaam tha",other_number
+S017-worker-english,S017,worker,english,I was at her house from morning with my sister. We have not been paid properly.,
+S017-worker-roman_urdu,S017,worker,roman_urdu,hum log time pe aye thy magar menhat k paise nai mily,typo
+S017-worker-urdu,S017,worker,urdu,میں گئی تھی، جھاڑو پوچا بھی کیا، باقی رقم نہیں دی گئی۔ میرے ساتھ میری بیٹی بھی تھی۔ ہم نے صبح سے شام تک پانی تک نہیں پیا اور بیگم صاحبہ اب کہتی ہیں حساب برابر ہے۔,
+S017-worker-mixed,S017,worker,mixed,"Main ayi thi, payment incomplete hai abhi.",
+S018-customer-english,S018,customer,english,"He never came, and when I rang him he abused me.",
+S018-customer-roman_urdu,S018,customer,roman_urdu,na aya na sharam ulta gaaliyan,
+S018-customer-urdu,S018,customer,urdu,نالی کھولنے کوئی نہیں آیا اور جب میں نے فون کیا تو اس نے چیخ چیخ کر ایسی باتیں کیں کہ میں بتا نہیں سکتی میں اکیلی عورت ہوں مجھے ڈر لگ رہا ہے میرے میاں کراچی میں ہوتے ہیں,
+S018-customer-mixed,S018,customer,mixed,plumber ne shakal tak nahi dikhai and then whatsapp pe threatning voice notes bhejta raha,typo
+S018-worker-english,S018,worker,english,I did go there ask the guard,
+S018-worker-roman_urdu,S018,worker,roman_urdu,"me ne koi badtameezi nahi ki aur gaya b tha, galti se button daba dia app me mujhe ye angrezi wala phone samjh nahi ata mera beta chala leta hai, me to bas nalka theek karna janta hun",typo
+S018-worker-urdu,S018,worker,urdu,میں نے کسی کو گالی نہیں دی، میں تو ان کے گھر پہنچا تھا۔,
+S018-worker-mixed,S018,worker,mixed,"Actually I reached there around 3 pm lekin kitchen lock tha, rude maine kuch nahi bola",other_number
+S019-customer-english,S019,customer,english,7000 was agreed and I paid it then he asked for 10000,
+S019-customer-roman_urdu,S019,customer,roman_urdu,"saat hazar tay hue thay aur saat hi diye main ne, phir dus hazar ka mutalba aa gya, loot machi hui ha",amount_in_words
+S019-customer-urdu,S019,customer,urdu,طے ۷۰۰۰ ہوئے وہی ادا کیے اب ۱۰۰۰۰ مانگ رہا ہے,
+S019-customer-mixed,S019,customer,mixed,"Dost ke kehne pe isko hire kia tha. Deal 7000 ki hui, 7000 hi pay kiye cash me, next day msg aata hai ke 10000 chahiye. Bijli ka kaam karne wale sab aise hi hain kya? 4 din se dimagh kharab hai mera",other_number
+S019-worker-english,S019,worker,english,agreed price 10000 plus 1500 for additional sockets,
+S019-worker-roman_urdu,S019,worker,roman_urdu,"Bhai jaan 10000 un ki marzi se tay hua tha, mein ne zabardasti to nahi ki. Phir unhon ne kaha do socket aur laga do to us ke 1500 uper ke banay. hisab seedha hai, mein ghareeb hun par be iman nahi",other_number
+S019-worker-urdu,S019,worker,urdu,دس ہزار پر زبان ہوئی تھی زائد کام کا پندرہ سو الگ,amount_in_words
+S019-worker-mixed,S019,worker,mixed,"Dono party 10000 pe agree thi, socekt barhane ka 1500 extra bana",typo
+S020-customer-english,S020,customer,english,it was done last week and the price was 3000,
+S020-customer-roman_urdu,S020,customer,roman_urdu,Khirki ban gai hai lag bhi gai. 3000 ki baat thi.,
+S020-customer-urdu,S020,customer,urdu,کھڑکی تیار ہو کر لگ چکی ہے تین ہزار پر سودا ہوا تھا اب بڑھئی پتا نہیں کیوں کہتا ہے کہ کام رہتا ہے میں نے تو خود بند کر کے کھول کر سب دیکھا ہے بالکل صحیح ہے,amount_in_words
+S020-customer-mixed,S020,customer,mixed,"Kaam complete, rate 3000 tha bas.",
+S020-worker-english,S020,worker,english,"Window is only half done, he pressed done too early. I have 800 advance in my hand and 3000 is not given. How can the job be closed when the shutters are lying in my workshop",
+S020-worker-roman_urdu,S020,worker,roman_urdu,khirki abi bani nhi poori 800 mile hain 3000 rehty hain,
+S020-worker-urdu,S020,worker,urdu,آٹھ سو وصول ہوئے تین ہزار رہتے ہیں کام ادھورا ہے,amount_in_words
+S020-worker-mixed,S020,worker,mixed,"work is pending still, polish aur glass baqi hai. Advance 800 recieved, 3000 nahi mila",typo
+S021-customer-english,S021,customer,english,3000 was our agreement and 3000 is what he got from me,
+S021-customer-roman_urdu,S021,customer,roman_urdu,teen hazar tay thay teen hazar de diye,amount_in_words
+S021-customer-urdu,S021,customer,urdu,جی بات تین ہزار کی ہوئی تھی اور میں نے تین ہزار ہی دیے، آدھے اس دن اور آدھے اگلی صبح اس کے بھائی کو پکڑائے، نام یاد نہیں، شاید چھوٹا بھائی تھا۔ بھائی نے آگے بتایا نہیں تو یہ ان کے گھر کا معاملہ ہے نا؟,amount_in_words
+S021-customer-mixed,S021,customer,mixed,3 fans ka 3000 done hua tha aur poora 3000 pay kar dia us ne app me accept nahi kia,other_number
+S021-worker-english,S021,worker,english,all fans are running job is finished but 1500 not received,
+S021-worker-roman_urdu,S021,worker,roman_urdu,"Kaam kab ka mukammal ho gaya, pankhay chal rahay hain aur log hawa kha rahay hain. Mera derh hazar kahan hai? Abhi tak nahi dia gaya. jis ko dia us se poocho, mujh tak to nahi pohncha",amount_in_words
+S021-worker-urdu,S021,worker,urdu,سب پنکھے لگا دیے، ۱۵۰۰ نہیں ملے۔,
+S021-worker-mixed,S021,worker,mixed,instalation complete hai mere 1500 rehte hain abhi,typo
+S022-customer-english,S022,customer,english,"First rain and water is dripping on my bed again! I paid them, and on top of that 6000 or 7000 extra went on chemicals and sheets. My neighbour got it done from someone else and his roof is dry like a desert.",
+S022-customer-roman_urdu,S022,customer,roman_urdu,paise b diye samaan ka khracha b alag uthaya aur chhat phir b tapakti hai,typo
+S022-customer-urdu,S022,customer,urdu,رقم لی، میٹریل کا خرچہ الگ، چھت پھر ٹپکتی ہے,
+S022-customer-mixed,S022,customer,mixed,roof leak kr rahi hai same jagah se payment bhi ki aur material ke extra paise bhi bharay ab kis ko pakrun,
+S022-worker-english,S022,worker,english,Roof is completed. Agreed amount was 35000.,
+S022-worker-roman_urdu,S022,worker,roman_urdu,35000 me tay hua tha aur mene kaam khatam kar k chaabi wapis ki thi,
+S022-worker-urdu,S022,worker,urdu,پینتیس ہزار میں بات ہوئی تھی اور چھت کا سارا کام مکمل ہے وہ کہتے ہیں ٹپک رہی ہے میں نے کہا پانی کھڑا نہ ہونے دیں نالی صاف رکھیں انہوں نے سنی ہی نہیں,amount_in_words
+S022-worker-mixed,S022,worker,mixed,"Bhai 35k ka package tha, 2 layer membrane lagayi, sab complete.",amount_in_words;other_number
+S023-customer-english,S023,customer,english,"Okay he came, I accept that, but he only opened the upstairs unit and went away saying his tools are at another house, nothing was completed. That is why I reported him, what else should I press?",
+S023-customer-roman_urdu,S023,customer,roman_urdu,aya tha par kaam beech me chor k bhag gya,
+S023-customer-urdu,S023,customer,urdu,آیا تو تھا مگر سروس مکمل نہیں کی۔,
+S023-customer-mixed,S023,customer,mixed,banda aya tha dekha bhala aur bola kal karunga service complete hi nahi hui,
+S023-worker-english,S023,worker,english,"I was late by two hours, traffic jam, and the customer cancelled the booking",other_number
+S023-worker-roman_urdu,S023,worker,roman_urdu,late ho gya tha biek puncture thi customer ny cancel kr dia,typo
+S023-worker-urdu,S023,worker,urdu,مجھے دیر ہو گئی تھی مانتا ہوں لیکن بیگم صاحبہ نے گیٹ سے ہی کہہ دیا کہ بکنگ کینسل ہے اب نہیں کروانا میں سیڑھی اور گیس کا سلنڈر سائیکل پر لاد کر اتنی دور سے لایا تھا,
+S023-worker-mixed,S023,worker,mixed,"Thora late hua, unhon ne cancel kar diya.",
+S024-customer-english,S024,customer,english,"25000 was decided and see, I was so kind that I gave 26000",
+S024-customer-roman_urdu,S024,customer,roman_urdu,pachees hazar tay thay chabees hazar de diye,amount_in_words
+S024-customer-urdu,S024,customer,urdu,۲۵۰۰۰ طے تھا میں نے ۲۶۰۰۰ دیا رسید بھی ہے,
+S024-customer-mixed,S024,customer,mixed,"Listen mistri sahab se 25000 fix hua tha aur meri side se 26000 ja chuke hain, bank app me history hai 3 transactions ki, agar us ko counting nahi aati to main kya kar sakta hun. Mera dimagh mat khao please",other_number
+S024-worker-english,S024,worker,english,"First we said 24000, later both of us settled on 26000. The floor is finished, he gave 20000 and the last 6000 he never gave, he only writes in the app that he gave.",
+S024-worker-roman_urdu,S024,worker,roman_urdu,farsh poora ho gya 26000 tay thay 20000 mily 6000 nahi mily,
+S024-worker-urdu,S024,worker,urdu,چھبیس ہزار پر ہاتھ ملایا تھا، فرش مکمل ہے، بیس ہزار وصول ہوئے، چھ ہزار دبا لیے۔,amount_in_words
+S024-worker-mixed,S024,worker,mixed,flooring complte kar di 26000 deal thi 20000 account me aye baqi 6000 not paid yaar,typo
+S025-customer-english,S025,customer,english,"Hole went into my water pipe, whole wall is wet. Then he himself cancelled and ran.",
+S025-customer-roman_urdu,S025,customer,roman_urdu,"Deewar ka palster utar gaya us k drill se, parda bhi phat gaya jo meri nand ne dubai se bheja tha. Aur phir booking cancel usi ne ki main ne to hath b nahi lagaya app ko, meri beti se pooch lain",typo
+S025-customer-urdu,S025,customer,urdu,کھڑکی کا شیشہ توڑا اور خود ہی کینسل کر گیا,
+S025-customer-mixed,S025,customer,mixed,us ne LED tod di phir cancel kardi,
+S025-worker-english,S025,worker,english,his son dropped my drill machine from the ladder and it is dead now and after that they cancelled the booking also so I lost my tool and my day,
+S025-worker-roman_urdu,S025,worker,roman_urdu,unhon ne meri machine tori phir cancel kia,
+S025-worker-urdu,S025,worker,urdu,ان کے بچوں نے میری ڈرل خراب کر دی، پھر خاتون نے بکنگ بھی منسوخ کر دی۔,
+S025-worker-mixed,S025,worker,mixed,Customer ne cancel kar dia and my drill bit aur lvele dono toot gaye unke ghar me,typo
+S026-customer-english,S026,customer,english,stairs finished but cement is already coming off,
+S026-customer-roman_urdu,S026,customer,roman_urdu,"Kaam to usne khatam kar dia tha, jhoot nahi bolun ga. Lekin seerhi ka har qadam alag size ka hai, kal abbu girte girte bache. Aise kaam ka kya faida, aap khud aa k dekh lo",
+S026-customer-urdu,S026,customer,urdu,کام مکمل ہو گیا مگر نہایت ناقص، ہاتھ لگاؤ تو ریت جھڑتی ہے۔,
+S026-customer-mixed,S026,customer,mixed,Complete to ho gaya tha but quality itni poor hai ke 5 steps me se 2 hil rahe hain,other_number
+S026-worker-english,S026,worker,english,"Last bit of the work is left because he did not bring the sand, and he is holding my 2000.",
+S026-worker-roman_urdu,S026,worker,roman_urdu,abi plsater rehta hai. 2000 b nahi dia malik ne,typo
+S026-worker-urdu,S026,worker,urdu,دو ہزار رکے ہیں کام تھوڑا باقی ہے,amount_in_words
+S026-worker-mixed,S026,worker,mixed,"Sir honestly finishing touch reh gaya hai, aadhay din ka kaam aur hai. Rain ki wajah se ruk gaya tha main. Lekin 2000 to mera banta hai jo hold kia hua hai, please wo dilwa dein taake chulha jale ghar ka",
+S027-customer-english,S027,customer,english,"I have paid 4700 in all. Now he rings every evening and says give 5000, this was never our agreement, my husband is abroad and he thinks a woman will just say yes.",
+S027-customer-roman_urdu,S027,customer,roman_urdu,4700 de chuki phir 5000 ka taqaza kyun,
+S027-customer-urdu,S027,customer,urdu,سینتالیس سو دے دیے تھے طے شدہ سے ہٹ کر پانچ ہزار کا تقاضا کر رہا ہے,amount_in_words
+S027-customer-mixed,S027,customer,mixed,"Machine ka kaam tha simple sa, 4700 pay kia tha maine, now he is demanding 5000 jo kabhi decide hi nahi hua",
+S027-worker-english,S027,worker,english,she gave 3000 rest is pending and copper wire was 1200 extra,
+S027-worker-roman_urdu,S027,worker,roman_urdu,3000 diye baqi nahi diye. taar ka 1200 alag tha,
+S027-worker-urdu,S027,worker,urdu,تین ہزار دیے باقی نہیں دیے تار کا بارہ سو الگ بنتا تھا بازار میں تانبا مہنگا ہو گیا ہے میں نے دکان کی پرچی بھی دکھائی تھی اب بھی جیب میں رکھی ہے کہو تو دکھا دوں,amount_in_words
+S027-worker-mixed,S027,worker,mixed,"Mila sirf 3000 hai, copper ka 1200 extra tha aur remaining unho ne nahi dia, ab to call b ni uthatay",
+S028-customer-english,S028,customer,english,nobody came for the clothes so I cancelled and I had given 500 in advance,
+S028-customer-roman_urdu,S028,customer,roman_urdu,"Wo ayi hi nahi. 500 ka advance dia tha maine pehle hi, kapron ka dher laga hua tha, 3 bachon ke uniform tak gandey thay. Akhir tang aa k maine khud booking cancel kr di. ab mery 500 ka kya bane ga",other_number
+S028-customer-urdu,S028,customer,urdu,کام والی غائب رہی ایک دن بھی نہیں آئی پانچ سو پہلے دے رکھے تھے بکنگ میں نے ختم کی,amount_in_words
+S028-customer-mixed,S028,customer,mixed,"500 advnce dia, maid aayi nahi, to cancelled from my side",typo
+S028-worker-english,S028,worker,english,"I cancelled it myself. My bus was late and I reached after two hours, madam did not let me in so what was the use",other_number
+S028-worker-roman_urdu,S028,worker,roman_urdu,der se pohnchi thi is liye mene hi cnacel kr di booking,typo
+S028-worker-urdu,S028,worker,urdu,دیر ہو گئی تھی تو میں نے خود منسوخ کر دیا۔,
+S028-worker-mixed,S028,worker,mixed,"Late thi main, cancel bhi maine kia.",
+S029-customer-english,S029,customer,english,"Only the table is polished, all the chairs are still untouched. And he spilled thinner on my new carpet, there is a big white patch now, my mother in law has not stopped talking about it since Tuesday.",
+S029-customer-roman_urdu,S029,customer,roman_urdu,kursian reh gai hain aur qaleen pe dagh dal dia,
+S029-customer-urdu,S029,customer,urdu,پالش ادھوری ہے، فرش بھی جلا دیا۔,
+S029-customer-mixed,S029,customer,mixed,6 chairs me se sirf 2 ki polihs hui baqi incomplete hain and carpet is ruined,other_number;typo
+S029-worker-english,S029,worker,english,"Everything was polished and delivered. 12000 was the rate we both said yes to, and the remaining money is still not with me",
+S029-worker-roman_urdu,S029,worker,roman_urdu,12 hazar tay thay kaam mukamal dia paise poray nahi mily,amount_in_words
+S029-worker-urdu,S029,worker,urdu,بارہ ہزار میں کام پکا ہوا تھا میز کرسیاں سب تیار کر کے دے دیں اور اب میرے باقی پیسے نہیں دیے روز نیا بہانہ کبھی شادی ہے کبھی کوئی بیمار ہے,amount_in_words
+S029-worker-mixed,S029,worker,mixed,"12000 final, polish done, payment abhi b baqi.",
+S030-customer-english,S030,customer,english,"I pressed the wrong button, he never came to my flat at all. After that he sent messages at 1 in the night saying he will see me outside, I have saved all of them.",other_number
+S030-customer-roman_urdu,S030,customer,roman_urdu,pohncha koi nahi aur phone pe dhamki de raha hai,
+S030-customer-urdu,S030,customer,urdu,وہ نہیں آیا، الٹا مجھے گالی دی۔,
+S030-customer-mixed,S030,customer,mixed,Plumber aya hi nhi uper se uski lagnuage itni cheap thi k meri wife ne phone rakh dia,typo
+S030-worker-english,S030,worker,english,"I came, he pushed me out of the gate with his hand on my neck and I got no money",
+S030-worker-roman_urdu,S030,worker,roman_urdu,me aya tha us ne gireban pakra or mazdori b nahi di,
+S030-worker-urdu,S030,worker,urdu,صاحب میں وقت پر گیا تھا۔ مالک مکان نے سب کے سامنے ذلیل کیا، کہا تم لوگ چور ہوتے ہو، اور مزدوری بھی نہیں دی۔ ہم مزدور ہیں مگر عزت تو ہماری بھی ہے، بس یہی کہنا تھا۔,
+S030-worker-mixed,S030,worker,mixed,"Main wahan gaya, abusive language suni, payment zero.",
+S031-customer-english,S031,customer,english,"I paid this mason 8,000 with my own hands. Four days of plastering at 2,000 a day, that was our deal, and my brother in law was sitting right there when I counted the notes. Now I get a message that he is still waiting for money? What is this.",other_number
+S031-customer-roman_urdu,S031,customer,roman_urdu,2000 dihari tay thi 8000 de chuka hoon,
+S031-customer-urdu,S031,customer,urdu,دو ہزار روپے روز کی بات ہوئی تھی اور میں نے پورے آٹھ ہزار اس کے ہاتھ میں رکھے ہیں اللہ گواہ ہے,amount_in_words
+S031-customer-mixed,S031,customer,mixed,"Bhai maine full payment clear kar di hai 8000 cash, rate 2000 per day final hua tha. ab yeh naya drama kyun",
+S031-worker-english,S031,worker,english,"The plaster is complete, front side and back side both. Half of my wages are still with him.",
+S031-worker-roman_urdu,S031,worker,roman_urdu,deewar ka palstar mukamal kar dia hai sir lekin baqi ki mazdoori abhi tk nai mili roz phone karta hu kehta hai kal lena kal lena mere ghar me bhi bachay hain unki school fees deni hai aap hi btao banda kahan jaye,typo
+S031-worker-urdu,S031,worker,urdu,کام پورا ہو گیا، باقی پیسے نہیں ملے۔,
+S031-worker-mixed,S031,worker,mixed,Wall ka kaam complete hai ji customer ne khud check bhi kiya phir bhi remaining payment nahi di,
+S032-customer-english,S032,customer,english,"She shouted at my mother, who is a heart patient, and walked out leaving the kitchen and the bathrooms untouched.",
+S032-customer-roman_urdu,S032,customer,roman_urdu,meri saas ke samne itni badtameezi ki us aurat ne ke main bata nahi sakti aur aadha ghar waise hi ganda chor ke chali gayi upar ke 2 kamre dekhe tak nahi eid sar pe thi mehman aane wale thay aur main khud jharu utha ke lagi rahi,other_number
+S032-customer-urdu,S032,customer,urdu,زبان چلاتی ہے، صفائی بھی ادھوری چھوڑ دی۔,
+S032-customer-mixed,S032,customer,mixed,The maid was so rude yaar gaaliyan tak di mujhe aur cleaning half done chor ke nikal gayi,
+S032-worker-english,S032,worker,english,madam I clean whole house all rooms all done but money not given to me,
+S032-worker-roman_urdu,S032,worker,roman_urdu,"Saara ghar saf kr k diya tha maine, koi kona nhi chora. Paisay aaj tak nhi diye baji ne!",typo
+S032-worker-urdu,S032,worker,urdu,میں غریب عورت ہوں جھوٹ نہیں بولتی صبح سے شام تک لگی رہی اور سارا کام ختم کر کے ہی اٹھی باجی نے کہا شام کو پیسے بھجوا دوں گی مگر ایک روپیہ نہیں ملا اوپر سے میری ہی شکایت لگا دی,
+S032-worker-mixed,S032,worker,mixed,Cleaning puri complete ki maine but payment zero,
+S033-customer-english,S033,customer,english,He took 1000 advance from me and then cancelled the job himself,
+S033-customer-roman_urdu,S033,customer,roman_urdu,"advance 1000 rupay lay kar bethay hain janab aur booking khud hi cancel kardi. Garmi ka ye haal hai ke bachay raat ko chhat pe sotay hain, AC wala koi milta nahi, aur ye sahab aik button daba kar farigh ho gaye. Mera kya qasoor tha isme?",
+S033-customer-urdu,S033,customer,urdu,اس نے خود بکنگ منسوخ کی ہے میں نے نہیں ایک ہزار ایڈوانس بھی دے رکھا ہے اسے,amount_in_words
+S033-customer-mixed,S033,customer,mixed,Booking usne cancel ki maine to 1k advance bhi online bhej diya tha,amount_in_words
+S033-worker-english,S033,worker,english,"I went there at 3 o'clock with my gas cylinder, ringing the bell in that heat for nothing. Then he told me on the phone leave it, no need now. So the customer is the one who cancelled, not me.",other_number
+S033-worker-roman_urdu,S033,worker,roman_urdu,main pohancha tha cancel customer ne kiya,
+S033-worker-urdu,S033,worker,urdu,بھائی جان میں ان کے گیٹ پر کھڑا تھا، انہوں نے ہی کہا رہنے دو، اور کینسل بھی انہی کی طرف سے ہوا۔,
+S033-worker-mixed,S033,worker,mixed,sir location pe to main time se ponch gya tha guard se b pocho upar se msg aya k rehne do plan change ho gya hai to cancel unki side se hua na mera is me kya falt hai mera to petrol bhi gya aur sara din bhi,typo
+S034-customer-english,S034,customer,english,"patches everywhere on the walls, you can see the old green through the new paint. And the rate we fixed was 18,000.",
+S034-customer-roman_urdu,S034,customer,roman_urdu,"Itna ghatya rang kiya hai ke haath lagao to utar raha hai!! 18000 me baat hui thi, iss se acha to main khud brush pakar leta",
+S034-customer-urdu,S034,customer,urdu,رنگ اکھڑ گیا ہے، طے اٹھارہ ہزار تھے,amount_in_words
+S034-customer-mixed,S034,customer,mixed,dekhen sir humari deal 18 hazar ki thi dono rooms ki aur finishing itni bekar hai ke guests ke samne sharam aati hai lines nazar aa rahi hain corners me drops jamay hue hain wife roz sunati hai ke ye kis painter ko utha laye thay,amount_in_words
+S034-worker-english,S034,worker,english,"Two rooms finished. Extra coat was extra money, he knows. Rest of payment I did not get.",other_number
+S034-worker-roman_urdu,S034,worker,roman_urdu,kaam mukamal ha ziyada coat alag se lagwaya unhon ne uske paise alag bnte hain aur meri baqi raqm abhi tak nahi di,typo
+S034-worker-urdu,S034,worker,urdu,دیکھیں جی پہلے سفید کی بات تھی پھر بیگم صاحبہ کو بیچ کام میں خیال آیا کہ ایک دیوار گہرے رنگ کی ہو، اس کا خرچہ اوپر سے بنتا ہے یہ میں نے اسی وقت بتا دیا تھا۔ دونوں کمرے مکمل کر کے چابی دی، اور بقایا پیسے ابھی تک نہیں دیے۔,
+S034-worker-mixed,S034,worker,mixed,"Painting 100% done hai, extra wall ka extra charge hai, balance abhi tak pending hai",other_number
+S035-customer-english,S035,customer,english,"I gave 1500, now he demands 2600",
+S035-customer-roman_urdu,S035,customer,roman_urdu,mai ne 1500 dye thy us ko poray ab kehta hai k 2600 bntay hain bhai ye kia tareeqa hai mai ne dukan daar se b pocha usne kaha itna to koi b nai leta nalka hi to tha koi mahal to ni bnana tha,typo
+S035-customer-urdu,S035,customer,urdu,نل لگانے کے ۱۵۰۰ میں نے دے دیے تھے۔ اب پلمبر صاحب ۲۶۰۰ مانگ رہے ہیں، یہ کہاں کا انصاف ہے؟,
+S035-customer-mixed,S035,customer,mixed,"Plumber ko 1500 pay kar diye, 10 minute baad app pe 2600 ki demand bhej di usne. Not fair at all.",other_number
+S035-worker-english,S035,worker,english,"The pipe inside the wall was rotten, I had to break and change it, that is separate work with separate price. He has not given that money.",
+S035-worker-roman_urdu,S035,worker,roman_urdu,pipe ka kharcha alag tha wo nahi mila,
+S035-worker-urdu,S035,worker,urdu,صاحب نل کا کام اور تھا پائپ کا کام اور ہے پائپ کے پیسے اوپر سے لگتے ہیں سب کو پتہ ہے مگر انہوں نے دیے نہیں اور اب فون بھی نہیں اٹھاتے,
+S035-worker-mixed,S035,worker,mixed,Sir concealed pipe ka kaam extra tha uski paymnt abhi tak recieve nahi hui mujhe,typo
+S036-customer-english,S036,customer,english,"The deal was for 6500 and 6500 is what I gave him, cash, in my drawing room. I have marked it in the app but he pressed that it is not right. I am a retired government officer, I do not cheat people over such things.",
+S036-customer-roman_urdu,S036,customer,roman_urdu,saray 6500 dediye usko jo tay hue thay,
+S036-customer-urdu,S036,customer,urdu,ساڑھے چھ ہزار میں بات پکی ہوئی تھی وہی ساڑھے چھ ہزار میں نے اس کو پکڑائے، اب کہتا ہے کم ملے۔ جھوٹا آدمی۔,amount_in_words
+S036-customer-mixed,S036,customer,mixed,Yaar electrician ko 6500 cash diya jo agreed amount thi us se ek rupee bhi kam nahi diya,
+S036-worker-english,S036,worker,english,only 2500 came into my hand and 4000 is still missing,
+S036-worker-roman_urdu,S036,worker,roman_urdu,"Dhai hazar diye thay mujhe, chaar hazar abhi baqi hain. Main wiring wala aadmi hoon sahab, hisab kitab mein kacha zaroor hoon lekin itna bhi nahi ke chaar hazar bhool jaun. Unse kahein apni jeb dekhein aur Allah se darein.",amount_in_words
+S036-worker-urdu,S036,worker,urdu,ڈھائی ہزار ملے، چار ہزار رہتے ہیں,amount_in_words
+S036-worker-mixed,S036,worker,mixed,Customer ne sirf 2500 transfer kiye aur baqi 4000 ka wait kar raha hoon 6 din ho gaye,other_number
+S037-customer-english,S037,customer,english,My cupboard is still without doors and shelves so it is not done and he has already taken advance from me,
+S037-customer-roman_urdu,S037,customer,roman_urdu,kam adhura hai advance bhi le chuka hai,
+S037-customer-urdu,S037,customer,urdu,الماری کے پلے ابھی تک نہیں لگے اور بڑھئی نے ایپ میں لکھ دیا کہ کام ہو گیا۔ کیسے ہو گیا بھائی؟ کپڑے فرش پر پڑے ہیں، بچے روز پوچھتے ہیں۔ ایڈوانس میں نے شروع میں ہی دے دیا تھا، غلطی کی شاید۔,
+S037-customer-mixed,S037,customer,mixed,Almari ka sirf dhancha khara hai doors aur drawers missing hain work complete nahi hai aur advance payment main de chuki hoon,
+S037-worker-english,S037,worker,english,"Fifteen thousand was the agreed amount and the cupboard is completely ready, I even polished the handles. He pressed the wrong button out of anger I think, because my helper parked the motorbike in front of his gate that day. Please ask him to open the app again.",amount_in_words
+S037-worker-roman_urdu,S037,worker,roman_urdu,almaari tayar khari hai puri ki puri 15000 ka soda hua tha,
+S037-worker-urdu,S037,worker,urdu,الماری مکمل ہے جناب اور سودا پندرہ ہزار کا ہوا تھا,amount_in_words
+S037-worker-mixed,S037,worker,mixed,"cupboard final ho chuka hai boss, agreed rate 15 thousand tha, colour bhi unki pasand ka lagaya",amount_in_words
+S038-customer-english,S038,customer,english,He dropped his wrench on my washbasin and now there is a crack from one end to the other,
+S038-customer-roman_urdu,S038,customer,roman_urdu,Geyser lagate waqt basin tor diya.,
+S038-customer-urdu,S038,customer,urdu,واش بیسن نیا لگوایا تھا ابھی پچھلے مہینے اور اس پلمبر کے ہاتھ سے اوزار گرا تو بیسن ٹوٹ گیا میں نے بولا تو کہنے لگا یہ پہلے سے ایسا تھا اب بتائیں ہم نئی چیز پہلے سے ٹوٹی ہوئی لگواتے ہیں کیا,
+S038-customer-mixed,S038,customer,mixed,sir mera imported basin crack ho gaya hai plumber ki laparwahi se aur wo maan hi nhi rha,typo
+S038-worker-english,S038,worker,english,"Sir, two thousand five hundred was decided for the geyser and I am still waiting for that two thousand five hundred. About the basin, I swear on my children I did not touch it. It was cracked before.",amount_in_words
+S038-worker-roman_urdu,S038,worker,roman_urdu,"jo 2500 tay hue thay wo 2500 abi tk nahi diye mujhe, basin maine nahi tora",typo
+S038-worker-urdu,S038,worker,urdu,طے ۲۵۰۰ تھے اور وہی ۲۵۰۰ نہیں دیے,
+S038-worker-mixed,S038,worker,mixed,"Geyser lagane ka 2500 final hua tha wo 2500 pending hai aur ye log basin ka blame mujh pe daal rahe hain, so sad",
+S039-customer-english,S039,customer,english,"250 per hour was fixed with her. I paid 2000 for the day. Kindly close this matter, I have a meeting.",
+S039-customer-roman_urdu,S039,customer,roman_urdu,dhai so ghanta tay tha aur do hazar usay usi din de diye thay ab nayi baat nikal li hai in logon ne kabhi khush nahi hona jitna marzi de do pichli wali maasi bhi aise hi karti thi har hafte paise barhane ki zid,amount_in_words
+S039-customer-urdu,S039,customer,urdu,طے ۲۵۰ گھنٹہ تھا، ۲۰۰۰ دے دیے,
+S039-customer-mixed,S039,customer,mixed,Maine to 2000 de diye maid ko because 250 hourly pe baat hui thi na,
+S039-worker-english,S039,worker,english,He gave me 1800 but two hours he did not count. My rate was decided 300 for one hour so 600 is still left with him.,other_number
+S039-worker-roman_urdu,S039,worker,roman_urdu,300 rupy ghanta tay hua tha. mujhe 1800 mily hain 600 rehte hain bas mera haq dila dein,typo
+S039-worker-urdu,S039,worker,urdu,آٹھ گھنٹے کام کیا بھائی۔ تین سو روپے گھنٹہ طے تھا، اٹھارہ سو پکڑا دیے اور چھ سو نہیں دیے۔ پوچھا تو کہتی ہیں چائے کا وقفہ کاٹا ہے، دو گھنٹے کی کون چائے پیتا ہے۔,amount_in_words;other_number
+S039-worker-mixed,S039,worker,mixed,hourly 300 final tha 1800 received 600 remaining,
+S040-customer-english,S040,customer,english,"nobody came, whole day wasted",
+S040-customer-roman_urdu,S040,customer,roman_urdu,electrician aaya hi nahi main office se chutti le ke baitha raha pura din bijli ke baghair guzra andhere me bachon ne homework kiya aur in sahab ka phone band tha shaam 7 baje tak intezar kiya phir mombatti jala ke khana khaya,other_number
+S040-customer-urdu,S040,customer,urdu,کاریگر نہیں آیا۔,
+S040-customer-mixed,S040,customer,mixed,Sir he never showed up mai gate pe wait krti rhi subah se,typo
+S040-worker-english,S040,worker,english,"I did come to the house, I accept I was late because my bike got a puncture near the canal, but I came. The guard wrote my name in his register.",
+S040-worker-roman_urdu,S040,worker,roman_urdu,late hua tha lekin pohncha zaror tha,typo
+S040-worker-urdu,S040,worker,urdu,وہ کہتے ہیں میں آیا ہی نہیں۔ میں گیا تھا جی، بارش کی وجہ سے دو گھنٹے دیر ہو گئی تھی۔,other_number
+S040-worker-mixed,S040,worker,mixed,Main unke ghar gaya tha haan thora late ho gaya traffic ki wajah se lekin koi door open hi nahi kar raha tha,
+S041-customer-english,S041,customer,english,I have already paid this man and my AC is again blowing hot air like a hair dryer,
+S041-customer-roman_urdu,S041,customer,roman_urdu,paisay bhi le gaya aur AC phir garam,
+S041-customer-urdu,S041,customer,urdu,دو دن ٹھیک چلا پھر وہی حال، اے سی سے پانی ٹپک رہا ہے اور کمرہ تنور بنا ہوا ہے۔ ابو کی طبیعت گرمی میں خراب ہو جاتی ہے۔ پیسے میں نے اسی وقت دے دیے تھے، شرافت کا صلہ ملا ہے یہ۔,other_number
+S041-customer-mixed,S041,customer,mixed,"AC ki cooling 2 days me hi khatam ho gayi jab ke payment main full kar chuka hoon, compressor bhi awaz kar raha hai",other_number
+S041-worker-english,S041,worker,english,Work is done and AC is working. Gas was extra to my labour and my full labour he is still holding.,
+S041-worker-roman_urdu,S041,worker,roman_urdu,gas ke paisay alag hotay hain ye to har koi janta hai meri mazdori puri nahi mili abhi aur kaam mai ne khatam kr dia tha filter b dho k lagaya outdoor b saaf kia garmi me chhat pe charha raha inho ne pani tak nahi pocha,typo
+S041-worker-urdu,S041,worker,urdu,کام مکمل، گیس کے پیسے اوپر، مزدوری باقی,
+S041-worker-mixed,S041,worker,mixed,"Sir job complete thi, cooling check karwa ke nikla. Gas refilling ke charges separate thay aur labour ki payment mujhe nahi mili",
+S042-customer-english,S042,customer,english,"We settled on 2000 a day and after two days he says now it is 2400 a day. What could I do, the floor was open and we were walking on cement in slippers. And even now the last row near the door has no tiles.",other_number
+S042-customer-roman_urdu,S042,customer,roman_urdu,"2000 tay, mangay 2400, kaam bhi adhura",
+S042-customer-urdu,S042,customer,urdu,دو ہزار دیہاڑی طے ہوئی تھی پھر چوبیس سو مانگنے لگا اور باتھ روم کا فرش آدھا ننگا چھوڑ دیا ہے,amount_in_words
+S042-customer-mixed,S042,customer,mixed,bhai scene ye hai ke agreed 2000 per day tha mistri ne beech me 2400 ki demand rakh di aur tiles ka kaam bhi complete nahi grouting reh gayi hai ab usko call karo to number busy jata hai,
+S042-worker-english,S042,worker,english,my daily wage 2400 he agreed on it and 2000 is left to give,
+S042-worker-roman_urdu,S042,worker,roman_urdu,chobees so dihari pe razi huay thy khud ab do hazar daba ke beth gaye hain,amount_in_words;typo
+S042-worker-urdu,S042,worker,urdu,۲۴۰۰ دیہاڑی طے تھی، ۲۰۰۰ ابھی رہتے ہیں,
+S042-worker-mixed,S042,worker,mixed,"Sahab ne khud app me agree press kiya tha 2400 per day pe. Ab final hisab me 2000 kam de rahe hain, bolte hain tiles seedhi nahi lagi. Main 20 saal se yahi kaam kar raha hoon sir, level laga ke har tile rakhi hai.",other_number
+S043-customer-english,S043,customer,english,I paid her the same evening. She was supposed to be here in the morning and showed up after lunch.,
+S043-customer-roman_urdu,S043,customer,roman_urdu,paise de diye thay warna itni der se aane pe kaun deta hai mera to sara din kharab hua machine laga ke bethi rahi kapray geelay pare rahe aur ye bibi dopahar ko nazar aayi subah ke bajaye,
+S043-customer-urdu,S043,customer,urdu,دیر سے آئی پھر بھی پیسے دیے,
+S043-customer-mixed,S043,customer,mixed,"Maid 4 hours late thi, maine kuch nahi kaha aur uski payment bhi us hi din clear kar di",other_number
+S043-worker-english,S043,worker,english,"The lady called me a thief in front of the whole street and threw my chadar at me. She gave me 500 only after all that washing. I have daughters, I want respect more than money.",
+S043-worker-roman_urdu,S043,worker,roman_urdu,500 pakra ke gaaliyan di mujhe,
+S043-worker-urdu,S043,worker,urdu,باجی نے مجھ پر ہاتھ اٹھایا اور گندی زبان استعمال کی پانچ سو روپے پکڑا کر گھر سے نکال دیا,amount_in_words
+S043-worker-mixed,S043,worker,mixed,baji boht rude thi mere sath shoting karti rahi poora time aur jaty hue 500 ka note diya bas,typo
+S044-customer-english,S044,customer,english,I paid him for the job and on top of that there was 950 more for the new lock,
+S044-customer-roman_urdu,S044,customer,roman_urdu,"Tala alag se 950 ka aya tha wo kharcha bhi mujh pe dala gaya. Baqi us ki mazdoori main de chuka hoon. Ab wo keh raha hai tale ke paise nahi milay, to phir wo rasid kis ne di thi mujhe dukan wali?",
+S044-customer-urdu,S044,customer,urdu,مزدوری دے دی، تالے کا ۹۵۰ الگ خرچہ,
+S044-customer-mixed,S044,customer,mixed,Carpenter ko paymnt kar di thi bhai aur lock ka extra 950 bhi laga hai jis ko app me rejct kar diya usne,typo
+S044-worker-english,S044,worker,english,"Lock was bought by me from my pocket, that is outside the door price. This money is still not returned to me and sir is saying he gave it. I am a small carpenter, every rupee matters in this month of fees and electricity bill.",
+S044-worker-roman_urdu,S044,worker,roman_urdu,lock ke pese alag se bante hain wo mjhe nahi mile,typo
+S044-worker-urdu,S044,worker,urdu,تالا میں نے اپنی جیب سے لیا تھا اس کا خرچہ دروازے کے کام سے الگ ہے اور وہ رقم مجھے نہیں ملی,
+S044-worker-mixed,S044,worker,mixed,"new lock extra hai, uski payment nahi mili",
+S045-customer-english,S045,customer,english,"The painter never turned up at my shop. I had shifted all the stock outside at six in the morning, asked my nephew to guard it, and then sat on a chair like a fool till evening.",other_number
+S045-customer-roman_urdu,S045,customer,roman_urdu,painter sahab tashreef hi nahi laye,
+S045-customer-urdu,S045,customer,urdu,دکان بند رکھی سارا دن اور رنگ والا آیا ہی نہیں,
+S045-customer-mixed,S045,customer,mixed,"Sunday ko shop close rakhi thi specially painter ke liye but he did not come at all, meri sale ka loss hua",
+S045-worker-english,S045,worker,english,yes I cancelled it myself because the man was abusing my mother on the phone,
+S045-worker-roman_urdu,S045,worker,roman_urdu,"Booking main ne khud cancel ki hai aur theek ki hai. Jo banda phone pe hi mujhe gaaliyan de us ke paas jaa ke main kya karun ga? Pehle bhi aik dukandar ne mujhe thappar mara tha pichle saal, ab main aisay logon se door rehta hoon.",
+S045-worker-urdu,S045,worker,urdu,گالیاں دیں اس لیے میں نے کینسل کیا,
+S045-worker-mixed,S045,worker,mixed,Main ne cancel kiya hai yes lekin reason ye hai ke owner ne mujhe threat kiya tha ke tangein tor dunga agar rang halka nikla,
+S046-customer-english,S046,customer,english,"The room is built, walls are standing, roof slab is on, everything is over. I gave him money for it too.",
+S046-customer-roman_urdu,S046,customer,roman_urdu,kamra ban gaya hai pura paise bhi de diye hain mazeed kya chahiye isko pata nahi kyun bolta hai ke kaam baqi hai shayad aur dihariyan lagana chahta hai main ne khud thekedaron ke sath 12 saal guzare hain mujhe sab samajh aati hai,other_number
+S046-customer-urdu,S046,customer,urdu,کمرہ مکمل تیار ہے، پیسے بھی دے چکا,
+S046-customer-mixed,S046,customer,mixed,kaam finsh ho chuka hai ji main ne us ko paymnet bhi kar di hai aur kitna drag karna hai,typo
+S046-worker-english,S046,worker,english,not finished sir two rows of bricks and the lintel still left and agreed wage was 2000 daily,other_number
+S046-worker-roman_urdu,S046,worker,roman_urdu,"Kaam pura nahi hua, dihari 2000 tay thi",
+S046-worker-urdu,S046,worker,urdu,چھت کا ایک کونا ابھی کھلا ہے اور پلستر بھی باقی ہے، بارش ہوئی تو سارا پانی اندر آئے گا۔ ہماری بات دو ہزار روپے روز پر پکی ہوئی تھی۔ انہوں نے جلدی میں بٹن دبا دیا، میں نے منع بھی کیا کہ ابھی چار دن کا کام ہے۔,amount_in_words;other_number
+S046-worker-mixed,S046,worker,mixed,Roof ka kaam incomplete hai isi liye maine app me not done dabaya aur 2000 per day final hua tha hamara,
+S047-customer-english,S047,customer,english,"Polish is sticky, your fingers leave marks on it. Two chairs out of six he has not even touched. And he turned up on Tuesday when I had called him for Sunday.",other_number
+S047-customer-roman_urdu,S047,customer,roman_urdu,der se aya polish kharab kaam bhi adhura,
+S047-customer-urdu,S047,customer,urdu,پالش چپک رہی ہے دو کرسیاں رہتی ہیں اور آیا بھی وعدے سے تین دن بعد,other_number
+S047-customer-mixed,S047,customer,mixed,"Dining table ki polish uneven hai, chairs half hi ki hain, aur Sunday ka time de kar Wednesday ko aaya tha carpenter",
+S047-worker-english,S047,worker,english,"Everything is polished, table and all chairs, complete. I got 6000 from sir, thank you.",
+S047-worker-roman_urdu,S047,worker,roman_urdu,6000 mile thay kam pora kar k dia tha jenab saari kursiyan ginwa kar dheen thi unke bete ko ab kehty hain reh gayi hain bhai agar reh gayi thi to us waqt bolty na me kahin bhaag thori raha tha dukan idhar hi he meri,typo
+S047-worker-urdu,S047,worker,urdu,مجھے اس کام کے چھ ہزار ملے ہیں اور کام مکمل کر کے دیا ہے پورا,amount_in_words
+S047-worker-mixed,S047,worker,mixed,job done 6k received,amount_in_words
+S048-customer-english,S048,customer,english,His ladder fell on our TV and the screen is gone and I had already paid him in full,
+S048-customer-roman_urdu,S048,customer,roman_urdu,"TV tor diya, paise bhi le gaya",
+S048-customer-urdu,S048,customer,urdu,لائٹیں لگاتے ہوئے سیڑھی سیدھی ٹی وی پر جا گری وہ ٹی وی میرے بیٹے نے دبئی سے بھیجا تھا سکرین پر اب صرف لکیریں آتی ہیں مزدوری تو میں نے پوری ادا کر دی تھی مگر اس نقصان کا کون ذمہ دار ہے,
+S048-customer-mixed,S048,customer,mixed,Mera 43 inch LED screen broken hai electrician ki ladder ki wajah se aur main usko payment bhi kar chuki thi,other_number
+S048-worker-english,S048,worker,english,"The ladder slipped and yes the TV broke, I am sorry for that from my heart. He gave me 2700 that day and we shook hands, so I thought the matter is over.",
+S048-worker-roman_urdu,S048,worker,roman_urdu,seerhi phisli or tv toot gya ghalti hui mujh se mujhe 2700 mile thy,typo
+S048-worker-urdu,S048,worker,urdu,ٹی وی ٹوٹ گیا، ستائیس سو ملے تھے,amount_in_words
+S048-worker-mixed,S048,worker,mixed,"LED ka nuksan mere helper se hua hai sir accident tha. 2700 cash mila tha mujhe, receipt nahi bani",
+S049-customer-english,S049,customer,english,5000 was the agreed amount but I gave 5500 out of my own goodness and see what I get in return,
+S049-customer-roman_urdu,S049,customer,roman_urdu,"tay 5000, diye 5500, phir bhi shikayat",
+S049-customer-urdu,S049,customer,urdu,پانچ ہزار میں معاملہ طے پایا تھا۔ میں نے خوشی سے ساڑھے پانچ ہزار ادا کیے، نیکی گلے پڑ گئی۔,amount_in_words
+S049-customer-mixed,S049,customer,mixed,"Dekhen agreement 5000 ka tha aur maine 5500 online send kiye hain transaction ka message bhi para hua hai mere phone me, plumber bolta hai nahi mile to wo apna account check kare please, main is umar me jhoot nahi bolta",
+S049-worker-english,S049,worker,english,"came, completed the tank, got no money",
+S049-worker-roman_urdu,S049,worker,roman_urdu,main subah 8 baje un ke ghar gaya tanki teesri manzil pe charhai sari fitting mukamal ki pani chala ke dikhaya aur akhir me kehne lage account me bhej dunga aaj 9 din ho gaye kuch nahi bheja bacha bemar hai dawai ke liye udhar uthaya hai,other_number
+S049-worker-urdu,S049,worker,urdu,گیا بھی، کام بھی مکمل کیا، پیسے نہیں ملے۔,
+S049-worker-mixed,S049,worker,mixed,sir mai khud unke ghar gya tha tank ki fitting complete krke nikla hu but payment abi tak nhi mili,typo
+S050-customer-english,S050,customer,english,"On the phone we agreed 1800. When the lights were back on he wanted 3000, and I was standing there with my baby crying in my arms. I told him show me where it is written. He had no answer.",
+S050-customer-roman_urdu,S050,customer,roman_urdu,1800 ki baat thi 3000 mangta hai,
+S050-customer-urdu,S050,customer,urdu,اٹھارہ سو پر راضی ہوا تھا اب تین ہزار سے نیچے بات ہی نہیں کرتا بہت لالچی نکلا,amount_in_words
+S050-customer-mixed,S050,customer,mixed,"Deal done thi 1800 me, ab wo 3 thousand dimand kar rha hai just because load shedding me kaam karna para",amount_in_words;typo
+S050-worker-english,S050,worker,english,"I finished the wiring and 3000 was the agreed price, he said ok to me in front of his driver",
+S050-worker-roman_urdu,S050,worker,roman_urdu,teen hazar tay hue thay aur bijli ka kaam poora kar ke nikla hoon,amount_in_words
+S050-worker-urdu,S050,worker,urdu,کام ختم کر دیا تھا۔ طے ۳۰۰۰ ہوا تھا، وہ ۱۸۰۰ کی بات ایک پنکھے والے پرانے کام کی تھی جو میں نے پچھلے سال ان کے بھائی کے گھر کیا تھا۔ اب دونوں کو ملا رہے ہیں۔,
+S050-worker-mixed,S050,worker,mixed,wiring complete hai aur rate 3000 final tha,
+S051-customer-english,S051,customer,english,"she never came to clean, who pressed done, a ghost?",
+S051-customer-roman_urdu,S051,customer,roman_urdu,Koi nahi aayi chimney saf karne,
+S051-customer-urdu,S051,customer,urdu,جھوٹ ہے سب، وہ آئی ہی نہیں تھی۔ میں سارا دن گھر پر تھی، گیٹ کی گھنٹی ایک بار بھی نہیں بجی۔ میری نند بھی ساتھ بیٹھی مٹر چھیل رہی تھی، بے شک اس سے پوچھ لیں۔,
+S051-customer-mixed,S051,customer,mixed,Sir wo lady hamare ghar visit karne hi nahi ayi koi aur ghar chali gayi hogi by mistake,
+S051-worker-english,S051,worker,english,"madam please, the chimney is shining now, all the grease removed, work complete from my side. Nineteen hundred was what we fixed and my daughter wrote it in the phone because I cannot read. I do not know why madam is saying like this about a poor woman.",amount_in_words
+S051-worker-roman_urdu,S051,worker,roman_urdu,"pura kaam kiya, 1900 tay hue thay",
+S051-worker-urdu,S051,worker,urdu,انیس سو میں ہامی بھری تھی ہم دونوں نے اور چمنی چولہا سب صاف کر کے کام مکمل کیا میں نے,amount_in_words
+S051-worker-mixed,S051,worker,mixed,kitchen cleaning completd thi baji aur 1900 hi final hua tha ap apna msg chek kar lein,typo
+S052-customer-english,S052,customer,english,I have given thirteen thousand in three parts even the extra two thousand for the drawers,amount_in_words;other_number
+S052-customer-roman_urdu,S052,customer,roman_urdu,13000 de chuka hoon mistri ko total aur us me 2000 wo bhi shamil hain jo daraz alag se banwane ke thay shuru me to usne bataya nahi tha ke extra lagay ga baad me bola main ne kaha chalo bana do rizq halal hai ab rone dhone ka kya faida,
+S052-customer-urdu,S052,customer,urdu,۱۳۰۰۰ دے دیے، درازوں کے ۲۰۰۰ اوپر تھے,
+S052-customer-mixed,S052,customer,mixed,"Full 13000 paid hai bhai, jis me drawers ka extra charge 2000 bhi incldued hai. Plz app me updat karwa dein, wo confirm nahi kar raha",typo
+S052-worker-english,S052,worker,english,"Eleven thousand was decided for the bed. Five thousand I received and six thousand he did not give, and when I ask he shows me his screen from far away. What can I see from there, I am old and my eyes are weak.",amount_in_words
+S052-worker-roman_urdu,S052,worker,roman_urdu,"11000 tay, 5000 mile, 6000 baqi",
+S052-worker-urdu,S052,worker,urdu,گیارہ ہزار کا پلنگ طے ہوا تھا پانچ ہزار دیے ہیں اور چھ ہزار دبا لیے ہیں لکڑی والے کا ادھار میرے سر پر ہے,amount_in_words
+S052-worker-mixed,S052,worker,mixed,Bed ka rate 11 hazar final tha mjhe 5 hazar mila hai baqi 6 hazar customr nahi de raha,amount_in_words;typo
+S053-customer-english,S053,customer,english,First he did not come. Then when I asked him politely he used such words for my wife that I cannot type them here.,
+S053-customer-roman_urdu,S053,customer,roman_urdu,aaya nahi aur ulta dhamkiyan de raha hai,
+S053-customer-urdu,S053,customer,urdu,اے سی والا آیا نہیں اور جب میں نے فون کیا تو چیخنے لگا کہ دوبارہ فون کیا تو تمہیں دیکھ لوں گا ہم شریف لوگ ہیں محلے میں رہتے ہیں بچیوں والا گھر ہے ایسی باتیں سن کر دل بیٹھ جاتا ہے,
+S053-customer-mixed,S053,customer,mixed,"Technician aya hi nahi aur phone pe mujhse itna misbehave kiya, abusive language, I was shocked honestly",
+S053-worker-english,S053,worker,english,"I went to that house, sir. The customer opened the door only half, called me a dog and shut it. In the app I pressed by mistake that I did not go, because I was upset and my hands were shaking, now I do not know how to change it.",
+S053-worker-roman_urdu,S053,worker,roman_urdu,"gaya tha, dhakke de kar nikala gaya",
+S053-worker-urdu,S053,worker,urdu,میں پہنچا تو صاحب نے گالی دی اور کہا نکل جاؤ,
+S053-worker-mixed,S053,worker,mixed,bhai me un k ghar gya tha servic kit le kr lekin customr ne itni insult ki sab k samne k me wapis a gya,typo
+S054-customer-english,S054,customer,english,The time was 10 in the morning and she walked in at 5 when I was leaving for a wedding. She already has her advance from me.,other_number
+S054-customer-roman_urdu,S054,customer,roman_urdu,advance diya tha phir bhi late aayi,
+S054-customer-urdu,S054,customer,urdu,ہفتے کا دن رکھا تھا اتوار کو پہنچی اور اس وقت گھر میں مہمان بیٹھے تھے اب میں ان کے نیچے سے قالین کیسے کھینچتی ایڈوانس بھی میں پہلے ہی دے چکی تھی سمجھ نہیں آتی ان لوگوں کو وقت کی قدر کیوں نہیں,
+S054-customer-mixed,S054,customer,mixed,Wo next day aayi thi jab ke booking Saturday ki thi aur advnce payment main de chuki thi alredy,typo
+S054-worker-english,S054,worker,english,"I was at her door with brush and soap. Nobody should say I did not go. Our price was 3,500.",
+S054-worker-roman_urdu,S054,worker,roman_urdu,"Main gayi thi, 3500 tay hue thay",
+S054-worker-urdu,S054,worker,urdu,ساڑھے تین ہزار میں دو قالین دھونے کی بات ہوئی تھی اور میں گئی تھی باجی خود گیٹ پر ملیں بولیں آج نہیں,amount_in_words;other_number
+S054-worker-mixed,S054,worker,mixed,"Main apni beti ke sath unke ghar gayi thi, rickshaw ka kiraya bhi apni pocket se diya. Final rate 3500 tha dono carpets ka, aur ab app keh rahi hai ke main aayi hi nahi? Ye kaisa system hai, gareeb ki koi sunta nahi.",
+S055-customer-english,S055,customer,english,after the first rain water is dripping in the same place and the parapet side he left without any treatment at all,
+S055-customer-roman_urdu,S055,customer,roman_urdu,"Chhat phir se tapakti hai, kaam bhi adhura",
+S055-customer-urdu,S055,customer,urdu,بارش ہوئی تو چھت پھر سے ٹپکنے لگی، بالٹیاں رکھی ہوئی ہیں کمرے میں۔ آدھی چھت پر تو اس نے مصالحہ ڈالا ہی نہیں، کہتا تھا کل کروں گا۔ وہ کل تین ہفتے سے نہیں آئی۔,other_number
+S055-customer-mixed,S055,customer,mixed,leakage phir se start ho gayi hai and work bhi half chor diya contractor ne total waste,
+S055-worker-english,S055,worker,english,"Complete roof done in three days, sir. Not one rupee came to me.",other_number
+S055-worker-roman_urdu,S055,worker,roman_urdu,teen din dhoop me jal ke chhat ka kaam mukammal kia ha ab tak mazdori nai di mere do larke b kaam pe thy unko me ne apni jeb se kharcha dia he jab b phone karo kehte hain barish ane do phir dekhain ge yani barish na ho to hum bhookay mar jayen,other_number;typo
+S055-worker-urdu,S055,worker,urdu,چھت مکمل کر دی تھی، مزدوری نہیں ملی,
+S055-worker-mixed,S055,worker,mixed,Roof treatment 100% complete hai but abhi tak koi payment nahi hui main wait kar raha hoon bas,other_number
+S056-customer-english,S056,customer,english,"He has 4000 of mine since last month, the price was settled at 15000, and he never once set foot in my kitchen. Then last night I get a notification, he has cancelled the job. My daughter's engagement is in nine days and there is no place to keep even a cup.",other_number
+S056-customer-roman_urdu,S056,customer,roman_urdu,15000 tay 4000 advance diya aaya nahi aur khud hi cancel kar di booking,
+S056-customer-urdu,S056,customer,urdu,پندرہ ہزار میں کچن کا کام طے تھا چار ہزار میں نے دے دیے وہ بندہ آیا نہیں اور پھر خود ہی بکنگ کینسل کر دی,amount_in_words
+S056-customer-mixed,S056,customer,mixed,"Kitchen cabinets ka rate 15k final tha, 4k advance transfer kiya, banda aya hi nahi, phir usne booking cancel maar di. Wah bhai wah",amount_in_words
+S056-worker-english,S056,worker,english,"booking got cancelled, I only received 2000",
+S056-worker-roman_urdu,S056,worker,roman_urdu,aari se haath kat gaya tha doctor ne aik mahina kaam se mana kiya hai is wajah se booking cancel ho gayi advance ke 2000 mile thay mujhe wo lakri lene me lag gaye rasid meri dukan pe pari hai jab chahen aa ke dekh len,
+S056-worker-urdu,S056,worker,urdu,بکنگ منسوخ ہو گئی ہے کیونکہ میرے ہاتھ میں چوٹ لگ گئی تھی، تین انگلیوں پر پٹی ہے۔ ایڈوانس کے دو ہزار مجھے ملے تھے۔,amount_in_words;other_number
+S056-worker-mixed,S056,worker,mixed,Sir hath injured hai mera isliye booking cancel hui advance 2000 recieve hua tha mjhe,typo
+S057-customer-english,S057,customer,english,"1300 paid, same day, in cash",
+S057-customer-roman_urdu,S057,customer,roman_urdu,"Main ne is ko pure 1300 diye hain aur chai bhi pilayi thi. Bacha to sirf dekh raha tha, us ne machine ko haath tak nahi lagaya, ye apni purani kharab machine mere khate me dalna chahta hai. Allah poochay ga.",
+S057-customer-urdu,S057,customer,urdu,۱۳۰۰ دے چکا ہوں بھائی,
+S057-customer-mixed,S057,customer,mixed,Carpenter ko 1300 ki payment kar di thi usi waqt baqi uski machine ka mujhe koi idea nahi,
+S057-worker-english,S057,worker,english,"My drill machine fell from his son's hand and it is dead now, it does not start. Who will buy me a new one? I was also not paid, sir, and without the machine I am sitting at home since five days like a useless man.",other_number
+S057-worker-roman_urdu,S057,worker,roman_urdu,"drill bache ne tor di, mazdoori nahi mili",
+S057-worker-urdu,S057,worker,urdu,صاحب کے بیٹے نے میری مشین اٹھا کر فرش پر گرا دی موٹر جل گئی اس کی اور کام کے پیسے بھی نہیں دیے گئے,
+S057-worker-mixed,S057,worker,mixed,mera drill machine damage ho gya hai unke bachy ki wajah se upar se meri paymnt bhi nhi di,typo
+S058-customer-english,S058,customer,english,the man is asking 11500 for one gate when we shook hands on 7500,
+S058-customer-roman_urdu,S058,customer,roman_urdu,saarhe saat hazar tay hue thay ab gyarah hazar paanch so maang raha hai bolta hai zang zyada tha bhai zang to tumhe pehle din nazar nahi aya tha kya main ne to photo bhi bheji thi sab kuch dikhaya tha,amount_in_words
+S058-customer-urdu,S058,customer,urdu,طے ۷۵۰۰ ہوئے، مانگ رہا ہے ۱۱۵۰۰,
+S058-customer-mixed,S058,customer,mixed,Painter نے app میں 11500 کی request بھیج دی ہے جبکہ 7500 پر agree ہوا تھا,
+S058-worker-english,S058,worker,english,"He gave me 4000 so far. The grill on the upper side was not in the talk, that is 3500 more, because I must scrape the rust with my hand for two days. My fingers are bleeding, sir, and he thinks it is a small thing.",other_number
+S058-worker-roman_urdu,S058,worker,roman_urdu,"4000 mile hain, grill ke 3500 alag hain",
+S058-worker-urdu,S058,worker,urdu,چار ہزار مل چکے ہیں اور زنگ اتارنے کے ساڑھے تین ہزار اوپر سے لگیں گے یہ میں پہلے بھی بتا چکا ہوں,amount_in_words
+S058-worker-mixed,S058,worker,mixed,"painter hun bhai magician nahi, extra grill ka kaam 3500 ka hai aur abhi tak 4000 recive kiye hen mene",typo
+S059-customer-english,S059,customer,english,Motor again making noise and no water upstairs and for this he charged me extra for a new part also,
+S059-customer-roman_urdu,S059,customer,roman_urdu,"motor phir band, capacitor ka kharcha alag dala",
+S059-customer-urdu,S059,customer,urdu,موٹر دو دن چلی پھر بند ہو گئی بچے سکول بغیر نہائے جا رہے ہیں پرزے کا خرچہ اس نے الگ سے ڈالا تھا اور وہی پرزہ اب جلنے کی بو دے رہا ہے ہم کرائے دار لوگ ہیں مالک مکان بھی ہماری نہیں سنتا,other_number
+S059-customer-mixed,S059,customer,mixed,"reparing bilkul bekar nikli hai motor ki, water presure bilkul nahi, aur extra parts ka kharcha bhi alag se lagaya tha is ne",typo
+S059-worker-english,S059,worker,english,repair completed same day and rate was 2800 as agreed,
+S059-worker-roman_urdu,S059,worker,roman_urdu,"Kaam mukammal kar ke diya tha aur 2800 tay hua tha. Unke ilaqe me bijli ka voltage itna kam aata hai ke koi bhi motor do mahine se zyada nahi chalti, pehle bhi aik aur plumber ki banayi hui motor jal chuki hai unki. Is me mera kya gunah?",other_number
+S059-worker-urdu,S059,worker,urdu,۲۸۰۰ میں بات ہوئی تھی، کام پورا کیا,
+S059-worker-mixed,S059,worker,mixed,motor ka kaam final kar diya tha 2800 agreed tha voltage ka issue unka apna hai,
+S060-customer-english,S060,customer,english,"work is finished and 4200 is paid, what else does he want from me",
+S060-customer-roman_urdu,S060,customer,roman_urdu,kaam khatam 4200 de diye baat khatam,
+S060-customer-urdu,S060,customer,urdu,کام تو اس نے پورا کر دیا تھا، اس کی تعریف کرتا ہوں۔ میں نے بیالیس سو روپے لفافے میں ڈال کر دیے، لفافے پر تاریخ بھی لکھی تھی۔ اب پتہ نہیں راستے میں کہاں گرا آیا، کہتا ہے لفافہ ہلکا تھا۔,amount_in_words
+S060-customer-mixed,S060,customer,mixed,Electrician ne kaam complete kar diya tha aur maine usko 4200 de diye thy bank app ka screnshot b hai mere pas,typo
+S060-worker-english,S060,worker,english,"Sir all points are done, I finished at night with a torch in my mouth. Still 1500 is not given to me. I pressed something in the app which I did not understand, maybe it says I got it, but I did not get it.",
+S060-worker-roman_urdu,S060,worker,roman_urdu,"1500 nahi mile, kaam pura kar diya tha",
+S060-worker-urdu,S060,worker,urdu,پندرہ سو روپے نہیں دیے گئے مجھے حالانکہ بورڈ کا سارا کام مکمل ہے,amount_in_words
+S060-worker-mixed,S060,worker,mixed,board کا کام complete ہو گیا تھا مگر 1500 ابھی تک pending ہے 3 دفعہ reminder دے چکا ہوں,other_number
+S061-customer-english,S061,customer,english,we shook hands on 4500 for fitting the split unit and before even opening the box he sends me 6000 in the app like it is nothing,
+S061-customer-roman_urdu,S061,customer,roman_urdu,baat 4500 pe hui maang 6000 raha hai,
+S061-customer-urdu,S061,customer,urdu,میں ایک ریٹائرڈ آدمی ہوں، حساب کتاب کا پکا۔ اے سی لگوانے کے ساڑھے چار ہزار پر ہم دونوں راضی ہوئے تھے، اب کاریگر صاحب فرما رہے ہیں کہ چھ ہزار نکالو ورنہ یونٹ دیوار پر نہیں چڑھے گا۔ یہ کہاں کا انصاف ہے؟,amount_in_words
+S061-customer-mixed,S061,customer,mixed,deal 4500 ki final thi ab technician keh raha hai 6000 transfer karo warna installation nahi hogi itna difference kis cheez ka hai yaar,
+S061-worker-english,S061,worker,english,"Sir the rate was 5000. Her outdoor unit goes on the roof so 10 feet more copper pipe is needed and that pipe is 1000 on top, I am not making anything from it.",other_number
+S061-worker-roman_urdu,S061,worker,roman_urdu,5000 mai haan hui thi lekin chat uper hai to pipe zyada lgega uska 1000 alag se bnta hai koi zulm to nhi kiya mene,typo
+S061-worker-urdu,S061,worker,urdu,پانچ ہزار طے ہوا تھا اور تانبے کا پائپ الگ ایک ہزار کا آئے گا,amount_in_words
+S061-worker-mixed,S061,worker,mixed,"Installation 5k fixed thi, extra pipe 1k",amount_in_words
+S062-customer-english,S062,customer,english,He has taken 5000 from me already and the back room is still only half painted. I am not a bank.,
+S062-customer-roman_urdu,S062,customer,roman_urdu,paanch hazar de chuki hu 2 dafa mai aur kamra abi tak adhoora para hai store wali deewar pe to brush bhi ni laga or ye admi ulta mjhe kehta hai hisab karo,amount_in_words;other_number;typo
+S062-customer-urdu,S062,customer,urdu,۵۰۰۰ دے دیے کام ادھورا ہے,
+S062-customer-mixed,S062,customer,mixed,"Maine total 5000 pay kiya hai, cash. Painting incomplete hai, doosra room khud dekh lein aa ke.",
+S062-worker-english,S062,worker,english,"madam only gave me two thousand advance, rate was eighteen hundred a day, five thousand two hundred is still with her",amount_in_words
+S062-worker-roman_urdu,S062,worker,roman_urdu,Dihari 1800 tay thi. Haath mein aaye sirf 2000. Baqi 5200 ka poocho to kehte hain sahab bahar gaye hain.,
+S062-worker-urdu,S062,worker,urdu,السلام علیکم جناب میں رنگ والا ہوں اٹھارہ سو روپے دیہاڑی کی بات ہوئی تھی شروع میں دو ہزار پکڑائے گئے اس کے بعد سے بس کل آنا کل آنا پانچ ہزار دو سو روپے آج تک نہیں ملے میرے بچوں کی فیس رکی ہوئی ہے,amount_in_words
+S062-worker-mixed,S062,worker,mixed,daily 1800 final hua tha advance 2000 mila remaning 5200 pending hai 3 hafte se customer bs msg seen kr k chor deta hai,other_number;typo
+S063-customer-english,S063,customer,english,the plumber never turned up,
+S063-customer-roman_urdu,S063,customer,roman_urdu,subah se ghar baitha raha daftar se chutti bhi ki magar plumber nahi aya,
+S063-customer-urdu,S063,customer,urdu,انتظار کرتے کرتے شام ہو گئی، بچے ٹھنڈے پانی سے نہائے، کوئی نہیں آیا۔ اب کہتے ہیں کہ گھر بند تھا، ہمارا گھر تو کبھی بند ہوتا ہی نہیں، اماں ہر وقت اندر ہوتی ہیں۔,
+S063-customer-mixed,S063,customer,mixed,geyser 4 din se leak kar raha hai and banda aya hi nahi koi update bhi nahi di,other_number
+S063-worker-english,S063,worker,english,"I reached the house at 10 and rang the bell many times, nobody opened. So I cancelled it myself, what else could I do?",other_number
+S063-worker-roman_urdu,S063,worker,roman_urdu,me ghar tak gya tha tala lga hua tha is lye booking khud cancel ki,typo
+S063-worker-urdu,S063,worker,urdu,گیا تھا، تالا ملا، میں نے منسوخ کی,
+S063-worker-mixed,S063,worker,mixed,"Dekhein main bike pe itni door se aya, gate pe 20 minute wait kiya, customer ka phone bhi off ja raha tha. Petrol bhi apna, time bhi apna. Phir maine hi app se cancel kar diya, is mein meri kya ghalti",other_number
+S064-customer-english,S064,customer,english,paid him every rupee and now three tiles sound hollow and water stands in the corner instead of going to the drain,other_number
+S064-customer-roman_urdu,S064,customer,roman_urdu,pese poore le gaya farsh tedha hai,
+S064-customer-urdu,S064,customer,urdu,ٹائلیں ایک ہفتے میں اکھڑنے لگیں حالانکہ میں پوری رقم ادا کر چکا ہوں,
+S064-customer-mixed,S064,customer,mixed,"Bathroom ki tiles level mein nahi hain, grout bhi nikal raha hai. Payment main full kar chuka hun so please mujhe batayen ab ye theek kaun karega, kyun ke next week guests aa rahe hain aur wife ne ghar sar pe uthaya hua hai",
+S064-worker-english,S064,worker,english,floor is complete and I got 12000,
+S064-worker-roman_urdu,S064,worker,roman_urdu,"Janab kaam mukammal kar ke diya hai, ek ek tile dhaage se seedhi rakhi. Mujhe 12000 mile hain bas. Ab agar koi geele farsh pe agle hi din bhari almari ghaseete to is ki zimedari mistri pe kaise daal rahe hain",
+S064-worker-urdu,S064,worker,urdu,پندرہ سال سے یہی کام کر رہا ہوں جی۔ فرش مکمل ہو گیا تھا، بارہ ہزار مجھے ملے، حساب ختم۔,amount_in_words;other_number
+S064-worker-mixed,S064,worker,mixed,work complete hy 12 hazar recieve kiye thy mene us k bad koi contact ni hua,amount_in_words;typo
+S065-customer-english,S065,customer,english,she screamed at my mother who is 78 and left the kitchen undone,other_number
+S065-customer-roman_urdu,S065,customer,roman_urdu,"Meri ammi ko us ne itni baatein sunayin ke wo ro parin, awaz gali tak ja rahi thi. Bawarchi khana waise ka waisa para hai, sirf jharoo de kar chali gayi. Ham ne kabhi kisi kaam wali se is tarah baat nahi ki",
+S065-customer-urdu,S065,customer,urdu,بدزبان عورت ہے، صفائی بھی آدھی چھوڑ گئی,
+S065-customer-mixed,S065,customer,mixed,"Maid ka attitude bohat rude tha, mere bachon ke samne chillayi and do bathrooms clean kiye baghair hi nikal gayi.",other_number
+S065-worker-english,S065,worker,english,"My work was complete, every room. It was 500 for one hour, ask her.",
+S065-worker-roman_urdu,S065,worker,roman_urdu,safai poori ki thi ji aur 500 ghanta tay tha,
+S065-worker-urdu,S065,worker,urdu,میں غریب عورت ہوں سچ بولوں گی سارا گھر چمکا دیا کوئی کام باقی نہیں چھوڑا پانچ سو روپے گھنٹے کی بات تھی باجی سے اور اونچی آواز میں تو میں اپنے بچوں سے بھی نہیں بولتی,amount_in_words
+S065-worker-mixed,S065,worker,mixed,baji ne khud 500 per hour confirm kia tha me ne sara kaam finish krke hi chutti ki thi 3 bje,other_number;typo
+S066-customer-english,S066,customer,english,i gave him 3500 in his hand,
+S066-customer-roman_urdu,S066,customer,roman_urdu,"3500 diye hain, gin ke diye hain, mera beta gawah hai",
+S066-customer-urdu,S066,customer,urdu,اللہ کو جان دینی ہے، پینتیس سو روپے میں نے خود اس لڑکے کی ہتھیلی پر رکھے تھے جب وہ اوزار سمیٹ رہا تھا۔ اب وہ مکر رہا ہے تو میں کیا کروں، رسید لینے کا تو کبھی خیال ہی نہیں آیا۔,amount_in_words
+S066-customer-mixed,S066,customer,mixed,"Payment 3500 easypaisa se nahi, cash ki thi. Jhoot bol raha hai wo.",
+S066-worker-english,S066,worker,english,"Not one rupee has reached me. We had settled on 4000 for the cupboard doors, new hinges included.",
+S066-worker-roman_urdu,S066,worker,roman_urdu,4 hazar pe baat pakki hui thi or mjhe abi tak kuch nai mila,amount_in_words;typo
+S066-worker-urdu,S066,worker,urdu,چار ہزار کی بات تھی، ملا کچھ نہیں,amount_in_words
+S066-worker-mixed,S066,worker,mixed,sir amount 4000 decide hui thi drawing room mein baith ke chai bhi pilayi thi unhon ne lekin paison ke time pe kehte hain ke de diye jabke na mere account mein kuch aya na jeb mein aap khud check kar lein,
+S067-customer-english,S067,customer,english,"Two of the five lights were never fitted and hang by their wires, and he showed up three hours after the time we had fixed. My shop opens at 9, people were standing in the dark.",other_number
+S067-customer-roman_urdu,S067,customer,roman_urdu,kam pora ni hua or late b aya,typo
+S067-customer-urdu,S067,customer,urdu,دکان میں پانچ بلب لگنے تھے تین لگے ہیں اور صبح کا کہہ کر عصر کے بعد آئے,other_number
+S067-customer-mixed,S067,customer,mixed,"Electrician ne monday ko ana tha, tuesday ko aya. Aur kaam ab bhi pending hai, switch board khula para hai and staff ke log wahan se guzarte hain, bohat risky hai, kisi ko current lag gaya to?",
+S067-worker-english,S067,worker,english,"all the lights are done, he gave 500",
+S067-worker-roman_urdu,S067,worker,roman_urdu,"Kaam mukammal hai ji, main ne khud har light jala ke dikhayi. Paise poochen to 500 mile hain, us mein to sirf taar aati hai.",
+S067-worker-urdu,S067,worker,urdu,مجھے پانچ سو ملے ہیں حالانکہ کام ختم کر کے دیا ہے میں نیا کاریگر ہوں شاید اسی لیے لوگ سمجھتے ہیں کہ یہ چپ رہے گا,amount_in_words
+S067-worker-mixed,S067,worker,mixed,work 100% done hai bhai unho ne button galat daba dia hoga or 500 recieve hue thy bs,other_number;typo
+S068-customer-english,S068,customer,english,he cracked my mirror with his drill,
+S068-customer-roman_urdu,S068,customer,roman_urdu,"Shaadi ka sheesha tha wo, meri saas ne diya tha. Naye beesan ke chakkar mein us ka naas maar diya. Paise ki baat nahi hai, dil dukhta hai, aisi cheez dobara nahi banti.",
+S068-customer-urdu,S068,customer,urdu,بیسن لگاتے ہوئے آئینہ توڑ دیا اور معذرت کا ایک لفظ نہیں کہا,
+S068-customer-mixed,S068,customer,mixed,basin install karte waqt mirror crack kar diya pura 4 feet ka tha market mein ab waisa milta bhi nahi,other_number
+S068-worker-english,S068,worker,english,"Basin is fixed, no leak, job over. But she kept back part of my money because of some mirror which was already cracked before I touched that wall, look at the photos properly.",
+S068-worker-roman_urdu,S068,worker,roman_urdu,kaam khatam kar dia paise pore nahi diye,
+S068-worker-urdu,S068,worker,urdu,بیسن لگ گیا، پانی چل گیا، کام مکمل۔ میرے پیسوں میں سے کچھ روک لیے انہوں نے، یہ ناانصافی ہے۔,
+S068-worker-mixed,S068,worker,mixed,mene job complete kr di thi but customer ne full payment ni ki kehti hai pehle mirror lao bhai mirror ko mene chua b nahi,typo
+S069-customer-english,S069,customer,english,deal was 5000 and I paid 5000,
+S069-customer-roman_urdu,S069,customer,roman_urdu,"Bhai sahab teen AC ki service ke paanch hazar tay hue thay, wahi paanch hazar main ada kar chuka hun, ab ye naya hisab kahan se nikal aya.",amount_in_words;other_number
+S069-customer-urdu,S069,customer,urdu,میں نے پانچ ہزار دیے کیونکہ پانچ ہزار ہی طے تھے اس سے اوپر کا مجھے کوئی علم نہیں,amount_in_words
+S069-customer-mixed,S069,customer,mixed,rate 5k fix hua and maine same day 5k online bhej diya tha screenshot mere paas hai,amount_in_words
+S069-worker-english,S069,worker,english,"Three ACs serviced, everything finished the same evening. New rate was 6500 because one unit had a dead bird and so much dirt inside. I received 5000, so 1500 is left and he does not pick up.",other_number
+S069-worker-roman_urdu,S069,worker,roman_urdu,6500 tay 5000 mile 1500 baqi kaam mukammal,
+S069-worker-urdu,S069,worker,urdu,کام تو اسی دن ختم ہو گیا تھا جناب۔ ساڑھے چھ ہزار طے ہوئے، پانچ ہزار وصول ہوئے، پندرہ سو ابھی تک نہیں دیے گئے۔ میں بیمار آدمی ہوں، روز روز چکر نہیں لگا سکتا۔,amount_in_words
+S069-worker-mixed,S069,worker,mixed,service complete hogai thi final price 6500 thi jis me se 5000 aye hen aur 1500 abhi tk clear ni hue,typo
+S070-customer-english,S070,customer,english,"The paint comes off on my hands, and the back side of the gate he never painted at all!",
+S070-customer-roman_urdu,S070,customer,roman_urdu,gate ka rang dhoop mai ur gya hai or pichli taraf to ki hi nahi kaam adha chor ke bhaag gya aise logon ko app pe rakhte kyun ho mai to mohalle mai sab ko mana karungi,typo
+S070-customer-urdu,S070,customer,urdu,رنگ اتر رہا ہے، آدھا گیٹ باقی ہے,
+S070-customer-mixed,S070,customer,mixed,paint quality bilkul third class hai jagah jagah patches hain aur 2 grills baqi reh gayi hain jo us ne complete nahi ki,other_number
+S070-worker-english,S070,worker,english,"i finished the gate, only it rained on Friday so I went a day late",
+S070-worker-roman_urdu,S070,worker,roman_urdu,"Assalam o alaikum. Gate mukammal rang diya hai do coat ke sath. Haan ye manta hun ke jumeraat ki bajaye hafte ko aya, barish thi to lohe pe rang kaise karta, aap khud insaf karen.",other_number
+S070-worker-urdu,S070,worker,urdu,کام پورا ہے بس دیر سے پہنچا تھا,
+S070-worker-mixed,S070,worker,mixed,"Gate ready hai, finish kar diya tha. Timing ki sorry, next day aya tha kyun ke mausam kharab tha.",
+S071-customer-english,S071,customer,english,"He took 500 in advance and nobody came. Two days we carried water from the neighbour in buckets, my husband has a bad back.",other_number
+S071-customer-roman_urdu,S071,customer,roman_urdu,500 pehle le liye phir shakal nahi dikhayi,
+S071-customer-urdu,S071,customer,urdu,موٹر والا نہیں آیا پانچ سو روپے ایڈوانس میں پہلے ہی دے چکی تھی,amount_in_words
+S071-customer-mixed,S071,customer,mixed,"I paid 500 advance through jazzcash, us ke baad banda gayab. Na aya na phone uthaya. Booking confirm hone ka kya faida phir?",
+S071-worker-english,S071,worker,english,of course i came ask the guard the old man threw my tool bag on the road and used words for my family that i cannot type here,
+S071-worker-roman_urdu,S071,worker,roman_urdu,mai dopeher 2 bje unke ghar pohncha chacha bahir nikalte hi garam ho gye gaali di dhakka b diya bola daffa ho jao ab report krdi k banda aya hi nahi wah ji wah,other_number;typo
+S071-worker-urdu,S071,worker,urdu,میں آیا تھا، گالیاں سن کر واپس گیا,
+S071-worker-mixed,S071,worker,mixed,"location pe pohnch gya tha sir, live location b share ki thi. Unka behaviour thek nahi tha, sb ke samne mujhe chor kaha.",typo
+S072-customer-english,S072,customer,english,I have paid 6600 in three parts and I clearly remember that 2000 a day was the rate we both said yes to,other_number
+S072-customer-roman_urdu,S072,customer,roman_urdu,"2 hazar roz ki baat thi, 6600 de diye, aur kya chahiye",amount_in_words
+S072-customer-urdu,S072,customer,urdu,بیٹا میری عمر ستر سال ہے مجھ سے بھول ہو سکتی ہے مگر روز کے دو ہزار ہی طے ہوئے تھے اور میں کل ملا کر چھ ہزار چھ سو دے چکا ہوں ڈائری میں تاریخ کے ساتھ لکھا ہوا ہے,amount_in_words;other_number
+S072-customer-mixed,S072,customer,mixed,"per day 2000 decide tha, total 6600 de chuka",
+S072-worker-english,S072,worker,english,wall is finished 2200 not given,
+S072-worker-roman_urdu,S072,worker,roman_urdu,deewar 3 din me poori khari kr di plaster samait akhri dihari ke 2200 abi tak nai mile roz bolta hai kal parson,other_number;typo
+S072-worker-urdu,S072,worker,urdu,دیوار مکمل کھڑی ہے جناب، سیدھی اتنی کہ دھاگا رکھ کر دیکھ لیں۔ بائیس سو روپے رہتے ہیں، وہ نہیں دیے گئے۔ مزدور کو میں نے اپنی جیب سے دیہاڑی دی ہے، اب گھر میں آٹا تک ادھار پر آتا ہے۔,amount_in_words
+S072-worker-mixed,S072,worker,mixed,boundary wall complete ho gayi thi on time photos bhi upload hain 2200 ki last payment nahi mili app mein us ne likh diya ke paid hai magar mujhe to pata bhi nahi kis ko di hai,
+S073-customer-english,S073,customer,english,"Our first price was 7000, then suddenly he wanted 2000 more. I pressed the button only because my kitchen was lying open and my in-laws were invited for dinner. That is pressure, nothing else.",
+S073-customer-roman_urdu,S073,customer,roman_urdu,7000 tay kar ke 2000 oopar maang liye,
+S073-customer-urdu,S073,customer,urdu,سات ہزار پر زبان ہوئی تھی پھر دو ہزار اور مانگ لیے یہ کوئی طریقہ نہیں ہوتا,amount_in_words
+S073-customer-mixed,S073,customer,mixed,"Carpenter ke sath 7k final hua tha, beech kaam mein 2k zyada demand kar diya. Kitchen khula para tha so majboori thi.",amount_in_words
+S073-worker-english,S073,worker,english,the cabinets are finished and she has one more shelf than we planned so there was 2000 extra for wood and labour,
+S073-worker-roman_urdu,S073,worker,roman_urdu,naya khana bnwaya tha jis ka 2000 alag bnta tha baki kam sara mukamal krke dya he dekh lain ja kr,typo
+S073-worker-urdu,S073,worker,urdu,کام مکمل، اضافی الماری کے دو ہزار الگ,amount_in_words
+S073-worker-mixed,S073,worker,mixed,"Dekhen ji pehle sirf 4 cabinets thay, phir madam ne kaha ek corner rack bhi chahiye. Us ka material plus labour 2000 extra laga, aur main ne sab finish kar ke hi apna saman uthaya. Is mein ghalat kya hai?",other_number
+S074-customer-english,S074,customer,english,"After his repair it is the same ceiling, same drip, same bucket under it. I have held back 1500 from him and that is fair, no?",
+S074-customer-roman_urdu,S074,customer,roman_urdu,barish hui aur chat phir tapakne lagi isi liye 1500 rok liye hain main ne,
+S074-customer-urdu,S074,customer,urdu,چھت پھر ٹپکی تو پندرہ سو روک لیے,amount_in_words
+S074-customer-mixed,S074,customer,mixed,leakage solve nahi hui 2 barishein hui hain aur dono dafa bedroom mein balti rakhni pari 1500 abhi pay nahi kiye main ne and I think ye mera haq hai jab cheez hi theek nahi,other_number
+S074-worker-english,S074,worker,english,"I did finish the whole roof. It leaks again, I accept, but the water is from the neighbour's tank side.",
+S074-worker-roman_urdu,S074,worker,roman_urdu,chat ka kaam mein ne mukammal kiya tha ab dobara leak hai to main zuban deta hun phir se material laga dun ga magar thori mohlat den meri beti ki shadi hai is mahine,
+S074-worker-urdu,S074,worker,urdu,کام تو پورا کیا تھا پر سچ یہ ہے کہ پانی ابھی بھی رستا ہے، مجھے خود شرمندگی ہے۔,
+S074-worker-mixed,S074,worker,mixed,roof complete kia tha but chemical shayad expire tha is lye seepage wapis agai dealer se bt kr rha hu,typo
+S075-customer-english,S075,customer,english,"Appointment was for Saturday morning. He appears on Sunday night at 11 when we are sleeping, and after that he cancels the booking from his side as if it is our fault. Very strange people.",other_number
+S075-customer-roman_urdu,S075,customer,roman_urdu,agle din aya aur cancel us ne ki,
+S075-customer-urdu,S075,customer,urdu,پنکھا لگوانا تھا وقت شام پانچ بجے کا تھا صاحب رات کو تشریف لائے اور جب میں نے پوچھا کہ دیر کیوں تو انہوں نے اپنے فون سے بکنگ منسوخ کر دی,other_number
+S075-customer-mixed,S075,customer,mixed,"Time pe nahi aya, 3 hours late tha. Phir cancel bhi usi ne kiya app se, main ne nahi.",other_number
+S075-worker-english,S075,worker,english,"The customer cancelled it, not me! He shouted on the phone like I am his servant.",
+S075-worker-roman_urdu,S075,worker,roman_urdu,booking customer ne cancel ki hai mai ne nai phone pe itna bura bhala kaha mjhe k mera bhai b sun k hairan reh gya,typo
+S075-worker-urdu,S075,worker,urdu,منسوخ اس نے کیا، اوپر سے دھمکیاں دیں,
+S075-worker-mixed,S075,worker,mixed,"Mera record dekh lein 4 saal mein aik bhi complaint nahi. Is customer ne call pe abuse kiya, kaha ke tumhari aukaat kya hai, aur khud hi booking cancel karwa di. Ab blame mujh pe, ye to ziyadti hai na",other_number
+S076-customer-english,S076,customer,english,"She got her money in full that same night. She was the one who arrived at 7 when we had told her 4, and still my wife said nothing to her, ask anybody who was there.",other_number
+S076-customer-roman_urdu,S076,customer,roman_urdu,"late ayi, phir bhi poore paise diye",
+S076-customer-urdu,S076,customer,urdu,کسی نے کوئی بدتمیزی نہیں کی بی بی خود دو گھنٹے دیر سے آئی تھیں اور جاتے ہوئے اپنی رقم گن کر لے گئیں,other_number
+S076-customer-mixed,S076,customer,mixed,"Payment ho chuki hai, full and final. Cook late ayi thi kyun ke us ka pehle kisi aur ke ghar order tha, hamare mehmaan bhooke baithe rahe aur biryani market se mangwani pari, phir bhi hum ne issue nahi banaya.",
+S076-worker-english,S076,worker,english,Her son called me a thief in front of all the guests when a spoon was missing. And then they cut my money too.,
+S076-worker-roman_urdu,S076,worker,roman_urdu,mai ghar ghar roti pakane jati hu kabhi kisi ne aisa nahi bola baji ke bete ne mjhe jahil kaha marne ko haath uthaya upar se pese b pore nahi diye kehti hai tumse gilas toota tha,typo
+S076-worker-urdu,S076,worker,urdu,پیسے کم دیے اور گندی زبان استعمال کی,
+S076-worker-mixed,S076,worker,mixed,party khatam hui to payment incomplete thi jab pucha to unhon ne shout karna shuru kar diya aur bola get out,
+S077-customer-english,S077,customer,english,7000 agreed 7000 paid,
+S077-customer-roman_urdu,S077,customer,roman_urdu,sat hazar mai bt hui thi wo sat hazar mai de chuka hu 3 qiston mai ab is bande ka fone b ni uthaun ga,amount_in_words;other_number;typo
+S077-customer-urdu,S077,customer,urdu,جناب سات ہزار طے ہوئے، سات ہزار ادا ہوئے۔ میں سرکاری ملازم ہوں، ایک ایک روپے کی رسید سنبھال کر رکھتا ہوں، بس آخری والی رسید پر اس نے دستخط کرنے سے انکار کر دیا تھا، اس لیے یہ جھگڑا بن گیا۔,amount_in_words
+S077-customer-mixed,S077,customer,mixed,total 7000 decide hua tha and I have cleared the full 7000 last payment bhi usi din de di thi app mein entry mojood hai,
+S077-worker-english,S077,worker,english,"The bathroom is complete, commode, shower, mixer, all running. I got 5500 in two times, 2500 is not received. He shows me a picture of an envelope, what will I do with a picture?",other_number
+S077-worker-roman_urdu,S077,worker,roman_urdu,kaam khatam 5500 mile 2500 nahi mile,
+S077-worker-urdu,S077,worker,urdu,پچپن سو مل گئے تھے پچیس سو نہیں ملے کام میں نے اپنی طرف سے مکمل کر کے چابی بھی واپس کر دی تھی,amount_in_words
+S077-worker-mixed,S077,worker,mixed,"Fittings sari complete hain. Receive hua 5500, pending 2500. Customer se request hai ke please dobara yaad karein.",
+S078-customer-english,S078,customer,english,"Work is done and I am happy with it. We had said 1500 per day, nothing else to discuss.",
+S078-customer-roman_urdu,S078,customer,roman_urdu,"kaam ho gaya tha, dihari 1500 tay thi",
+S078-customer-urdu,S078,customer,urdu,پلستر دو دن میں ختم ہو چکا اور دیہاڑی پندرہ سو روپے مقرر ہوئی تھی مجھے سمجھ نہیں آ رہی کہ اس نے کیوں لکھ دیا کہ کام نہیں ہوا شاید کسی نے اس کے کان بھرے ہیں,amount_in_words;other_number
+S078-customer-mixed,S078,customer,mixed,"Bhai plaster finish ho gaya tha, hum ne to us pe paint bhi start karwa diya hai. Rate 1500 daily fix tha.",
+S078-worker-english,S078,worker,english,"sorry i pressed the wrong button, plaster is complete, but my money is still pending",
+S078-worker-roman_urdu,S078,worker,roman_urdu,"Mujhe ye app chalani nahi aati, bete ne kuch daba diya tha. Palastar do din mein mukammal ho gaya tha, us mein koi shak nahi. Baat sirf ye hai ke mazdoori poori nahi mili, us ke liye kis ko bolun?",other_number
+S078-worker-urdu,S078,worker,urdu,کام مکمل ہے پوری اجرت نہیں ملی,
+S078-worker-mixed,S078,worker,mixed,plaster 100% done hai mene ghalti se dusra option press kr dya tha asal masla payment ka hai wo puri nai ai,other_number;typo
+S079-customer-english,S079,customer,english,AC still blows hot air. On top of the bill he charged me separately for some capacitor.,
+S079-customer-roman_urdu,S079,customer,roman_urdu,gas bharwane ke baad bhi thandi hawa nahi ati aur jo purza lagaya us ka kharcha b alag se dena para,typo
+S079-customer-urdu,S079,customer,urdu,کولنگ زیرو، اور پرزے کے پیسے الگ لیے,
+S079-customer-mixed,S079,customer,mixed,"Sir garmi ka haal aap ko pata hai, 45 degree mein bache bemar ho rahe hain. Gas refill ke baad cooling sirf 2 din chali phir zero. Aur us ne ek part ka bhi extra charge kiya tha jo pehle bataya nahi gaya tha.",other_number
+S079-worker-english,S079,worker,english,job finished and gas pressure was checked with the meter in front of him 5000 was fixed between us because this gas is expensive now,
+S079-worker-roman_urdu,S079,worker,roman_urdu,kaam khatam hai 5 hazar ki baat thi,amount_in_words
+S079-worker-urdu,S079,worker,urdu,میں نے کام مکمل کیا اور فلٹر بھی مفت میں دھو دیے حالانکہ بات صرف گیس کی ہوئی تھی پانچ ہزار میں,amount_in_words
+S079-worker-mixed,S079,worker,mixed,"refilling complete krdi thi, final rate 5000 tha. Ab compressor purana hai to us mein mera kya qasoor, mene pehle din hi bta dia tha",typo
+S080-customer-english,S080,customer,english,1500 for the whole job is what he agreed and this morning he is asking 4000 in the app the man must think I am sitting on a gold mine or that widows do not know how to count,
+S080-customer-roman_urdu,S080,customer,roman_urdu,"1500 ki baat thi, ab 4000 maangta hai",
+S080-customer-urdu,S080,customer,urdu,پندرہ سو میں مان گیا تھا۔ اب چار ہزار کا مطالبہ ہے، بجلی والا ہے یا ڈاکو؟,amount_in_words
+S080-customer-mixed,S080,customer,mixed,electrician ne 1500 final kiya tha now he is asking 4000 bol raha hai ghante zyada lagen ge,
+S080-worker-english,S080,worker,english,"Rate is 800 for each hour and this was agreed. I have received 1000 up to now. The fault is deep in the old wiring, so work is not complete, I need to open the ceiling also.",
+S080-worker-roman_urdu,S080,worker,roman_urdu,800 ghanta tay hua tha 1000 mila hai abhi kaam baqi hai jaldi kis baat ki hai,
+S080-worker-urdu,S080,worker,urdu,آٹھ سو گھنٹہ طے، ہزار ملا، کام ادھورا,amount_in_words
+S080-worker-mixed,S080,worker,mixed,ghante ka 800 done hua tha customer se 1000 recieve hua he lekin kam complete ni hua abi 2 room ki wiring check krni he,other_number;typo
+S081-customer-english,S081,customer,english,three windows but only two have rails,other_number
+S081-customer-roman_urdu,S081,customer,roman_urdu,"Aik khirki ka parda abi tak ni latka, kaam adhura chor gya aur ulta apni machine ka rona ro raha hai",typo
+S081-customer-urdu,S081,customer,urdu,ہم نے اس کی مشین کو ہاتھ تک نہیں لگایا، جو مرضی قسم لے لیں۔ اصل بات یہ ہے کہ کام پورا نہیں ہوا، ڈرائنگ روم کی بڑی کھڑکی ویسے ہی پڑی ہے اور عید پر مہمان آنے ہیں۔,
+S081-customer-mixed,S081,customer,mixed,work incomplete hai yaar last window reh gayi,
+S081-worker-english,S081,worker,english,"My drill machine fell from their shaky stool and the body is cracked, it is the only one I own. The rails are all up, work complete, so who will pay for my drill now?",
+S081-worker-roman_urdu,S081,worker,roman_urdu,inke bache ne meri drill gira ke tor di parday ke rod to sab lag chuke thay kaam khatam tha tab ki baat hai,
+S081-worker-urdu,S081,worker,urdu,کام مکمل کیا، بدلے میں میری ڈرل ٹوٹی,
+S081-worker-mixed,S081,worker,mixed,rails install kr k job complete kr di thi lekin unke ghr ka voltage itna high tha k meri drill machine jal gai ab nai machine kahan se laun roz ka kam ruk gya hai,typo
+S082-customer-english,S082,customer,english,I already gave this painter 5000 and my nephew was standing next to me,
+S082-customer-roman_urdu,S082,customer,roman_urdu,mai ne 5000 ada kar diye hain,
+S082-customer-urdu,S082,customer,urdu,دیکھیں صاحب دکان کا شٹر رنگوایا تھا رنگ سے مجھے کوئی شکایت نہیں لڑکا بھی شریف ہے لیکن پانچ ہزار میں اسے دے چکا ہوں اب اگر اس کے گھر والے پوچھ رہے ہیں تو وہ ان کو سچ بتائے مجھے بیچ میں نہ گھسیٹے,amount_in_words
+S082-customer-mixed,S082,customer,mixed,"payment clear hai, 5k cash dia tha. Shop pe CCTV b laga hua he, chek krwa len",amount_in_words;typo
+S082-worker-english,S082,worker,english,"Shutter is painted fully, both sides. My 2000 is not given till today.",
+S082-worker-roman_urdu,S082,worker,roman_urdu,"Mein ne shutter ka kaam do hafte pehle khatam kar diya tha, sunehri patti bhi lagai. Do hazar mujhe nahi mile. Dukandar log chote bande ka haq aise hi maarte hain, phir masjid mein pehli saf mein khare hote hain.",amount_in_words;other_number
+S082-worker-urdu,S082,worker,urdu,دو ہزار نہیں ملے، شٹر مکمل ہے,amount_in_words
+S082-worker-mixed,S082,worker,mixed,shutter complete krdia bhai 2000 baqi hai wo nai dia phone b busy kr dete hen,typo
+S083-customer-english,S083,customer,english,"1500 advance given, door standing in the lobby, carpenter nowhere. He did not come on either of the 2 dates.",other_number
+S083-customer-roman_urdu,S083,customer,roman_urdu,1500 advance diya banda aaya hi nahi,
+S083-customer-urdu,S083,customer,urdu,دروازہ دو ہفتے سے دیوار کے ساتھ ٹکا ہوا ہے بڑھئی آیا ہی نہیں اور پندرہ سو ایڈوانس بھی میں اسے دے چکی ہوں,amount_in_words;other_number
+S083-customer-mixed,S083,customer,mixed,"Maine 1500 advance bheja tha so that wo apna time fix rakhe. Lekin carpenter nahi aya, har baar naya bahana, kabhi bike kharab kabhi bukhar. Ghar mein bina door ke raat ko kaise soyen, please solve karwa dein.",
+S083-worker-english,S083,worker,english,"Yes I cancelled. The door they bought is two inches bigger than the frame and for 5000, which was our agreed amount, I cannot change the whole frame. Any carpenter will tell you the same.",other_number
+S083-worker-roman_urdu,S083,worker,roman_urdu,"5000 tay tha, main ne khud cancel kiya",
+S083-worker-urdu,S083,worker,urdu,بکنگ میں نے ہی منسوخ کی ہے کیونکہ میری والدہ ہسپتال میں ہیں پانچ ہزار کا سودا ہوا تھا مجھے بھی نقصان ہے,amount_in_words
+S083-worker-mixed,S083,worker,mixed,"cancel mene kia he manta hu, rate 5000 done tha lekin customer her ghante nai design bhej raha tha",typo
+S084-customer-english,S084,customer,english,"He did come, I will not lie. Took out half the water, said his back hurts, and the tank was left like that, half cleaned.",
+S084-customer-roman_urdu,S084,customer,roman_urdu,aya tha lekin kaam adhoora chor gaya,
+S084-customer-urdu,S084,customer,urdu,آنے کو تو آیا تھا مگر ٹینکی آدھی صاف کر کے چلا گیا نیچے کی ساری مٹی ویسے ہی پڑی ہے میں نے وہ بٹن اس لیے دبایا کہ مجھے اور کوئی بٹن سمجھ نہیں آیا,
+S084-customer-mixed,S084,customer,mixed,"Banda aya, 15 minute ruka, phir chala gaya. Tank ki cleaning complete nahi ki. Report isi wajah se ki hai.",other_number
+S084-worker-english,S084,worker,english,i did not go because madam cancelled on the phone one hour before,
+S084-worker-roman_urdu,S084,worker,roman_urdu,"Dekho ji subah un ka phone aya aur unhon ne khud hi booking cancel kar di. To mai nahi gaya. Ab likh diya ke mai bhaag gaya hun. Allah dekh raha hai, us din mai ne ek aur grahak bhi chora tha in ki khatir.",
+S084-worker-urdu,S084,worker,urdu,خود کینسل کیا انہوں نے، میں نہیں گیا,
+S084-worker-mixed,S084,worker,mixed,customer ne whatsapp pe cancel krdia tha is lye me nai gya screenshot he mere pas,typo
+S085-customer-english,S085,customer,english,"Paid everything, both times by bank transfer. And the UPS trips whenever the fridge starts, so kindly tell me who is cheating whom here.",
+S085-customer-roman_urdu,S085,customer,roman_urdu,paise sare de diye UPS chalta hi nahi,
+S085-customer-urdu,S085,customer,urdu,رقم پوری دے دی اور بجلی جاتے ہی سارا گھر اندھیرا، یہ کیسی وائرنگ کی ہے بھئی؟,
+S085-customer-mixed,S085,customer,mixed,"Solar panel wali wiring ka output dopeher mein bhi drop ho jata hai, 2 dafa electrician se request ki thi dekhne ki. Payment main installments mein clear kar chuka hun, ab sirf cheez working condition mein chahiye, refund nahi mang raha.",other_number
+S085-worker-english,S085,worker,english,wiring is complete 3500 still not paid,
+S085-worker-roman_urdu,S085,worker,roman_urdu,"3500 rehta hai bhai jaan, nahi diya abhi tak. Kaam to kab ka ho chuka, batti bhi jal rahi hai unki.",
+S085-worker-urdu,S085,worker,urdu,تار بچھا دی بورڈ لگا دیا کام مکمل ہو گیا مگر پینتیس سو روپے ابھی تک نہیں ملے جب بھی کہتا ہوں جواب آتا ہے کہ تنخواہ آنے دو اب مہینہ گزر گیا ہے تنخواہ بھی دو دفعہ آ چکی ہو گی,amount_in_words;other_number
+S085-worker-mixed,S085,worker,mixed,ups ki wiring complete ho gai thi customer ne check b kr li 3500 pending he 2 week se wo nai mily,other_number;typo
+S086-customer-english,S086,customer,english,"Under the sink there is a small river again. 1500 was the price we agreed for a proper repair, not for 2 days of peace.",other_number
+S086-customer-roman_urdu,S086,customer,roman_urdu,"1500 tay thay, pipe phir leak hai",
+S086-customer-urdu,S086,customer,urdu,سنک کا پائپ دوبارہ نکل گیا ہے برتن اب باتھ روم میں دھوتی ہوں ایسے کام کے لیے پندرہ سو مقرر ہوئے تھے اس سے بہتر تھا کہ میں خود ہی ٹیپ لپیٹ لیتی,amount_in_words
+S086-customer-mixed,S086,customer,mixed,we fixed 1500 for this aur kaam ki quality zero hai joint pe bas tape lagi hui thi wo bhi khul gayi,
+S086-worker-english,S086,worker,english,"the pipe job is finished but they did not give me the full money, they say small work small money",
+S086-worker-roman_urdu,S086,worker,roman_urdu,kam khtm kr dya tha paisa pura ni dia bolte hen chota sa kam tha,typo
+S086-worker-urdu,S086,worker,urdu,کام ختم ہے، پیسے پورے نہیں دیے,
+S086-worker-mixed,S086,worker,mixed,"Sink wala kaam complete kar ke main ne pani chala ke test bhi karwaya, sab ke samne. Payment short hai, baqi amount ke liye message karo to online hote hue bhi reply nahi karte. Ye kahan ka insaf hai?",
+S087-customer-english,S087,customer,english,"Three rooms were promised and only two are done. I gave 5000 in the beginning and the agreed rate was 2000 a day, so let him finish first and then we will sit and talk.",other_number
+S087-customer-roman_urdu,S087,customer,roman_urdu,"2000 dihari tay, 5000 diye, kaam adhoora",
+S087-customer-urdu,S087,customer,urdu,کام مکمل نہیں ہوا ایک کمرہ رہتا ہے دو ہزار روز کی بات ہوئی تھی اور پانچ ہزار میں پہلے دن ہی دے چکا تھا,amount_in_words
+S087-customer-mixed,S087,customer,mixed,"Mera ek room abhi bhi unpainted hai isi liye main ne app mein mana kiya. Per day 2000 decide hua tha, 5000 advance de chuka hun.",
+S087-worker-english,S087,worker,english,one room is left yes because they did not bring the paint and my remaining money is also stuck with them since 8 days,other_number
+S087-worker-roman_urdu,S087,worker,roman_urdu,mai manta hu aik kamra reh gya he wo b is lye k rang khatam ho gya tha or ye dukan se mangwa k nahi de rahe thay meri mazdoori b puri nai mili roz bus ka kiraya laga k khali haath wapis jata hu,typo
+S087-worker-urdu,S087,worker,urdu,ایک کمرہ باقی ہے، میرے پیسے بھی باقی,
+S087-worker-mixed,S087,worker,mixed,"Painting 80% hui hai, third room pending hai. Payment bhi complete nahi mili to main aage ka kaam kis umeed pe karun?",other_number
+S088-customer-english,S088,customer,english,"She agreed to 3000 for the whole house and at the door she started asking for a lot more, holding her hand out in front of my driver. I was so embarrassed, I went inside.",
+S088-customer-roman_urdu,S088,customer,roman_urdu,3000 tay tha ab zyada maang rahi hai,
+S088-customer-urdu,S088,customer,urdu,تین ہزار میں صفائی طے پائی تھی، مگر بعد میں دو تین ہزار اوپر سے مانگنے لگی۔,amount_in_words
+S088-customer-mixed,S088,customer,mixed,deep cleaning ka package 3k final hua tha phir us ki demand barh gai he roz msg ata he k aur paise do,amount_in_words;typo
+S088-worker-english,S088,worker,english,"house is clean top to bottom, finished before Asr. 4000 was what we agreed, baji forgets.",
+S088-worker-roman_urdu,S088,worker,roman_urdu,"Char hazar tay kiye thay baji ne apne munh se. Main aur meri behen ne mil kar paanch kamre, seerhiyan, chat, sab kuch dhoya aur kaam mukammal kar ke hi nikle. Jhoot bolne ki hamein kya zaroorat hai.",amount_in_words;other_number
+S088-worker-urdu,S088,worker,urdu,صفائی مکمل تھی، چار ہزار طے تھے,amount_in_words
+S088-worker-mixed,S088,worker,mixed,mene full house clean kr k complete kia rate 4000 done tha ab kehte hen nahi tha,typo
+S089-customer-english,S089,customer,english,"He used filthy language with our receptionist and then he cancelled the booking, not us, please note.",
+S089-customer-roman_urdu,S089,customer,roman_urdu,dhamki di aur booking usi ne cancel ki,
+S089-customer-urdu,S089,customer,urdu,دفتر میں سب کے سامنے چیخنا شروع کر دیا ہمارے بزرگ چوکیدار کو دھکا دیا اور پھر بکنگ بھی خود اسی نے منسوخ کی ہم نے تو چائے تک کا پوچھا تھا,
+S089-customer-mixed,S089,customer,mixed,"Electrician ka tone bohat insulting tha, mujhe kaha tum logon ko tameez nahi. Cancellation bhi us ki side se hui hai, hamari side se nahi. Building management ko bata diya hai, 2nd floor ka CCTV available hai.",other_number
+S089-worker-english,S089,worker,english,"I reached their office at 9:30 with all my tools and they cancelled it right in front of me. My petrol, my morning, all wasted.",other_number
+S089-worker-roman_urdu,S089,worker,roman_urdu,office gaya tha unhon ne cancel kar di,
+S089-worker-urdu,S089,worker,urdu,میں نے کسی کو گالی نہیں دی۔ میں وقت پر ان کے دفتر پہنچ گیا تھا، گارڈ کے رجسٹر میں میرا نام لکھا ہوا ہے۔ بکنگ انہوں نے خود منسوخ کی اور اب الزام مجھ پر لگا رہے ہیں۔,
+S089-worker-mixed,S089,worker,mixed,mai to pohnch gya tha sir site pe but customer ne app se cancel krdia reason b nai btaya,typo
+S090-customer-english,S090,customer,english,"We agreed on 6000 and he charged 1300 extra for polish, and now the carpet my father brought from Quetta has a brown stain as big as a plate which no washing will remove.",
+S090-customer-roman_urdu,S090,customer,roman_urdu,"kaleen kharab, 1300 extra, jabke 6000 tay tha",
+S090-customer-urdu,S090,customer,urdu,قالین پر پالش گرا دی چھ ہزار کی بات تھی اور تیرہ سو سامان کے اوپر سے لیے,amount_in_words
+S090-customer-mixed,S090,customer,mixed,6000 final tha polish material ka 1300 alag charge kiya and phir naya carpet barbaad kar diya dry cleaner bhi keh raha hai ye daagh nahi jayega,
+S090-worker-english,S090,worker,english,"My helper is a boy of 16, the tin slipped from his hand and spoiled the carpet, I am ashamed. The furniture is fully polished, all pieces finished. I can wash the stain myself.",other_number
+S090-worker-roman_urdu,S090,worker,roman_urdu,"kaam mukammal hai, kaleen pe daagh humse laga",
+S090-worker-urdu,S090,worker,urdu,غلطی ہوئی ہے مانتا ہوں قالین پر تھوڑی پالش گر گئی تھی باقی سارا کام مکمل کر دیا ہے بس دعا کی درخواست ہے,
+S090-worker-mixed,S090,worker,mixed,"furniture ki polish complete hogai he 6 chairs aur table. Carpet pe daagh lga he wo mai manta hu, sorry bola tha",other_number;typo
+S091-customer-english,S091,customer,english,"The rate was fixed at 1800 a day and I have given him the whole 7200, nothing is left from my side.",
+S091-customer-roman_urdu,S091,customer,roman_urdu,dihari 1800 tay hui thi 7200 de diye,
+S091-customer-urdu,S091,customer,urdu,دیکھیں جی میں حساب کتاب والا آدمی ہوں، ہر چیز کاپی میں لکھتا ہوں۔ اٹھارہ سو روپے روز پر بات پکی ہوئی تھی اور باتھ روم کی ٹائلوں کے سات ہزار دو سو میں نے اپنے ہاتھ سے گن کر اس کو دیے ہیں، اب وہ کہہ رہا ہے کہ نہیں ملے۔,amount_in_words
+S091-customer-mixed,S091,customer,mixed,per day 1800 finl hua tha bhai or total 7200 de chuke hain cash or easypaisa mila k,typo
+S091-worker-english,S091,worker,english,I completed all the tiles in the bathroom but my money is still stuck with him,
+S091-worker-roman_urdu,S091,worker,roman_urdu,"sahab ne kaha tha kaam dekh ke hisab karunga. kaam mukammal hue 10 din ho gaye, ab phone bhi nahi uthate. mere pure paise abhi tak nahi mile, ghar ka kiraya sar pe hai aur dukan wale ka udhaar alag",other_number
+S091-worker-urdu,S091,worker,urdu,ٹائل لگا کر کام ختم کر دیا باقی رقم نہیں ملی,
+S091-worker-mixed,S091,worker,mixed,kaam complete hai payment pending hai,
+S092-customer-english,S092,customer,english,Paid him in full and the geyser went cold again the very next morning.,
+S092-customer-roman_urdu,S092,customer,roman_urdu,geezer fir se bnd paise b le gya,typo
+S092-customer-urdu,S092,customer,urdu,میری امی بیمار ہیں ان کو گرم پانی چاہیے ہوتا ہے۔ اس بندے کو پیسے بھی دے دیے اور گیزر کا وہی حال ہے، دو دن چلا پھر پائلٹ بجھنا شروع ہو گیا۔ اب اس سردی میں ہر تھوڑی دیر بعد ماچس لے کر صحن میں جانا پڑتا ہے۔,other_number
+S092-customer-mixed,S092,customer,mixed,"repair ke baad bhi geyser leak kar raha hai, payment to humne usi waqt kar di thi",
+S092-worker-english,S092,worker,english,"Job is done from my side sir, we had settled on 2,200 for the geyser",
+S092-worker-roman_urdu,S092,worker,roman_urdu,mene apna kam pora kr dia tha bais so me bat hui thi valve b apni taraf se saaf kr k dia ab agar gas ka pressure hi nahi ata to is me mera kia qasoor hai sui gas walo se puchen wo batayen ge,amount_in_words;typo
+S092-worker-urdu,S092,worker,urdu,بائیس سو طے تھے کام پورا کر دیا,amount_in_words
+S092-worker-mixed,S092,worker,mixed,deal 2200 ki thi or geyser ka sara kaam complete karke diya hai main ne,
+S093-customer-english,S093,customer,english,"We shook hands on 4500 for the gas refill. Then halfway through he looks at the unit, shakes his head and tells me it will be 6500 now. My husband was at the office and I did not know what to say, I just told him I would ask first.",
+S093-customer-roman_urdu,S093,customer,roman_urdu,baat 4500 ki thi ab 6500 maang raha,
+S093-customer-urdu,S093,customer,urdu,یہ کون سا انصاف ہے؟ گیس بھرنے کے ساڑھے چار ہزار طے ہوئے تھے اور اب موبائل پر ساڑھے چھ ہزار کی نئی پرچی بھیج دی ہے,amount_in_words
+S093-customer-mixed,S093,customer,mixed,AC wale ne pehle 4500 confirm kiya phir app pe new offer bhej di 6500 ki inverter ka bahana bana ke,
+S093-worker-english,S093,worker,english,"Sister the pipe had a hole in it, that part is extra and not in the price.",
+S093-worker-roman_urdu,S093,worker,roman_urdu,copper pipe ke paise alag hain baji,
+S093-worker-urdu,S093,worker,urdu,اے سی کھولا تو اندر سے کنڈینسر گلا ہوا نکلا۔ میں نے اسی وقت بتایا کہ یہ کام گیس سے الگ ہے اور اس کے پیسے اوپر سے لگیں گے، سامان بھی بازار سے لانا ہے، میں اپنی جیب سے تو نہیں ڈال سکتا، چھوٹا آدمی ہوں,
+S093-worker-mixed,S093,worker,mixed,sir leakage ka kam gas filing se seperate hai us k extra charges bante hain gas to 1 ton k hisab se hi thi,typo;other_number
+S094-customer-english,S094,customer,english,He shouted at my mother in front of the kids and there is paint all over our new carpet,
+S094-customer-roman_urdu,S094,customer,roman_urdu,"badtameezi alag, sofa alag kharab kar diya",
+S094-customer-urdu,S094,customer,urdu,رنگ والے نے ڈرائنگ روم کے پردوں پر رنگ گرا دیا اور جب میں نے ٹوکا تو گالیوں پر اتر آیا,
+S094-customer-mixed,S094,customer,mixed,"yaar itni rude language use ki us ne k bata nai sakta, or floor ki marble pe oil paint k daagh pare hain jo thinner se b nai ja rahe. society k guard ne b suna sab. mene kaha bhai aram se baat karo to or tez bolne laga",typo
+S094-worker-english,S094,worker,english,"She gave me 2000 at the start and after that insulted me in front of the whole street, I am a painter not a beggar.",
+S094-worker-roman_urdu,S094,worker,roman_urdu,begum sahiba ne shuru mein do hazar diye the uske baad har baat pe chillati rahi kabhi kehti brush ganda hai kabhi kehti paani kyun piya mein 20 saal se yehi kaam kar raha hon aisi zaban kisi ne nahi sunai,amount_in_words;other_number
+S094-worker-urdu,S094,worker,urdu,دو ہزار دیے اور ساتھ میں گالیاں بھی,amount_in_words
+S094-worker-mixed,S094,worker,mixed,"advance 2000 mila tha, phir wo sahab threat dene lage ke ghar se bahar nahi nikalne dunga",
+S095-customer-english,S095,customer,english,Half the wall is still open and he was booked at 2000 a day,
+S095-customer-roman_urdu,S095,customer,roman_urdu,dewar adhoori hai 2000 dihari tai thi,
+S095-customer-urdu,S095,customer,urdu,جناب میری چاردیواری ابھی مکمل نہیں ہوئی، پیچھے کی طرف چار ردے باقی ہیں اور اوپر کا پلستر بھی رہتا ہے۔ دو ہزار روپے دیہاڑی ٹھہری تھی۔ رات کو کتے اندر گھس جاتے ہیں اور بچے ڈرتے ہیں، میں بوڑھا آدمی خود اینٹیں نہیں اٹھا سکتا,amount_in_words;other_number
+S095-customer-mixed,S095,customer,mixed,"boundary wall incomplete hai, backside ka 6 foot portion abhi bhi reh gaya, 2000 per day pe deal hui thi hamari",other_number
+S095-worker-english,S095,worker,english,"Sir I went there all three days and the wall is finished, go and see it yourself.",other_number
+S095-worker-roman_urdu,S095,worker,roman_urdu,roz subha 8 bje puhnch jata tha g dewar mukamal kr di he upar pani ki tarai b kr di sahab ko shaid parosi ne kuch keh dia he wo keh rahe hen k kam adhora he me kehta hon kisi b mistri ko la k dikha len,typo;other_number
+S095-worker-urdu,S095,worker,urdu,کام پر بھی آیا دیوار بھی پوری کی,
+S095-worker-mixed,S095,worker,mixed,"wall done hai boss, main site pe daily aaya hoon attendance lagi hui hai guard ke register mein",
+S096-customer-english,S096,customer,english,"We said 10 in the morning, he showed up after Asr and then cancelled it himself on the app.",other_number
+S096-customer-roman_urdu,S096,customer,roman_urdu,"hum ne itwar ka din rakha tha kyunke ghar pe sab hote hain. ye bhai mangal ko tashreef laye jab sirf meri behan ghar pe thi, us ne kaha sahab ka intezar karo to seedha booking cancel kar di aur chala gaya.",
+S096-customer-urdu,S096,customer,urdu,دیر سے آیا اور بکنگ بھی خود کینسل کی,
+S096-customer-mixed,S096,customer,mixed,electrician ne apni taraf se job cancl kr di or time ki b koi pabandi nahi 2 ghnte late tha,typo;other_number
+S096-worker-english,S096,worker,english,"I will be honest, I am the one who pressed cancel. But ask him why. He was using such filthy words for me and my helper that the boy started crying, he is only 15. No work is worth that. I told my ustad also and he said leave it.",other_number
+S096-worker-roman_urdu,S096,worker,roman_urdu,gaali di thi isliye maine cancel kiya,
+S096-worker-urdu,S096,worker,urdu,بکنگ میں نے ہی منسوخ کی تھی کیونکہ صاحب نے میرا گریبان پکڑ لیا تھا,
+S096-worker-mixed,S096,worker,mixed,mene hi cancle ki he booking sir customer bht misbehave kr raha tha DB kholte hi shor shuru,typo
+S097-customer-english,S097,customer,english,While drilling he cracked my granite counter. The deal was 5000 and nobody told me my slab would be broken too.,
+S097-customer-roman_urdu,S097,customer,roman_urdu,"kitchen ki 2 cabinet lagani thin bas, 5000 mein baat pakki hui. us ne deewar mein aisi jagah drill maari ke andar se pani ka pipe phat gaya aur poora kitchen geela. fridge bachate bachate hum log pagal ho gaye, mehman aane wale the",other_number
+S097-customer-urdu,S097,customer,urdu,پانچ ہزار طے تھے چولہا بھی توڑ دیا,amount_in_words
+S097-customer-mixed,S097,customer,mixed,5k final tha cabinet ka or us ne countertop pe scratch hi scratch daal diye hain bilkul new tha,amount_in_words
+S097-worker-english,S097,worker,english,"Cabinets are up and complete, payment still pending.",
+S097-worker-roman_urdu,S097,worker,roman_urdu,mene kch nahi tora g counter pe pehle se lakeer thi cabinet laga k kam khatam kr dia tha ab paise rokne k liye ye bat nikal li he 3 chakkar laga chuka hon paise lene k liye abi tak nahi diye,typo;other_number
+S097-worker-urdu,S097,worker,urdu,میرا کام پورا ہے مگر مزدوری نہیں دی گئی الٹا مجھ پر الزام لگا دیا کہ سلیب توڑ دی,
+S097-worker-mixed,S097,worker,mixed,"bhai sahab cabinet installation complete ho chuki hai, handles bhi laga diye. payment release karein please abhi tak nahi hui",
+S098-customer-english,S098,customer,english,"3000 agreed, 3000 paid, end of story.",
+S098-customer-roman_urdu,S098,customer,roman_urdu,teen hazaar tay kiye the aur wohi teen hazaar us ke hath mein rakhe hain mazeed ka mujhe nahi pata,amount_in_words
+S098-customer-urdu,S098,customer,urdu,سروس کے ۳۰۰۰ ٹھہرے تھے اور پورے ۳۰۰۰ میں نے اسی شام کو دے دیے تھے، رسید بھی ہے میرے پاس,
+S098-customer-mixed,S098,customer,mixed,"dekhen AC ki general service thi, indoor outdoor dono. rate 3000 done hua tha or mene 3000 hi pay kiye hain. baad me agar us ne koi capacitor waghera dala hai to mujh se poochna chahiye tha na, me to 5 baje tak office me hoti hoon",other_number
+S098-worker-english,S098,worker,english,The capacitor was extra work for 1200 and that 1200 I never got,
+S098-worker-roman_urdu,S098,worker,roman_urdu,extra kaam ke 1200 abhi tak baqi hain,
+S098-worker-urdu,S098,worker,urdu,باجی کو میں نے پہلے ہی بتا دیا تھا کہ کپیسیٹر الگ سے ڈلے گا اور اس کے بارہ سو اضافی ہوں گے، انہوں نے ہاں بھی کی۔ وہ بارہ سو آج تک نہیں دیے، کہتی ہیں شوہر سے پوچھوں گی۔ میری تو دیہاڑی اسی میں نکل گئی۔,amount_in_words
+S098-worker-mixed,S098,worker,mixed,capacitor change kia tha us k 1200 uper se bante thy wo 1200 mjhe nai mily abi tk,typo
+S099-customer-english,S099,customer,english,Deal was 1500 and he never came,
+S099-customer-roman_urdu,S099,customer,roman_urdu,"pani tapak raha he sari rat balti rakh k bethe hen. us bande ne pandra so me hami bhari thi or phir aya hi nahi, poora din darwze ki taraf dekhte rahe. ab me ne mohalle se dosra plumber bulwaya he",amount_in_words;typo
+S099-customer-urdu,S099,customer,urdu,پلمبر آج تک نہیں پہنچا پندرہ سو روپے پکے ہوئے تھے اس سے,amount_in_words
+S099-customer-mixed,S099,customer,mixed,"1500 pe agree kiya tha us ne, lekin wo aya hi nai, me ne 2 dafa reminder b bheja",typo;other_number
+S099-worker-english,S099,worker,english,"He is telling everyone nobody showed up. I was at his gate at 4 pm, I rang the bell twice, his son opened it.",other_number
+S099-worker-roman_urdu,S099,worker,roman_urdu,main aaya tha kasam se,
+S099-worker-urdu,S099,worker,urdu,وہ کہتے ہیں کہ میں نہیں آیا حالانکہ میں ان کے گھر گیا تھا اور ٹنکی کے پاس کھڑے ہو کر ان سے بات بھی ہوئی,
+S099-worker-mixed,S099,worker,mixed,"sir location pe pohanch gaya tha main, app ka map check kar lein",
+S100-customer-english,S100,customer,english,I have cleared his payment and the back corner of the roof is still left undone,
+S100-customer-roman_urdu,S100,customer,roman_urdu,paise le liye chat adhoori chor di,
+S100-customer-urdu,S100,customer,urdu,ہم نے تو شرافت میں رقم دے دی کہ بے چارہ غریب ہے، مگر چھت پر کیمیکل کی صرف ایک تہہ لگی ہے، دوسری تہہ رہتی ہے اور پانی کی ٹینکی کے نیچے والا حصہ تو چھوا بھی نہیں۔ بارشیں سر پر ہیں اور کام بیچ میں لٹکا ہوا ہے,other_number
+S100-customer-mixed,S100,customer,mixed,waterproofing half hui hai bus or payment wo le chuka hai ab number busy aata hai,
+S100-worker-english,S100,worker,english,"The roof is complete, all 3 coats. He may have written something else in the app but what reached my hand is 9000. The rest he never gave me. I trusted him because he talks very nicely on the phone, that was my mistake, now my labourers are asking me every day.",other_number
+S100-worker-roman_urdu,S100,worker,roman_urdu,nau hazar mile hain baqi rakam nahi di jab ke chat poori tayar kar ke di hai,amount_in_words
+S100-worker-urdu,S100,worker,urdu,چھت مکمل ہے، ۹۰۰۰ ملے، باقی نہیں ملے,
+S100-worker-mixed,S100,worker,mixed,boss roof ka kaam 100 percent done hai. 9000 recieve hue hain remaining amount abi tk clear nai ki unhon ne,typo;other_number
+S101-customer-english,S101,customer,english,"Ok so the girl did the house, fine, I gave her the money straight away. Next thing she stands at the door and says baji this is not enough, I want more than what we said on the app. I felt so awkward, my guests were sitting right there listening to everything.",
+S101-customer-roman_urdu,S101,customer,roman_urdu,jo tay tha us se zyada maang rahi hai jab ke paise main de chuki hoon,
+S101-customer-urdu,S101,customer,urdu,پیسے لے کر بھی زیادہ مانگ رہی ہے,
+S101-customer-mixed,S101,customer,mixed,payment done thi full uske baad maid ne extra dimand strt kar di jo kabhi decide hi nahi hua tha,typo
+S101-worker-english,S101,worker,english,"Baji knows it was 500 per hour, I finished the whole house and washed the stairs also",
+S101-worker-roman_urdu,S101,worker,roman_urdu,"safai sari mukammal ki thi, 5 ghante lagataar lagi rahi. ghanta 500 ka tay hua tha baji se aur ab kehti hain ke nahi itna nahi tha. mera beta bimar tha phir bhi kaam pe khari rahi, jhoot bolne ka mujhe kya faida",other_number
+S101-worker-urdu,S101,worker,urdu,پانچ سو گھنٹہ طے تھا پورا گھر چمکا دیا کام ختم,amount_in_words
+S101-worker-mixed,S101,worker,mixed,500 per hr fix tha cleaning complete,
+S102-customer-english,S102,customer,english,"The machine is repaired, the work was complete and he took his money, so I do not know what this complaint is about.",
+S102-customer-roman_urdu,S102,customer,roman_urdu,machine wala kam usi din pora ho gya tha paise b usi wqt de diye thy ab kehta he nahi mile,typo
+S102-customer-urdu,S102,customer,urdu,بھائی صاحب یہ آدمی غلط بیانی کر رہا ہے۔ اس نے موٹر بدلی، مشین چلا کر دکھائی، کام مکمل ہو گیا تو میں نے اسی وقت جیب سے نکال کر ادائیگی کر دی۔ میرے چھوٹے بھائی کے سامنے کی بات ہے، آپ اس سے بھی پوچھ سکتے ہیں۔,
+S102-customer-mixed,S102,customer,mixed,"kaam complete hua, payment bhi ki",
+S102-worker-english,S102,worker,english,Not a single rupee of the 2200 we decided has reached me,
+S102-worker-roman_urdu,S102,worker,roman_urdu,2200 tay the 2200 hi nahi mile,
+S102-worker-urdu,S102,worker,urdu,بائیس سو پر اتفاق ہوا تھا صاحب وہی بائیس سو آج تک نہیں دیے گئے حالانکہ میں چار دفعہ فون کر چکا ہوں,amount_in_words;other_number
+S102-worker-mixed,S102,worker,mixed,"bhai jan washing machine ki motor change ki thi, final 2200 pe hui thi baat. wo app me likh rahe hain ke paid, magar mere account me 2200 nahi aye na hi cash mila. me ne 3 din pehle bhi message kiya tha seen kar ke chor dete hain",other_number
+S103-customer-english,S103,customer,english,Gave 3000 advance and the carpenter never came,
+S103-customer-roman_urdu,S103,customer,roman_urdu,teen hazaar peshgi de di aur karigar sahab tashreef hi nahi laye hum darwaze ke baghair beithe hain,amount_in_words
+S103-customer-urdu,S103,customer,urdu,بیٹی کی شادی کا گھر ہے اور دروازے کی جگہ چادر لٹکائی ہوئی ہے۔ ۳۰۰۰ ایڈوانس لے گیا، کہا تھا جمعے کو آؤں گا، نہ جمعے کو آیا نہ ہفتے کو، آج تک شکل نہیں دکھائی۔ سارا خاندان مجھ سے پوچھ رہا ہے کہ دروازہ کب لگے گا,
+S103-customer-mixed,S103,customer,mixed,"advance 3k diya tha carpenter ko, banda aya hi nahi or na koi update",amount_in_words
+S103-worker-english,S103,worker,english,"He cancelled it himself, I only kept the advance he had given for the wood.",
+S103-worker-roman_urdu,S103,worker,roman_urdu,"booking sahab ne khatam ki hai mein ne nahi. advance unhon ne diya tha us ki lakri aa chuki hai dukan mein pari hai. ab mujh pe daal rahe hain ke mera qasoor hai, darwaze ka size bhi unhon ne 2 dafa badla tha",other_number
+S103-worker-urdu,S103,worker,urdu,کینسل صاحب نے کیا بیعانہ دے چکے تھے,
+S103-worker-mixed,S103,worker,mixed,customer ne cancel kia he mjh pe ilzam na dalen advance unhon ne pay kia tha wo lakri me lag gaya,typo
+S104-customer-english,S104,customer,english,"He finished the job and I handed him 3500, his machine is not my problem.",
+S104-customer-roman_urdu,S104,customer,roman_urdu,35 so diye thy kam mukamal tha,amount_in_words;typo
+S104-customer-urdu,S104,customer,urdu,ٹی وی دیوار پر لگ گیا کام پورا ہوا اور میں نے ساڑھے تین ہزار اس کے ہاتھ میں دیے باقی اس کی مشین پہلے سے خراب تھی,amount_in_words
+S104-customer-mixed,S104,customer,mixed,"TV mounting done ho gai thi same day, 3500 pay kr diye thy us ko. drill ka mjhe ni pta purani c lag rahi thi",typo
+S104-worker-english,S104,worker,english,My own drill machine burned out in that house because of their faulty socket.,
+S104-worker-roman_urdu,S104,worker,roman_urdu,meri drill jal gayi unke ghar,
+S104-worker-urdu,S104,worker,urdu,ان کے بچے نے میری ڈرل مشین اوپر سے گرا دی اور وہ ٹوٹ گئی اب میں کام پر کیا لے کر جاؤں,
+S104-worker-mixed,S104,worker,mixed,"sir main TV ka bracket laga raha tha, us time light 2 bar gayi aur aayi aur meri drill wahin par mar gayi. nayi machine thi, abhi us ki qist chal rahi hai. customer bol raha hai ye meri zimmedari nahi, to phir kis ki hai",other_number
+S105-customer-english,S105,customer,english,"1200 a day was our deal, and honestly the food was either burnt or raw. My father in law stopped eating at home.",
+S105-customer-roman_urdu,S105,customer,roman_urdu,khana khane ke qabil nahi hota tha kabhi namak tez kabhi chawal kache aur baat 1200 roz ki hui thi wo pata nahi kahan se 1500 keh rahi hai hum to khud bahar se khana mangwate rahe,
+S105-customer-urdu,S105,customer,urdu,بارہ سو روز طے تھے کھانا جلا ہوا,amount_in_words
+S105-customer-mixed,S105,customer,mixed,cooking ka standrd bht low tha roti kachi salan patla or rate 1200 daily decide hua tha,typo
+S105-worker-english,S105,worker,english,Madam calls me jahil in front of her guests and 3000 of my wages she has not given,
+S105-worker-roman_urdu,S105,worker,roman_urdu,roz zaleel karti hain 3000 bhi nahi diye,
+S105-worker-urdu,S105,worker,urdu,میں غریب عورت ہوں، کھانا پکانے جاتی تھی۔ باجی نے ایک دن نمک زیادہ ہونے پر میرے سامنے پلیٹ پھینکی اور کہا تم لوگ ہوتے ہی ایسے ہو۔ چھ دن کام کیا ہے اور تین ہزار ابھی تک نہیں دیے، بچوں کی فیس رکی ہوئی ہے,amount_in_words;other_number
+S105-worker-mixed,S105,worker,mixed,"respect bilkul nahi karti madam, gate pe khara kar ke gaaliyan deti hain. pending 3000 bhi clear nahi kiye",
+S106-customer-english,S106,customer,english,"Paid him, now the paint is peeling off",
+S106-customer-roman_urdu,S106,customer,roman_urdu,"deewar par hath lagao to rang utar aata hai. pichle saal mere bhai ke ghar bhi kisi ne aisa hi kiya tha par wo to sasta kaam tha, yahan to hum ne apni bachat mein se paise diye hain bhai sahab",
+S106-customer-urdu,S106,customer,urdu,رقم وصول کر لی اور دیواروں پر جگہ جگہ بلبلے بن گئے ہیں لگتا ہے پرائمر مارا ہی نہیں,
+S106-customer-mixed,S106,customer,mixed,"paint ki quality zero hai yar, patches nazar aa rahe hain har taraf, payment bhi le gaya",
+S106-worker-english,S106,worker,english,"First it was two rooms, then they added the lounge ceiling. That is 3000 of extra work, I wrote it in the app also. Everything is painted and finished, the brushes are washed and packed, and those 3000 rupees they have still not given.",other_number
+S106-worker-roman_urdu,S106,worker,roman_urdu,kaam khatam hai lounge ki chhat ke 3000 alag the wohi 3000 rok liye nahi diye,
+S106-worker-urdu,S106,worker,urdu,کام مکمل، فالتو کام کے ۳۰۰۰ نہیں ملے,
+S106-worker-mixed,S106,worker,mixed,sir paint finish ho gaya tha xtra ceiling k 3000 add hue thy wo 3000 abi tak recieve nai hue,typo
+S107-customer-english,S107,customer,english,"All his money has been given and the gate is standing there, finished. I never told him to put any spikes.",
+S107-customer-roman_urdu,S107,customer,roman_urdu,gate ban gaya kaam mukammal paise bhi ada,
+S107-customer-urdu,S107,customer,urdu,گیٹ کا کام پورا ہو چکا ہے اور میں ایک ایک پیسہ ادا کر چکا ہوں میرے ابا جی بھی گواہ ہیں,
+S107-customer-mixed,S107,customer,mixed,"look mujhe kisi se koi issue nahi chahiye. gate complete hai alhamdulillah, payment clear hai humari taraf se, do installments mein di thi. ab ye bhai roz naya topic start kar dete hain, kabhi lock kabhi kunda. meri exam duty chal rahi hai in sab ke liye time nahi",other_number
+S107-worker-english,S107,worker,english,"He wanted a grill on top too, so 1500 more, and that 1500 has not been given to me yet.",
+S107-worker-roman_urdu,S107,worker,roman_urdu,jali uper lagwai jis ke pndra so alag bnte hain or yahi pndra so nahi diye gaye mjhe warna gate k hisab me koi jhagra nahi,amount_in_words;typo
+S107-worker-urdu,S107,worker,urdu,سیٹھ صاحب نے کہا استاد جی اوپر نوکیں بھی لگا دو اور تالے کا کنڈا بھی بدل دو۔ میں نے لگا دیا، ویلڈنگ راڈ بھی اپنی جلائی۔ یہ کام الگ تھا، پندرہ سو بنتے ہیں، اور یہی پندرہ سو مجھے نہیں ملے۔ چار دن سے سائیکل پر چکر کاٹ رہا ہوں,amount_in_words;other_number
+S107-worker-mixed,S107,worker,mixed,"extra grill 1500 ki thi, unpaid hai",
+S108-customer-english,S108,customer,english,He wants 900 above what we settled and he turned up a day after the day I gave him,
+S108-customer-roman_urdu,S108,customer,roman_urdu,nau so zyada maang raha late bhi pohncha,amount_in_words
+S108-customer-urdu,S108,customer,urdu,پنکھے لگوانے تھے بس۔ میں ظہر سے انتظار میں بیٹھی رہی اور وہ مغرب کے بعد پہنچا، کہتا ہے ٹریفک تھی۔ اوپر سے اب طے شدہ رقم سے نو سو زیادہ مانگ رہا ہے۔ میں بیوہ عورت ہوں، پنشن پر گزارا ہے، ہر کوئی سمجھتا ہے کہ اس سے جو مرضی لے لو,amount_in_words
+S108-customer-mixed,S108,customer,mixed,12 bje ka time dia tha 5 bje aya or ab app me rate bhi change kr k 900 zyada maang raha he,typo;other_number
+S108-worker-english,S108,worker,english,"My rate for him was confirmed at 1000 an hour, ask anyone in the market.",
+S108-worker-roman_urdu,S108,worker,roman_urdu,ghante ka hazar tay hua tha,amount_in_words
+S108-worker-urdu,S108,worker,urdu,جناب ایک گھنٹے کے ۱۰۰۰ پر بات بنی تھی اور اب صاحب مکر گئے ہیں,
+S108-worker-mixed,S108,worker,mixed,"sir main 12 saal se electrician hoon, offices mein bhi kaam karta hoon aur gharon mein bhi. per hour 1000 pe agree hue thay hum dono, isi liye main ne us din koi aur job nahi pakri. ab wo keh rahe hain ke kam tha. mere bike ka petrol hi kitna lag jata hai",other_number
+S109-customer-english,S109,customer,english,As far as I am concerned the plaster is complete and the daily rate we had fixed was 2000,
+S109-customer-roman_urdu,S109,customer,roman_urdu,"palastar mukamal ho chuka he g me ne khud tape le kar dekha he. do hazar roz tey tha is ka gawah mera bhanja he jo us din chai de raha tha. ab mistri kehta he 1 dewar rehti he, wo dewar to hum ne karwani hi nahi thi",amount_in_words;typo;other_number
+S109-customer-urdu,S109,customer,urdu,پلستر مکمل ہے، دو ہزار روز طے تھا,amount_in_words
+S109-customer-mixed,S109,customer,mixed,"plaster work done hai meri taraf se, 2000 daily wage decide hui thi",
+S109-worker-english,S109,worker,english,"One wall still left, my money not given",other_number
+S109-worker-roman_urdu,S109,worker,roman_urdu,sahab ne jaldi mein button daba diya jab ke ek dewar ka plaster rehta hai aur meri baqi mazdoori bhi nahi di,other_number
+S109-worker-urdu,S109,worker,urdu,کام ابھی ادھورا ہے بیٹا۔ سیمنٹ ختم ہو گیا تھا، انہوں نے منگوایا ہی نہیں۔ میری مزدوری بھی پوری نہیں دی۔ میں ساٹھ سال کا آدمی ہوں، روز سیڑھی چڑھتا ہوں، مجھے جھوٹ بول کر کیا ملے گا، اللہ کو جان دینی ہے,other_number
+S109-worker-mixed,S109,worker,mixed,kam to abi half hua he or payment bhi incomplete he sir upar se unhon ne complete ka button daba diya,typo
+S110-customer-english,S110,customer,english,"I have given this plumber 6500 in total. A little in cash at the start and the remaining through JazzCash, my wife has the screenshot on her phone. I am a government servant, I do not cheat people over such small things, please just check it properly and close this matter.",
+S110-customer-roman_urdu,S110,customer,roman_urdu,65 so de chuka hoon us ko,amount_in_words
+S110-customer-urdu,S110,customer,urdu,کل ملا کر ساڑھے چھ ہزار ادا کیے ہیں اس سے زیادہ کی بات نہ کرے,amount_in_words
+S110-customer-mixed,S110,customer,mixed,"total 6500 pay kar diye hain bro, plumber ko bolo apna account check kare",
+S110-worker-english,S110,worker,english,We said 8000 for the whole bathroom and he has given me 2500,
+S110-worker-roman_urdu,S110,worker,roman_urdu,8000 tay the 2500 mile hain,
+S110-worker-urdu,S110,worker,urdu,آٹھ ہزار پر زبان ہوئی تھی ہماری، اب تک پچیس سو میرے ہاتھ آئے ہیں، شاور بھی میں نے ہی لگایا اور کموڈ بھی,amount_in_words
+S110-worker-mixed,S110,worker,mixed,"washroom ki sari fitng ka kam tha sir, basin shower commode sab. 8k final hua tha unke lounge me beth k, 2500 unhon ne shuru me diye. aage ki baten wo khud hi bana rahe hain me to apne ghar walon ki qasam kha k keh raha hon, 2 bache hain mere jhoot nahi bolta",amount_in_words;typo;other_number
+S111-customer-english,S111,customer,english,"Two days late, and the polish is so sticky that my hand sticks to the headboard.",other_number
+S111-customer-roman_urdu,S111,customer,roman_urdu,"polish wale ne kaha peer ko aunga, budh ki sham ko shakal dikhai. chalo koi bat nahi majbori hoti he. lekin bed pe aisi polish ki he ke kahin kali kahin laal, nakhun lagao to utar jati he, biwi roz taane deti he mjhe",typo
+S111-customer-urdu,S111,customer,urdu,وقت پر نہیں آیا پالش بھی خراب,
+S111-customer-mixed,S111,customer,mixed,furniture polish ki finishing bilkul third class hai or banda bhi ghalat din pe pohanch gaya tha,
+S111-worker-english,S111,worker,english,Finished. Got 6000. They still owe me 1000.,
+S111-worker-roman_urdu,S111,worker,roman_urdu,polish mukammal ki thi chay hazar diye ek hazar kehte hain baad mein aaj tak nahi diya,amount_in_words
+S111-worker-urdu,S111,worker,urdu,کام تو پورا ہو گیا تھا جی۔ انہوں نے مجھے چھ ہزار پکڑائے اور کہا ایک ہزار کم ہے بعد میں لے لینا، وہ ایک ہزار اب تک نہیں ملا۔ ایپ میں شاید بیٹے سے غلطی سے کچھ اور لکھا گیا، مجھے پڑھنا نہیں آتا,amount_in_words
+S111-worker-mixed,S111,worker,mixed,bed ki polish complete ki or 6000 mily mjhe wo b tukron me baqi 1000 nai dia abi tk,typo
+S112-customer-english,S112,customer,english,I was the one who cancelled because the AC man never showed his face,
+S112-customer-roman_urdu,S112,customer,roman_urdu,aya nahi tha so maine cancel kar di,
+S112-customer-urdu,S112,customer,urdu,پورا دن چھٹی لے کر بیٹھا رہا، بندہ آیا ہی نہیں۔ شام کو میں نے خود ہی بکنگ منسوخ کر دی۔,
+S112-customer-mixed,S112,customer,mixed,"AC installer did not come yaar, 4 ghante wait kiya, end pe maine booking khud cancel ki",other_number
+S112-worker-english,S112,worker,english,"I went to the flat, nobody opened the door for 20 minutes, so I cancelled it.",other_number
+S112-worker-roman_urdu,S112,worker,roman_urdu,"main un ke ghar gaya tha bhai jan, AC ki mount aur pipe sab rickshaw pe laad ke. neeche chowkidar ne kaha sahab so rahe hain baad mein aana. dhoop mein khara raha phir maine khud hi cancel daba diya, aur kya karta batayen",
+S112-worker-urdu,S112,worker,urdu,پہنچا تو تالا تھا میں نے کینسل کیا,
+S112-worker-mixed,S112,worker,mixed,cancel mene kia he mgar us din me location pe mojood tha guard se puch len,typo
+S113-customer-english,S113,customer,english,"He was changing a small tap and in the end my whole sink is cracked from the corner. The new tap and the tape cost 1300 extra, fine, that I accept. But the sink is from my wedding kitchen and now water drips on the cupboard all night.",
+S113-customer-roman_urdu,S113,customer,roman_urdu,sink bhi tora samaan ke 1300 alag lage,
+S113-customer-urdu,S113,customer,urdu,نلکا بدلتے بدلتے سنک میں دراڑ ڈال دی اور سامان کے تیرہ سو الگ سے لگے,amount_in_words
+S113-customer-mixed,S113,customer,mixed,"material ka 1300 extra tha wo theek hai, lekin kitchen ka sink crack kar diya us ne uska kya",
+S113-worker-english,S113,worker,english,"I admit the sink cracked while I was working, but our price was 2500 and that is separate.",
+S113-worker-roman_urdu,S113,worker,roman_urdu,sink mjh se tota he me manta hon purana tha thora sa zor lagane se darar a gai magar pachees so me bat hui thi wo to apni jaga he na sahab,amount_in_words;typo
+S113-worker-urdu,S113,worker,urdu,۲۵۰۰ طے تھے، سنک غلطی سے ٹوٹ گیا,
+S113-worker-mixed,S113,worker,mixed,"sir accident tha, sink pe wrench gir gaya or crack a gaya. deal to 2500 ki thi na hamari",
+S114-customer-english,S114,customer,english,"Full payment done, kitchen left half clean.",
+S114-customer-roman_urdu,S114,customer,roman_urdu,us ko pore paise de diye thy jab ke pankhe or khirkiyan to saaf hi nahi ki bech me chor k chali gai,typo
+S114-customer-urdu,S114,customer,urdu,میں نے اس پر بھروسہ کر کے پہلے ہی سارے پیسے ہاتھ میں رکھ دیے، یہی میری غلطی تھی۔ دو کمرے کیے اور تیسرا ویسے کا ویسا پڑا ہے، کہنے لگی باجی بس کا وقت ہو گیا ہے۔ میری ساس نے الگ باتیں سنائیں,other_number
+S114-customer-mixed,S114,customer,mixed,"payment complete ki thi maine but safai incomplete hai, store room touch bhi nahi kiya",
+S114-worker-english,S114,worker,english,"I finished all the cleaning baji, you gave me 1200 and the rest is not given",
+S114-worker-roman_urdu,S114,worker,roman_urdu,safai poori 1200 mile baqi nahi mile,
+S114-worker-urdu,S114,worker,urdu,بارہ سو دیے ہیں باقی نہیں دیے حالانکہ سارا گھر صاف کر کے کام ختم کیا تھا,amount_in_words
+S114-worker-mixed,S114,worker,mixed,"madam ka ghar complete clean kiya tha main ne, fridge bhi andar se. us time 12 so diye or bola baqi kal lena. kal bola parso, ab 2 hafte ho gaye hain or remaining nahi diya. mujhe likhna nahi aata app mein meri beti ne kuch likha tha pata nahi kya",amount_in_words;other_number
+S115-customer-english,S115,customer,english,"He keeps ringing our bell at 11 at night, my daughters are scared to open the door.",other_number
+S115-customer-roman_urdu,S115,customer,roman_urdu,raat ko darwaza peetta hai dhamkiyan deta hai,
+S115-customer-urdu,S115,customer,urdu,بجلی والے لڑکے سے ہم تنگ آ چکے ہیں۔ گلی میں کھڑا رہتا ہے، آتے جاتے جملے کستا ہے۔ میرے شوہر ملک سے باہر ہوتے ہیں، میں دو بچیوں کے ساتھ اکیلی رہتی ہوں۔ کل تو گیٹ پر کھڑے ہو کر گالیاں دیں، پورے محلے نے سنا,other_number
+S115-customer-mixed,S115,customer,mixed,electrician bar bar ghar ke bahar aa jata hai or bohat abusive language use karta hai please is ko block karen,
+S115-worker-english,S115,worker,english,"Work is done and nobody has paid me, that is the only reason I knock.",
+S115-worker-roman_urdu,S115,worker,roman_urdu,kaam mukamal kr dia tha g paise nahi diye abi tk me sharif admi hon kisi ko gali nahi di,typo
+S115-worker-urdu,S115,worker,urdu,کام مکمل کیا تھا پیسے نہیں ملے,
+S115-worker-mixed,S115,worker,mixed,"bhai fan regulator sab fix or complete kar diya tha, payment nahi mili abhi tak. wo kehti hain main ne batameezi ki, aisi koi baat nahi, main ne sirf apna haq manga hai, is me kya burai hai",
+S116-customer-english,S116,customer,english,"Yes he finished all three rooms, I am not hiding that. But you can see the old green colour through the new paint and the edges near the ceiling are all crooked. I pressed the button because there was no other way to tell you people about it.",other_number
+S116-customer-roman_urdu,S116,customer,roman_urdu,kaam khatam kar diya magar ganda kiya,
+S116-customer-urdu,S116,customer,urdu,رنگ تو پورے گھر میں ہو گیا ہے کام مکمل ہے لیکن دیواروں پر برش کے نشان ایسے ہیں جیسے بچوں نے کیا ہو,
+S116-customer-mixed,S116,customer,mixed,complete to kar dia he us ne per result bht kharab he 2 coat k bad b purana color show ho raha he,typo;other_number
+S116-worker-english,S116,worker,english,"All rooms painted, work complete, received 5000.",
+S116-worker-roman_urdu,S116,worker,roman_urdu,panj hazar mile shuru mein us ke baad rang mukammal kar diya teeno kamron ka ab sahab kehte hain safai nahi aayi bhai 18 din ki barish mein rang aisa hi sukhta hai hum kya karen mausam hamare hath mein to nahi,amount_in_words;other_number
+S116-worker-urdu,S116,worker,urdu,پینٹ کا کام ختم ہو چکا ہے اور پیسے مجھے پانچ ہزار دیے گئے ہیں,amount_in_words
+S116-worker-mixed,S116,worker,mixed,"sir job 100% complete, advance 5k liya tha. client ko shade pasand nahi aya to me kya karun, shade unhon ne khud select kiya tha",amount_in_words;other_number
+S117-customer-english,S117,customer,english,The contract was for 17000 and 17000 is what he got from me,
+S117-customer-roman_urdu,S117,customer,roman_urdu,"satra hazar mein sauda hua tha ustad, do qiston mein pura satra hazar pohncha diya. ye nayi kahani us ne baad mein banai hai. meri bhabhi bhi us waqt khari thi poochh lo. gypsum ka kachra bhi hum ne khud uthaya",amount_in_words;other_number
+S117-customer-urdu,S117,customer,urdu,۱۷۰۰۰ طے ہوئے، ۱۷۰۰۰ دے دیے، حساب برابر,
+S117-customer-mixed,S117,customer,mixed,false ceiling ka package 17k ka tha or 17k hi transfer kia he us ko screnshot maujood he,amount_in_words;typo
+S117-worker-english,S117,worker,english,"The total on the app is 22000 and both of us pressed agree on it, you can open it and see. From that 5000 is still not paid. I have bought the gypsum boards on credit from a shop and the owner stands at my door every evening, please help me sir.",
+S117-worker-roman_urdu,S117,worker,roman_urdu,22000 tay the 5000 abhi bhi baqi hain,
+S117-worker-urdu,S117,worker,urdu,بائیس ہزار کا کام تھا طے شدہ اس میں سے پانچ ہزار نہیں دیے,amount_in_words
+S117-worker-mixed,S117,worker,mixed,"bhai deal 22000 ki thi or pending amount 5000 hai jo nahi mil rahi, har dafa bolte hain sunday ko",
+S118-customer-english,S118,customer,english,"The motor makes a horrible noise now and the job is only half done, the pressure switch is hanging there unconnected.",
+S118-customer-roman_urdu,S118,customer,roman_urdu,motor phir jal gayi kaam bhi adhoora,
+S118-customer-urdu,S118,customer,urdu,موٹر پانی تو اٹھاتی نہیں، بس گھوں گھوں کرتی رہتی ہے۔ پائپ کا جوڑ بھی کھلا چھوڑ گیا اور کام پورا کیے بغیر چلا گیا۔ تیسری منزل پر رہتے ہیں، بالٹیاں بھر بھر کر اوپر لے جانی پڑتی ہیں، میری کمر جواب دے گئی ہے,other_number
+S118-customer-mixed,S118,customer,mixed,water motor abi b theek se chal nahi rahi or fitting b incomplete chori he us ne app me ghalti se done press ho gaya tha mjh se,typo
+S118-worker-english,S118,worker,english,"I could not finish, the bearing has to be bought from the market and that money is separate from my labour.",
+S118-worker-roman_urdu,S118,worker,roman_urdu,bering alag se aye gi us k paise alag hen jab tak wo nahi ati kam mukamal nahi ho sakta abi to adha hi hua he me ne unhen pehle hi din bata dia tha,typo
+S118-worker-urdu,S118,worker,urdu,کام ابھی باقی ہے، بیرنگ کے پیسے الگ,
+S118-worker-mixed,S118,worker,mixed,sir motor khol ke rakhi hai work in progress hai spare part ka charge alag hoga jo rate me include nahi tha,
+S119-customer-english,S119,customer,english,"Ok I was wrong about that part, he did come to the house. He looked at the wardrobe, drank his tea and went away. The doors are still hanging and the work is not complete, so what should I have pressed in the app, there was no button for this.",
+S119-customer-roman_urdu,S119,customer,roman_urdu,aya zaroor tha par kaam adhoora chor gaya,
+S119-customer-urdu,S119,customer,urdu,وہ آیا تھا میں مانتا ہوں مگر الماری کے دروازے ویسے ہی لٹک رہے ہیں کام پورا نہیں کیا,
+S119-customer-mixed,S119,customer,mixed,"carpenter aya tha lekin sirf 10 min k lye, measurment li or chala gaya. work complete nahi hua abi tk",typo;other_number
+S119-worker-english,S119,worker,english,"I was late, I accept that.",
+S119-worker-roman_urdu,S119,worker,roman_urdu,mujhe subha jana tha magar meri motorcycle puncture ho gai to asar ke waqt pohncha,
+S119-worker-urdu,S119,worker,urdu,بارش کی وجہ سے سڑک بند تھی، منگل کے بجائے بدھ کو پہنچا ہوں صاحب، اس کی معافی مانگ چکا ہوں,
+S119-worker-mixed,S119,worker,mixed,"sir mera phone off tha or us din traffic bhi jam thi, 3 ghante late ho gaya tha main. ab is ki itni bari saza to na dein ke profile pe red mark lag jaye. mera ghar isi app ki bookings se chalta hai, 4 log khane wale hain",other_number
+S120-customer-english,S120,customer,english,"First 16000 was settled, then the mistri raised it and asked me for 19000.",
+S120-customer-roman_urdu,S120,customer,roman_urdu,"farsh ka kaam solah hazar mein tay hua tha. purana farsh ukhaar ke bola ab to unnees hazar lagenge. ghar mein chalne ki jagah nahi thi, bache pados mein sulaye, bartan sehan mein dhoye. aap log bataen aise waqt mein aadmi kis ke paas jaye",amount_in_words
+S120-customer-urdu,S120,customer,urdu,سولہ ہزار طے تھے مانگے انیس ہزار,amount_in_words
+S120-customer-mixed,S120,customer,mixed,16000 final price thi ustad g ne beech kaam me 19000 demand kar diye app me bhi dala hai,
+S120-worker-english,S120,worker,english,"The ground under the floor was soft, the extra filling costs on top. He has given me 8000 till now.",
+S120-worker-roman_urdu,S120,worker,roman_urdu,bharai ke paise alag hain 8000 mile hain,
+S120-worker-urdu,S120,worker,urdu,مٹی کی بھرائی پہلے حساب میں شامل نہیں تھی، وہ فالتو خرچہ ہے۔ آٹھ ہزار دیے ہیں انہوں نے، میں نے کبھی ناجائز پیسہ نہیں مانگا، چالیس سال ہو گئے اینٹ گارے میں، اس علاقے کی آدھی گلیاں میرے ہاتھ کی ہیں، کسی سے پوچھ لیں,amount_in_words;other_number
+S120-worker-mixed,S120,worker,mixed,sir floor k neche kachi mitti nikli us ki filing ka kharcha extra he or 8000 recieve hua he mjhe ab tk,typo
+S121-customer-english,S121,customer,english,"I already gave the man his money, every rupee of it, and in the very first rain my bedroom ceiling was dripping from four places. What kind of waterproofing is this? I slept with buckets on the bed.",other_number
+S121-customer-roman_urdu,S121,customer,roman_urdu,chatt ab bhi tapak rhi hai paise to main ne usi din de deye thay,typo
+S121-customer-urdu,S121,customer,urdu,پیسے لے گیا اور چھت ویسی کی ویسی,
+S121-customer-mixed,S121,customer,mixed,"Payment clear kar di thi lekin result zero hai bhai, chemical ne kuch nahi kiya, leakage same jagah se ho rahi hai",
+S121-worker-english,S121,worker,english,job is complete and we had settled on 16000 for it,
+S121-worker-roman_urdu,S121,worker,roman_urdu,main ne do din dhoop mein khare ho kar poori chhat par maal lagaya aur kaam khatam kar ke hi neeche utra solah hazar tay hue thay ab parnala band ho to us mein mera kya qasoor,amount_in_words;other_number
+S121-worker-urdu,S121,worker,urdu,سولہ ہزار میں بات پکی ہوئی تھی۔ چھت کا سارا کام کر دیا ہے، کوئی کونا نہیں چھوڑا۔,amount_in_words
+S121-worker-mixed,S121,worker,mixed,Roof done hai completely 16k final hua tha,amount_in_words
+S122-customer-english,S122,customer,english,never showed up just kept raising his rate,
+S122-customer-roman_urdu,S122,customer,roman_urdu,"Hum ne furniture bhi bahar nikal diya tha, parday bhi utaar diye, subha se sham tak raasta dekhte rahe magar painter nahi aya. Ek raat pehle message kiya ke jo tay hua hai us se zyada loon ga, yeh koi tareeqa hai?",
+S122-customer-urdu,S122,customer,urdu,جو ریٹ طے تھا اس سے اوپر مانگنے لگا اور پھر آیا ہی نہیں,
+S122-customer-mixed,S122,customer,mixed,"Painter sahab ne pehle rate barha diya phir Monday ko ghar hi nahi phonchay, mera pura week waste ho gaya",typo
+S122-worker-english,S122,worker,english,"Sorry but I cancelled this booking myself. The lady was shouting on the phone and calling me names, I cannot work in such a house.",
+S122-worker-roman_urdu,S122,worker,roman_urdu,gaali sun kar kon kam karta hai is liye mene khud cancle kar di,typo
+S122-worker-urdu,S122,worker,urdu,جناب میں غریب آدمی ہوں مگر عزت بھی کوئی چیز ہوتی ہے۔ باجی نے فون پر اتنی گندی زبان استعمال کی کہ بچوں کے سامنے شرم آ گئی، بس اسی وقت بکنگ میں نے ختم کر دی۔ دو کمروں کے لیے بے عزتی نہیں کروانی۔,other_number
+S122-worker-mixed,S122,worker,mixed,booking main ne cancel ki unki badtameezi par,
+S123-customer-english,S123,customer,english,"The technician filled the gas, finished everything and took his payment from my own hand. I am honestly surprised by this complaint, I work in an office and I never keep anybody waiting for wages.",
+S123-customer-roman_urdu,S123,customer,roman_urdu,kaam mukamal hua paisay diye baat khatam,
+S123-customer-urdu,S123,customer,urdu,اے سی اب ٹھیک چل رہا ہے کام پورا ہو گیا تھا اور میں نے اسی وقت جیب سے نکال کر نقد رقم اس کے ہاتھ پر رکھی تھی میرا بھانجا بھی ادھر ہی بیٹھا چائے پی رہا تھا اس سے پوچھ لیں,
+S123-customer-mixed,S123,customer,mixed,Service complte ho gai thi aur paymant bhi cash mein kar di thi us ne gin kar pocket mein dali,typo
+S123-worker-english,S123,worker,english,He is telling everyone that he paid me. I have not seen my 4500 till today.,
+S123-worker-roman_urdu,S123,worker,roman_urdu,"Char hazar paanch sau rupay hain koi mazaq nahi, 11 din ho gaye phone kar kar ke, aik rupya haath mein nahi aya.",amount_in_words;other_number
+S123-worker-urdu,S123,worker,urdu,میرے ۴۵۰۰ ابھی تک نہیں ملے,
+S123-worker-mixed,S123,worker,mixed,sir mera 4500 pending hai sahab bolte hain transfer kar diya magar account bilkul khali hai,
+S124-customer-english,S124,customer,english,She used very bad words with my mother in law and walked out while the kitchen was still dirty and half the flat not even touched,
+S124-customer-roman_urdu,S124,customer,roman_urdu,batameezi bhi ki aur kaam bhi adhoora chora,
+S124-customer-urdu,S124,customer,urdu,میں نے صرف اتنا کہا کہ بیٹا پنکھے بھی صاف کر دو، اس پر وہ چیخنے لگی اور مجھے کنجوس بڑھیا کہا۔ دو کمرے اور غسل خانہ ایسے ہی چھوڑ دیے۔ اس عمر میں ایسی باتیں سن کر رات بھر نیند نہیں آئی۔,other_number
+S124-customer-mixed,S124,customer,mixed,"Maid ka attitude itna rude tha ke kya bataon, chillati rahi poora time. Safai bhi beech mein chor di.",
+S124-worker-english,S124,worker,english,I did the full cleaning. She gave me two thousand.,amount_in_words
+S124-worker-roman_urdu,S124,worker,roman_urdu,baji teen din jharro pocha kia bartan bhi dhoye jo kaha sab kar k dia koi kaam baqi ni chora or mjhe 2000 mile hain ab keh rahi hain ke main ne zaban chalai Allah dekh raha hai,other_number;typo
+S124-worker-urdu,S124,worker,urdu,دو ہزار روپے ملے تھے اور گھر سارا صاف کر کے نکلی تھی,amount_in_words
+S124-worker-mixed,S124,worker,mixed,Cleaning puri ho gayi thi madam ne 2000 cash diya,
+S125-customer-english,S125,customer,english,"22000 agreed, then he demanded 27000",
+S125-customer-roman_urdu,S125,customer,roman_urdu,"Dekhein ji dukaan ki wiring ka sauda baees hazar mein hua tha, mere bhai ke samne haath milaya tha. Jab deewarein khul gayin to kehne laga ab sattais hazar se neeche nahi ho ga. Majboori ka faida uthaya hai aur kya.",amount_in_words
+S125-customer-urdu,S125,customer,urdu,بائیس ہزار طے تھے مانگے ستائیس ہزار,amount_in_words
+S125-customer-mixed,S125,customer,mixed,Deal 22000 ki thi electricain ne beech kaam mein 27000 ki demnad rakh di main shopkeeper hoon bank nahi,typo
+S125-worker-english,S125,worker,english,there were many more points than he showed me on the first day so the cable and labour for those cost extra and I am still sitting here without my full payment,
+S125-worker-roman_urdu,S125,worker,roman_urdu,"Pehle bola 8 point hain, nikle 15. Izafi kaam ke alag paise bante hain na aur poori raqam abhi tak nahi di.",other_number
+S125-worker-urdu,S125,worker,urdu,تار بھی زیادہ لگی مزدوری بھی الگ سے بنی اور سیٹھ نے پورے پیسے نہیں دیے,
+S125-worker-mixed,S125,worker,mixed,"Extra wiring ka extra kharcha, payment abhi incomplete",
+S126-customer-english,S126,customer,english,"Tiles are only on two walls, the floor is still bare cement. I gave him advance money and now I am bathing at my neighbour's place.",other_number
+S126-customer-roman_urdu,S126,customer,roman_urdu,peshgi bhi li aur kaam aadha bhi nahi,
+S126-customer-urdu,S126,customer,urdu,پیسے پکڑا چکا ہوں مگر غسل خانے کا کام ادھورا ہے مستری کہتا ہے بٹن دبا دیں کیسے دبا دوں,
+S126-customer-mixed,S126,customer,mixed,"Bhai sahab ye app pe likha aa raha hai ke work done, kis ne kaha done? Abhi grouting rehti hai, corner ki tiles rehti hain, commode ke peeche sab khaali hai. Maine to paise bhi time pe diye, phir bhi aadha kaam.",
+S126-worker-english,S126,worker,english,all tiles fixed nothing left to do there we said 8000 in the beginning,
+S126-worker-roman_urdu,S126,worker,roman_urdu,aath hazar mein tay tha kaam mukmmal kiya,amount_in_words;typo
+S126-worker-urdu,S126,worker,urdu,مالک مکان کو بس کوئی بہانہ چاہیے۔ میں نے ۸۰۰۰ کی بات کی تھی اور انہوں نے ہاں کہا تھا۔ تینوں دن صبح آٹھ بجے سے لگا رہا اور کام پورا کر کے ہی اوزار سمیٹے، اب کہتے ہیں نہیں ہوا۔,other_number
+S126-worker-mixed,S126,worker,mixed,"Kaam 100 percent complete hai boss, rate 8k fix hua tha. Unko ab kya masla hai mujhe samajh nahi aati",amount_in_words;other_number
+S127-customer-english,S127,customer,english,wardrobe repair finished and 6500 paid in full,
+S127-customer-roman_urdu,S127,customer,roman_urdu,almari ka kam mukammal hone par main ne pooray 6500 us k hath me dye thay,typo
+S127-customer-urdu,S127,customer,urdu,کاریگر نے الماری کا کام پورا کر دیا تھا، اس کا شکریہ۔ ساڑھے چھ ہزار روپے بھی اسی شام ادا کر دیے تھے، اب پتہ نہیں کس بات کی شکایت ہے۔,amount_in_words
+S127-customer-mixed,S127,customer,mixed,"Dekho main seedhi baat karti hoon, repair complete hua, hinges bhi naye lag gaye, main ne easypaisa se total 6500 send kar diye. Mere husband Dubai mein hote hain, sab payments main hi karti hoon, screenshot bhi dikha sakti hoon.",
+S127-worker-english,S127,worker,english,"only one thousand came to me, the remaining amount never did",amount_in_words
+S127-worker-roman_urdu,S127,worker,roman_urdu,"Ustad hoon is kaam ka, bees saal ho gaye, kabhi kisi se jhagra nahi kiya. In sahab ne ek hazar pakraya aur kaha baqi kal, aaj tak wo kal nahi aya. Baqi paisay dilwa dein bas.",amount_in_words;other_number
+S127-worker-urdu,S127,worker,urdu,صرف ۱۰۰۰ ملے باقی نہیں ملے,
+S127-worker-mixed,S127,worker,mixed,Advance mein 1000 diya tha phir bola salary aane do rest abhi bhi due hai,
+S128-customer-english,S128,customer,english,"While pulling out the old tap this boy cracked my marble counter, a crack as long as my hand. After that he just tightened something and went away, the job is still incomplete, there is no washer on the hot side.",
+S128-customer-roman_urdu,S128,customer,roman_urdu,"Slab tor di meri, aur nalka bhi pura fit nahi kiya. Ye kahan ka insaf hai.",
+S128-customer-urdu,S128,customer,urdu,سلیب توڑ دی اور کام بھی ادھورا,
+S128-customer-mixed,S128,customer,mixed,counter ka marbel crack kar dia or tap ka kaam bhi half chor kar chala gaya,typo
+S128-worker-english,S128,worker,english,work done and money received,
+S128-worker-roman_urdu,S128,worker,roman_urdu,"tooti ka kaam mukammal kar ke chala kar dikhaya, paise bhi mil gaye thay. Slab pehle se chatkhi hui thi mere haath se nahi tooti",
+S128-worker-urdu,S128,worker,urdu,میں نے نلکا بدل کر کام پورا کیا انہوں نے خوشی سے پیسے دیے چائے بھی پلائی تین دن بعد فون آیا کہ سلیب میں دراڑ ہے اللہ جانتا ہے مجھ سے کوئی چیز نہیں ٹوٹی,other_number
+S128-worker-mixed,S128,worker,mixed,"Tap installation complete, payment received, no issue at that time. Ab achanak slab ka ilzaam lag raha hai mujh par",
+S129-customer-english,S129,customer,english,The motor makes a noise like a tractor and gives no water upstairs. 3000 was the rate we fixed.,
+S129-customer-roman_urdu,S129,customer,roman_urdu,teen hazar mein baat hui thi motor theek karne ki do ghantay chali phir band ab phir se hum balti se pani bhar rahe hain ghar mein chotay bachay hain garmi alag aur uper se ye banda phone hi nahi uthata,amount_in_words;other_number
+S129-customer-urdu,S129,customer,urdu,موٹر پھر خراب ہو گئی ہے۔ تین ہزار طے کیے تھے اس مرمت کے۔,amount_in_words
+S129-customer-mixed,S129,customer,mixed,"3000 done hua tha, motor abhi bhi dead",
+S129-worker-english,S129,worker,english,finished the motor long ago still waiting to be paid,
+S129-worker-roman_urdu,S129,worker,roman_urdu,"Kam to mukamal ho gaya tha bhai jaan, coil nayi dali, bearng badli. Paisay poore nahi diye unho ne",typo
+S129-worker-urdu,S129,worker,urdu,کام مکمل، پیسے نامکمل,
+S129-worker-mixed,S129,worker,mixed,motor main ne apni shop pe la kar open ki winding check ki seal change ki sab kaam final kar ke wapis fit kar di aur test bhi kara diya lekin payment abhi tak nahi ki har dafa next week bol deta hai meri bhi family hai,
+S130-customer-english,S130,customer,english,"paid advance, nobody came",
+S130-customer-roman_urdu,S130,customer,roman_urdu,advanc le kr ghayb ho gaya banda darwazay aaj bhi deewar se lage khare hain aya hi nahi,typo
+S130-customer-urdu,S130,customer,urdu,پیشگی رقم میں نے اسی لیے دی تھی کہ بندہ وقت کا پابند نکلے۔ ہفتے کے دن چھٹی لے کر گھر بیٹھا رہا، گیارہ بج گئے، پھر ظہر، پھر عصر، کوئی نہیں آیا۔ دروازوں کے بغیر گھر کھلا پڑا ہے۔,other_number
+S130-customer-mixed,S130,customer,mixed,"Advance send kiya tha usko, phir wo aaya hi nahi. Calls bhi ignore",
+S130-worker-english,S130,worker,english,I went there with my tools at 9 in the morning and rang the bell many times even the guard saw me,other_number
+S130-worker-roman_urdu,S130,worker,roman_urdu,main pohancha tha gate kisi ne nahi khola,
+S130-worker-urdu,S130,worker,urdu,وہ کہتے ہیں میں آیا نہیں حالانکہ میں قبضے اور پیچ کس لے کر ان کے دروازے پر گیا تھا ۳۰ منٹ دھوپ میں کھڑا رہا موٹر سائیکل کا پیٹرول الگ جلا پھر کسی کا فون بھی نہیں لگا,other_number
+S130-worker-mixed,S130,worker,mixed,"Main unki location pe pohanch gaya tha sir, app mein galat report hui hai. Neighbour se confirm kar lein",
+S131-customer-english,S131,customer,english,"Listen, I run a school and I pay every worker on time, this electrician also got his money. His rate was 2000 per day, I remember because I wrote it on the back of my calendar.",
+S131-customer-roman_urdu,S131,customer,roman_urdu,paise us ko mil chuke hain rozana ke do hazar tay thay aur kya chahiye,amount_in_words
+S131-customer-urdu,S131,customer,urdu,روز کے ۲۰۰۰ طے ہوئے تھے اور پیسے میں دے چکی ہوں,
+S131-customer-mixed,S131,customer,mixed,"2000 per day ki deal, payment done",
+S131-worker-english,S131,worker,english,finished the house wiring in five days at 2400 a day as agreed but part of my wages is still with the owner,other_number
+S131-worker-roman_urdu,S131,worker,roman_urdu,"Dihari 2400 tay hui thi, likha hua bhi hai. Paanch din mein poore ghar ki wiring mukamal ki, board bhi lagaye, bulb bhi jala kar dikhaye. Ab hisab ka waqt aya to kehte hain agle mahene dekhte hain, baqi dihari nahi di.",other_number;typo
+S131-worker-urdu,S131,worker,urdu,وائرنگ ختم ہوئے ہفتہ ہو گیا ہے، چوبیس سو روپے روز کی بات تھی، باقی مزدوری ابھی تک رکی ہوئی ہے۔,amount_in_words
+S131-worker-mixed,S131,worker,mixed,wiring complete 2400 daily fixed balance nahi mila,
+S132-customer-english,S132,customer,english,"We agreed 2000 on the phone, after the cleaning he wanted more than that and I paid because my father was getting angry.",
+S132-customer-roman_urdu,S132,customer,roman_urdu,do AC saaf karwane thay aur do hazar pe baat pakki hui thi baad mein usay aur paise chahiye thay bohat behas hui phir main ne tang aa kar de diye ab soch rahi hoon ke pehle likhwa hi leti,amount_in_words;other_number
+S132-customer-urdu,S132,customer,urdu,طے دو ہزار، مانگے زیادہ، دینے پڑ گئے,amount_in_words
+S132-customer-mixed,S132,customer,mixed,"Fixed 2000 tha per bill zyda bana diya, maine payment kar di jhagra nahi karna tha",typo
+S132-worker-english,S132,worker,english,"price was 3200, I received 3000",
+S132-worker-roman_urdu,S132,worker,roman_urdu,batees so mein dono AC ki service tay hui thi madam ne teen hazar diye main ne kuch nahi kaha,amount_in_words
+S132-worker-urdu,S132,worker,urdu,بہن جی سے ۳۲۰۰ کی بات ہوئی تھی اور میرے ہاتھ میں ۳۰۰۰ آئے۔ میں نے کبھی طے شدہ سے اوپر نہیں مانگا، نہ ان سے نہ کسی اور سے۔ پچھلے مہینے ایک اور گھر والوں نے بھی ایسا ہی الزام لگایا تھا، پھر خود معافی مانگی۔,
+S132-worker-mixed,S132,worker,mixed,Rate 3200 confirm tha dono units ka aur mujhe 3000 cash mila tha bas itni si story hai,
+S133-customer-english,S133,customer,english,painter cancelled on me after I gave him money for the paint,
+S133-customer-roman_urdu,S133,customer,roman_urdu,"Gate ka rang karwana tha shaadi se pehle, 20 tareekh ko mehman aa rahe hain. Rang ke paise main ne pehle hi pakra diye thay aur hazrat ne subha subha bookng cancel kar di, na koi wajah na koi maafi.",other_number;typo
+S133-customer-urdu,S133,customer,urdu,پیسے لیے اس نے کینسل بھی کر دیا,
+S133-customer-mixed,S133,customer,mixed,"Usne last moment pe booking cancel ki, paint ke paise already le chuka tha. Ab naya banda kahan se loon",
+S133-worker-english,S133,worker,english,"The customer cancelled it, not me, please correct that. I had already bought the brushes. He called me a thief in front of the whole street and said he would break my legs if I stand near his gate again.",
+S133-worker-roman_urdu,S133,worker,roman_urdu,unho ne galiyan di aur khud cancel kiya,
+S133-worker-urdu,S133,worker,urdu,صاحب نے غصے میں آ کر خود ہی کام منسوخ کیا اور مجھے ایسی ایسی سنائیں کہ میں بتا نہیں سکتا,
+S133-worker-mixed,S133,worker,mixed,"Cancel unki side se hua hai mery side se nahi, upar se threatening voice notes bhi bheje",typo
+S134-customer-english,S134,customer,english,the 11200 went to him the same evening and the extra 2000 is for the pillar at the gate which was not in the first plan I keep all this written in my diary because I know how these things end,
+S134-customer-roman_urdu,S134,customer,roman_urdu,"11200 ada kar diye hain. Khambay ka kaam izafi tha us ke 2000 alag hain, ye main khud manta hoon.",
+S134-customer-urdu,S134,customer,urdu,گیارہ ہزار دو سو دے چکا ہوں ستون کے اضافی کام کے دو ہزار الگ بنتے ہیں,amount_in_words
+S134-customer-mixed,S134,customer,mixed,"11200 paid, extra pillar ka 2000 alag",
+S134-worker-english,S134,worker,english,"The pillar was additional work so it has its own cost. My money is not complete, sorry to say.",
+S134-worker-roman_urdu,S134,worker,roman_urdu,khambay wala kaam alag se tha us ke pesay bhi alag hain mgar mazdoori poori nahi mili,typo
+S134-worker-urdu,S134,worker,urdu,پلستر کے ساتھ انہوں نے ستون بھی بنوایا جو بات میں شامل نہیں تھا، اس کی مزدوری اوپر سے بنتی ہے۔ سیمنٹ میں نے اپنے کندھے پر ڈھویا، عمر پچپن سال ہے میری۔ میرا حساب ابھی تک پورا نہیں کیا گیا۔,other_number
+S134-worker-mixed,S134,worker,mixed,extra kaam ka extra paisa magar payment pending,
+S135-customer-english,S135,customer,english,paid him but only the fan is done and the switchboard hangs by its wires,
+S135-customer-roman_urdu,S135,customer,roman_urdu,"Main bewa aurat hoon, ghar mein koi mard nahi hai. Larke ne paise pooray le liye aur switch board khula chor gaya, kehta hai kal laga doonga. Kaam poora nahi hua aur bachi ne kal us mein ungli dal di thi.",
+S135-customer-urdu,S135,customer,urdu,پیسے پورے دیے، کام آدھا ملا,
+S135-customer-mixed,S135,customer,mixed,Paymnt ho chuki hai but board ka kaam incomplete hai 2 screws laga ke bhag gaya,other_number;typo
+S135-worker-english,S135,worker,english,got 1700 everything fitted and finished,
+S135-worker-roman_urdu,S135,worker,roman_urdu,satrah so mile thay pankha bhi lag gaya board bhi lag gaya kaam khatam,amount_in_words
+S135-worker-urdu,S135,worker,urdu,بی بی کا پنکھا بھی لگا دیا تھا بورڈ بھی اور دونوں چلا کر دکھائے پھر کام مکمل ہونے پر ۱۷۰۰ روپے لے کر گیا پتہ نہیں اب کیا مسئلہ ہو گیا میں تو روز اسی گلی سے گزرتا ہوں کسی نے روکا تک نہیں,
+S135-worker-mixed,S135,worker,mixed,"Kaam full complete tha, 1700 receive kiye thay. Agar board loose hai to free mein tight kar doon ga",
+S136-customer-english,S136,customer,english,1600 was agreed and the rails are so crooked that my curtains slide to one side by themselves,
+S136-customer-roman_urdu,S136,customer,roman_urdu,"Sola so rupay ki baat hui thi, app mein kya likha hai mujhe nahi maloom, beti dekhti hai ye sab. Railing tedhi lagi hai, ek side se do inch neeche hai, parda lagao to hansi aati hai. Drill ka mujhe koi ilm nahi.",amount_in_words;other_number
+S136-customer-urdu,S136,customer,urdu,بات ۱۶۰۰ کی تھی اور ریلنگ بھی ٹیڑھی,
+S136-customer-mixed,S136,customer,mixed,rate 1600 final tha or curtain rails itni weak lagi hain ke 2 din mein hil rahi hain,other_number
+S136-worker-english,S136,worker,english,"I left my drill on the table while I was measuring the wall and their little son threw it down the stairs. The body is broken now, it was a new machine. And nobody has given me my labour either.",
+S136-worker-roman_urdu,S136,worker,roman_urdu,meri drill tor di mazdoori bhi nahi di,
+S136-worker-urdu,S136,worker,urdu,ان کے بچے نے میری ڈرل مشین توڑ دی اوپر سے پیسے بھی نہیں ملے اب دوسرے گھر کا کام کیسے کروں,
+S136-worker-mixed,S136,worker,mixed,"Meri drill machine unke ghar mein brekk hui, koi sorry nahi, payment bhi nahi. Mujhe roz is se rozi kamani hoti hai",typo
+S137-customer-english,S137,customer,english,"My guests were coming at 2 and this lady walked in at half past 12, when I had booked her for 9 in the morning. I still gave her the money because my mother taught me to never hold back wages.",other_number
+S137-customer-roman_urdu,S137,customer,roman_urdu,dair se ayi thi phir bhi paise haath mein rakhe,
+S137-customer-urdu,S137,customer,urdu,تین گھنٹے لیٹ پہنچی، پھر بھی میں نے اجرت دے دی تھی۔,other_number
+S137-customer-mixed,S137,customer,mixed,"cook late thi, payment phir bhi ki",
+S137-worker-english,S137,worker,english,insulted me and never paid me,
+S137-worker-roman_urdu,S137,worker,roman_urdu,subha se khari ho kar pachas logon ke khane mein lagi rahi aur un ki nand ne sab ke samne mujhe jahil aur chor kaha main ro pari thi aur mere paise bhi nahi diye garib ki koi sunta hi nahi hai,other_number
+S137-worker-urdu,S137,worker,urdu,مہمانوں کے سامنے مجھ پر چلائیں اور برا بھلا کہا۔ میری اجرت بھی ابھی تک نہیں دی۔,
+S137-worker-mixed,S137,worker,mixed,"Wo aunty bohat rude hain, sab ke samne insutl ki. Cooking ke paise bhi abhi tak pending hain",typo
+S138-customer-english,S138,customer,english,he took 4000 from me,
+S138-customer-roman_urdu,S138,customer,roman_urdu,bhai char hazar de chuka hoon ab is se ziada kya doon main bhi tankwha dar admi hoon,amount_in_words;typo
+S138-customer-urdu,S138,customer,urdu,میرے پاس دکان کی رسید بک پڑی ہے اس میں لکھا ہے چار ہزار پلمبر کو دیے اور تاریخ بھی ڈالی ہوئی ہے میں پرانا دکاندار ہوں ہر چیز لکھتا ہوں یہ لڑکا ابھی کل کا بچہ ہے اس کو حساب نہیں آتا,amount_in_words
+S138-customer-mixed,S138,customer,mixed,"Plumber ko 4k de diya tha maine, same day. Ab is complaint ki samajh nahi aayi",amount_in_words
+S138-worker-english,S138,worker,english,"Everybody runs away from gutter work but I did not. Three thousand is what we settled at his door. He handed me 1500 and the other 1500 he promised after Eid, Eid has gone, the money has not come.",amount_in_words
+S138-worker-roman_urdu,S138,worker,roman_urdu,3000 ki zuban hui thi 1500 mile aur 1500 abhi tak nahi mile,
+S138-worker-urdu,S138,worker,urdu,تین ہزار میں طے ہوا، پندرہ سو مل گئے، پندرہ سو ابھی باقی ہیں۔ گٹر کا کام ہے جناب، کوئی کھیل نہیں۔,amount_in_words
+S138-worker-mixed,S138,worker,mixed,Total 3000 done tha 1500 mila 1500 pending,
+S139-customer-english,S139,customer,english,"wall complete, mason paid",
+S139-customer-roman_urdu,S139,customer,roman_urdu,deewr ban gai hai puri ki puri aur mistri ko paisay bhi de diye gaye hain,typo
+S139-customer-urdu,S139,customer,urdu,کام ختم ہے جی، میں نے خود فیتہ لگا کر ناپا ہے، پورے چھ فٹ۔ پیسے بھی مستری صاحب لے چکے ہیں۔ اب پتہ نہیں وہ کیوں کہہ رہے ہیں کہ نہیں ہوا، شاید کسی نے ان کو پٹی پڑھائی ہے۔,other_number
+S139-customer-mixed,S139,customer,mixed,Courtyard wall complete ho gayi hai 100 percent aur mason ko payment bhi mil gayi thi,other_number
+S139-worker-english,S139,worker,english,"I came every morning, but the wall is only up to my waist yet and he pressed the button to close it. We had agreed on 3500 for one day.",
+S139-worker-roman_urdu,S139,worker,roman_urdu,"Main to roz waqt par pohancha hoon. Deewar abhi aadhi bani hai, do din ka kaam rehta hai, rait bhi khatam hai. In logon ne jaldi jaldi button daba diya. Dihari sarhay teen hazar tay hui thi sab ke samne.",amount_in_words;other_number
+S139-worker-urdu,S139,worker,urdu,میں کام پر آتا رہا ہوں دیوار ابھی پوری نہیں ہوئی اور دیہاڑی ۳۵۰۰ طے تھی,
+S139-worker-mixed,S139,worker,mixed,"Site pe aya, wall incomplete, 3500 daily final",
+S140-customer-english,S140,customer,english,my problem is simple he wants 1500 on top of what we had decided and I already paid him for the fitting I am a student living in a hostel room I count every rupee please ask him to read the app again,
+S140-customer-roman_urdu,S140,customer,roman_urdu,"Jo tay tha wo de diya. Ab kehta hai 1500 aur nikalo, kis khushi mein nikaloon?",
+S140-customer-urdu,S140,customer,urdu,پیسے دے دیے تھے اب طے شدہ سے پندرہ سو زیادہ مانگ رہا ہے,amount_in_words
+S140-customer-mixed,S140,customer,mixed,payment ho gayi ab 1500 zyada maang raha,
+S140-worker-english,S140,worker,english,the copper pipe was longer than normal so that is separate cost and for the fitting we had said 2700,
+S140-worker-roman_urdu,S140,worker,roman_urdu,"satais so tay thay, pipe ke paise alag",amount_in_words
+S140-worker-urdu,S140,worker,urdu,کمپنی کا آدمی نہیں ہوں، اپنا کام کرتا ہوں۔ ستائیس سو فٹنگ کے طے تھے۔ پائپ دس فٹ سے زیادہ لگا اور دیوار میں سوراخ بھی دو کرنے پڑے، اس کا خرچہ الگ ہے۔ یہ بات میں نے پہلے دن بتا دی تھی۔,amount_in_words;other_number
+S140-worker-mixed,S140,worker,mixed,"Fitting ka 2700 agree hua tha sir, coper pipe aur bracket ka extra bill banta hai",typo
+S141-customer-english,S141,customer,english,the polish is still sticky after a week and you can see the brush marks so yes I have held back the rest of his payment,
+S141-customer-roman_urdu,S141,customer,roman_urdu,polsh bekar is liye poore paise nahi diye,typo
+S141-customer-urdu,S141,customer,urdu,میز چھونے سے ہاتھ کالے ہو جاتے ہیں، کرسیوں کا رنگ ایک جیسا نہیں، چھ کرسیاں اور چھ رنگ۔ یہ پالش ہے یا مذاق؟ سچ بات یہ ہے کہ باقی رقم میں نے ابھی ادا نہیں کی کیونکہ دل نہیں مانتا۔,other_number
+S141-customer-mixed,S141,customer,mixed,"Finishing bilkul cheap lag rahi hai table ki, remaining amount abhi hold pe hai meri taraf se",
+S141-worker-english,S141,worker,english,"The furniture is complete since last month, six chairs and one big table, I did it with my father. From that house we got 8000, I know because my father counted it in the rickshaw and then we bought flour.",other_number
+S141-worker-roman_urdu,S141,worker,roman_urdu,polish ka kaam pura ho chuka aur aath hazar wasool ho chuke,amount_in_words
+S141-worker-urdu,S141,worker,urdu,کام ختم، ۸۰۰۰ وصول,
+S141-worker-mixed,S141,worker,mixed,"Sir table chairs sab compelte kar di thi, 8000 recieve hua tha mujhe",typo
+S142-customer-english,S142,customer,english,6500 was the price and I paid it,
+S142-customer-roman_urdu,S142,customer,roman_urdu,"Gyser 6500 mein lagwana tay hua tha aur poore ke poore 6500 de diye hain, bank se nikalwa kar. Ab garam pani to aa raha hai magar phone pe phone aa rahe hain ke paise do. Kitni dafa doon main?",typo
+S142-customer-urdu,S142,customer,urdu,پینسٹھ سو میں بات ہوئی تھی اور پینسٹھ سو ہی دیے ہیں حساب برابر ہے,amount_in_words
+S142-customer-mixed,S142,customer,mixed,"Deal 6500 ki thi, maine 6500 pay kar diye, mere side se matter close hai",
+S142-worker-english,S142,worker,english,he gave me 3000 and 4000 is still left with him,
+S142-worker-roman_urdu,S142,worker,roman_urdu,teen hazar mile char hazar abhi nahi mile,amount_in_words
+S142-worker-urdu,S142,worker,urdu,گیزر بھاری چیز ہے میں اور میرا شاگرد تیسری منزل تک کندھے پر لے کر گئے تھے اور ملے کتنے ۳۰۰۰ روپے بس باقی ۴۰۰۰ پہلی تاریخ کا وعدہ تھا وہ پہلی بھی گزر گئی ابھی تک نہیں دیے,other_number
+S142-worker-mixed,S142,worker,mixed,"3000 mil gaye thay usi din, 4000 ka balance abhi clear nahi hua. Kindly help karein",
+S143-customer-english,S143,customer,english,we fixed 2000 for the whole house and nobody turned up,
+S143-customer-roman_urdu,S143,customer,roman_urdu,do hazar tay kiye thay ayi hi nahi,amount_in_words
+S143-customer-urdu,S143,customer,urdu,ہمارے ہاں قرآن خوانی تھی، پچاس عورتیں آنی تھیں، اور صفائی والی کا نام و نشان نہیں۔ دو ہزار روپے ٹھہرے تھے، کھانا بھی ساتھ تھا۔ وہ نہیں آئی تو خود جھاڑو اٹھائی، کمر اب تک دکھ رہی ہے۔,amount_in_words;other_number
+S143-customer-mixed,S143,customer,mixed,"Cleaning lady aayi hi nahi us din, jabke 2000 final ho chuka tha. Next time agency se hi bulaon gi",
+S143-worker-english,S143,worker,english,"I accept I was late, about two hours, because the van broke down near the bridge and my phone had no charge. The price was 2500 and I was ready to do every room for it. Please do not write that I ran away.",other_number
+S143-worker-roman_urdu,S143,worker,roman_urdu,wagon nahi mili is liye der se ponhchi thi pachees so tay thay baji ne gate hi nahi khola,amount_in_words;typo
+S143-worker-urdu,S143,worker,urdu,میں دیر سے پہنچی، ۲۵۰۰ طے تھے,
+S143-worker-mixed,S143,worker,mixed,Late ho gayi thi main traffic ki wajah se lekin rate 2500 hi confirm hua tha,
+S144-customer-english,S144,customer,english,He was supposed to start on Saturday and walked in on Tuesday without even a message. Then the hammer went through to the other side and my TV and the glass shelf behind it are gone. Who will answer for that?,
+S144-customer-roman_urdu,S144,customer,roman_urdu,late aya bijli ki taar bhi kaat di,
+S144-customer-urdu,S144,customer,urdu,طے دن سے دو دن بعد پہنچا مستری۔ چھینی ایسی چلائی کہ ساتھ والے کمرے کا شیشہ ٹوٹ گیا، بچہ سو رہا تھا وہاں۔,other_number
+S144-customer-mixed,S144,customer,mixed,plumbr time pe nahi aya 4 din late tha aur drilling se meri bathroom ki purani tiles bhi toot gai,other_number;typo
+S144-worker-english,S144,worker,english,job is finished the extra pipe line for the washing machine cost more than the first plan and the last payment has not reached me,
+S144-worker-roman_urdu,S144,worker,roman_urdu,"Kaam sara ho gaya hai, pani bhi khol kar check kar liya. Pehle do bathroom ki baat thi phir kitchen bhi daal diya, to us ka paisa upar se bana. Aakhri paise abhi tak haath nahi aye, main roz unhein salam kar ke guzar jata hoon.",other_number
+S144-worker-urdu,S144,worker,urdu,پائپ سارے لگ گئے کام پورا ہو گیا اضافی لائن کا خرچہ الگ تھا مگر پیسے پورے نہیں ملے,
+S144-worker-mixed,S144,worker,mixed,"work complete, extra line ka kharcha, payment baqi",
+S145-customer-english,S145,customer,english,paid advance he never came I cancelled,
+S145-customer-roman_urdu,S145,customer,roman_urdu,advance le kar ghayab ho gaya na aya na bataya to main ne khud hi booking cancel kar di,
+S145-customer-urdu,S145,customer,urdu,پیشگی پیسے دیے ہوئے تھے اور تین دن بجلی کا یہ حال کہ بچوں کے امتحان سر پر۔ یو پی ایس والا نہیں آیا۔ آخر تنگ آ کر بکنگ میں نے کینسل کی اور محلے کے ایک لڑکے سے تار جڑوا لی۔,other_number
+S145-customer-mixed,S145,customer,mixed,advnce de diya tha but electrician nahi aya so maine cancel kar di booking,typo
+S145-worker-english,S145,worker,english,"I reached the house at 5 but it was locked. After that the booking got cancelled, that is the whole story.",other_number
+S145-worker-roman_urdu,S145,worker,roman_urdu,main apna saman le kar gaya tha rickshaw ka kiraya bhi apni jeib se diya wahan tala laga hua tha kisi ne batya nahi phir booking cancel ho gai ab mera naam kharab ho raha hai app par ye theek nahi,typo
+S145-worker-urdu,S145,worker,urdu,میں گیا تھا، پھر بکنگ کینسل ہو گئی,
+S145-worker-mixed,S145,worker,mixed,"Location pe pohanch gaya tha main, door lock tha, phir booking cancel ho gayi. Is mein meri kya galti",
+S146-customer-english,S146,customer,english,"He did not come on Friday and when I rang him he started abusing me, words I cannot repeat here. My wife was listening. I am 61 years old and nobody has ever talked to me like this.",other_number
+S146-customer-roman_urdu,S146,customer,roman_urdu,aya bhi nahi aur phone pe ulta mujhe hi gaaliyan deta raha btameez insan,typo
+S146-customer-urdu,S146,customer,urdu,آیا نہیں، الٹا فون پر گالیاں دیں,
+S146-customer-mixed,S146,customer,mixed,Carpenter ne no show kiya aur WhatsApp pe threats bheje ke review diya to dekh loon ga,
+S146-worker-english,S146,worker,english,"I went to his home and changed the lock, the work is finished. I pressed the wrong thing in the app, my English is weak.",
+S146-worker-roman_urdu,S146,worker,roman_urdu,main gaya tha aur kaam mukammal kiya tha,
+S146-worker-urdu,S146,worker,urdu,میں غلط بٹن دبا بیٹھا ورنہ میں تو ان کے گھر پہنچا تھا تالا نکالا نیا لگایا چابی ان کے ملازم کو دی اور کام پورا کر کے مغرب سے پہلے نکل آیا بھائی سے پوچھ لیں وہ ۲ گھنٹے باہر بائیک پر بیٹھا رہا,other_number
+S146-worker-mixed,S146,worker,mixed,"Main site par pohancha tha bhai, lock instal ho gaya tha aur kaam bhi complete. App mein ghalti se yes press ho gaya",typo
+S147-customer-english,S147,customer,english,"Rate was 1900 per day, that is correct. The paint buckets were separate, 2100 for those. In total I have given him 11600 and I can show each transfer from my bank, so I do not understand what else he is looking for.",
+S147-customer-roman_urdu,S147,customer,roman_urdu,unees so dihari tay thi 2100 rang ka alag kharcha aur kul 11600 de chuka hoon,amount_in_words
+S147-customer-urdu,S147,customer,urdu,دیہاڑی ۱۹۰۰ طے تھی رنگ کے ۲۱۰۰ الگ لگے اور میں ٹوٹل ۱۱۶۰۰ دے چکا ہوں,
+S147-customer-mixed,S147,customer,mixed,"1900 daily fixed, paint 2100 extra, 11600 paid",
+S147-worker-english,S147,worker,english,2000 a day agreed and money still missing,
+S147-worker-roman_urdu,S147,worker,roman_urdu,"Teen kamre aur aik baramda tha, main akla banda. Do hazar dihari par razi hue thay dono. Ab kabhi kehte hain bank band hai kabhi kehte hain begum se poocho, mere paise atke hue hain aur dukandar mera udhar nahi chorta.",amount_in_words;other_number;typo
+S147-worker-urdu,S147,worker,urdu,دو ہزار روز پر بات ٹھہری تھی۔ میری دیہاڑیاں پوری نہیں دی گئیں، حساب کروا دیں۔,amount_in_words
+S147-worker-mixed,S147,worker,mixed,Per day 2000 confirm tha bhai lekin last wali payment abhi tak receive nahi hui,
+S148-customer-english,S148,customer,english,The doors do not close straight and two hinges are loose already. I kept back 3000 for this reason.,other_number
+S148-customer-roman_urdu,S148,customer,roman_urdu,teen hazar abhi nahi diye darwazay terhay hain,amount_in_words
+S148-customer-urdu,S148,customer,urdu,کیبنٹ کے پلے آپس میں نہیں ملتے اس لیے ۳۰۰۰ ابھی میں نے نہیں دیے,
+S148-customer-mixed,S148,customer,mixed,"Quality ki baat karein to lamination edges se utar rahi hai, drawer atakta hai, colour bhi sample se match nahi karta. Isi liye 3000 maine stop kar rakhe hain. Jab theek kare ga to le jaye, main bhagi nahi ja rahi.",
+S148-worker-english,S148,worker,english,"cabinets finished, full money never came",
+S148-worker-roman_urdu,S148,worker,roman_urdu,kitchn ka sara kaam khatam kar diya tha ab paise dene mein taal matol ho rahi hai pooray nahi diye,typo
+S148-worker-urdu,S148,worker,urdu,دن رات لگا کر الماریاں مکمل کیں، بیٹا بھی ساتھ لگا رہا، مشین کی آواز پر ہمسائے الگ لڑے۔ اب کہتی ہیں پلا ٹیڑھا ہے اور میرے پیسے روکے بیٹھی ہیں۔ پندرہ سال میں ایسا گاہک نہیں دیکھا۔,other_number
+S148-worker-mixed,S148,worker,mixed,"Kitchen ka kaam complete ho chuka hai, madam ne balance abhi tak clear nahi kiya. Please solve this",
+S149-customer-english,S149,customer,english,the deal was for four hours of work and then he sends me a bill of 4200 which is much more than what we agreed and remember he was the one who reached my shop late that day so why should I pay for his sleep,other_number
+S149-customer-roman_urdu,S149,customer,roman_urdu,late aya aur tay se zyada 4200 maange,
+S149-customer-urdu,S149,customer,urdu,ایک تو دیر سے آیا، اوپر سے بیالیس سو مانگ رہا ہے جو طے ہی نہیں ہوئے تھے۔,amount_in_words
+S149-customer-mixed,S149,customer,mixed,electrcian 2 ghante late pohncha aur agreed amount se zyada 4200 demand kar raha hai,other_number;typo
+S149-worker-english,S149,worker,english,700 per hour was decided and the new breaker is extra I cannot put it in from my own pocket for free,
+S149-worker-roman_urdu,S149,worker,roman_urdu,"Ghantay ke saat sau thay, ye pehle din se saaf tha. Fault dhoondna asaan nahi hota, chhat ke andar ghus kar 3 jagah se taar nikali. Breaker aur taar ke paise us se alag hain, wo to dukaan se ate hain na.",amount_in_words;other_number
+S149-worker-urdu,S149,worker,urdu,۷۰۰ گھنٹہ طے تھا، سامان کا خرچہ الگ,
+S149-worker-mixed,S149,worker,mixed,Hourly 700 done tha boss aur material extra hota hai sab ko pata hai,
+S150-customer-english,S150,customer,english,"I was at home the whole day with my sick mother and no plumber came. Now the app tells me that some work is done. Which work? I have two dogs, they bark at every stranger, that day they only slept.",other_number
+S150-customer-roman_urdu,S150,customer,roman_urdu,koi plumber nahi aya hamare ghar,
+S150-customer-urdu,S150,customer,urdu,جناب یہ بندہ ہمارے گھر آیا ہی نہیں پتہ نہیں کس کے گھر کا بتا رہا ہے,
+S150-customer-mixed,S150,customer,mixed,Plumber ka visit hi nahi hua aur app pe work done likha hua hai ye kya systm hai,typo
+S150-worker-english,S150,worker,english,"I came, finished it, 1400 was agreed",
+S150-worker-roman_urdu,S150,worker,roman_urdu,chaudah so tay hue thay main aya bhi tha aur pipe ka kaam pura bhi kar ke gaya,amount_in_words
+S150-worker-urdu,S150,worker,urdu,میں ان کے گھر گیا تھا، باورچی خانے کے نیچے لیٹ کر نیا جوڑ لگایا اور کام ختم کیا۔ چودہ سو روپے طے ہوئے تھے۔ دروازہ ان کے بوڑھے والد نے کھولا تھا، شاید ان کو یاد نہ رہا ہو۔,amount_in_words
+S150-worker-mixed,S150,worker,mixed,"Maine visit bhi kiya aur leakage ka kaam bhi complete kiya, 1400 pe baat final hui thi. Photo lena bhool gaya bas",

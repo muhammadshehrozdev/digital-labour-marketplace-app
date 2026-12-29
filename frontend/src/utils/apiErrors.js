@@ -14,6 +14,9 @@ export function apiError(err, fallbackKey = 'errors.generic') {
   return { key: fallbackKey };
 }
 
+// No answer from OUR server: no connection, or a proxy that says "bad gateway" for it (Module 10: only then something waits in the phone).
+export const noAnswer = (err) => !err?.response || (err.response.status >= 500 && typeof err.response.data?.code !== 'string');
+
 // { fieldName: error } for showing server validation errors next to the right field.
 export function apiFieldErrors(err) {
   const list = err?.response?.data?.errors;

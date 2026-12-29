@@ -1,5 +1,5 @@
 // A minimal Work Booking (Module 4): a customer's hire request to ONE worker.
-// No photos, no check-in. Every change of status is a conditional update on the expected status (409 on
+// Every change of status is a conditional update on the expected status (409 on
 // conflict) and is pushed onto statusHistory.
 //
 // Module 5: `region` (from the city), the price terms (`terms`, every version in
@@ -10,6 +10,17 @@
 // Module 6: `jobRequest`, `jobCode` and `jobTaskType` when the booking was sent from a customer's job
 // request (POST /api/job-requests/:id/request). A snapshot of what the worker was sent. NO defaults, so bookings made
 // without a job stay exactly as they were. The job's budget is never copied here (it is private to the customer).
+//
+// Module 8 (DONE) adds NO field here. The sealed work record is in WorkRecordEntry (made from this booking by
+// services/record/events.js at every step) and the photos of the work are in WorkPhoto. Anything that changes a step that the record
+// knows (terms, an answered payment, "Work done", the closing, a dispute decision) must call sealStep (services/record/record.js),
+// or the check will say that the booking and its record differ.
+//
+// Module 9 (DONE) adds ONE field: `payments[].decision`. The cases themselves are in DisputeCase. The small `dispute` below stays
+// as it was: it is what reliability needs, and the three old kinds are still opened and decided through it.
+//
+// Module 10 (DONE) adds ONE field: `checkIn`, a small copy for the rules, only on a booking that was accepted since then (no default:
+// a booking without it behaves exactly as before). The arrivals themselves are in JobVisit, their sealed record in VisitEntry. Never a place here.
 import mongoose from 'mongoose';
 import {
   BOOKING_STATUSES, BOOKING_TEXT_MAX, CANCEL_REASONS, DECLINE_REASONS, DISPUTE_REASONS, DISPUTE_TYPES, TIME_SLOTS,
@@ -22,6 +33,8 @@ import {
 import { PAYMENT_NOTE_MAX, TERMS_NOTE_MAX, WAGE_RULES } from '../config/wageRules.js';
 import { REGION_CODES } from '../config/regions.js';
 import { TASK_TYPES } from '../config/jobRules.js';
+import { PAYMENT_RESULTS } from '../config/disputes.js';
+import { MATCH_FACTORS, MATCH_METHODS } from '../config/matching.js';
 
 export const ACTORS = Object.freeze(['customer', 'worker', 'system', 'admin']);
 const ALL_DECISIONS = ['work_done', 'not_done_worker_fault', 'not_done_no_fault', 'no_show_confirmed', 'no_show_rejected', 'worker_fault', 'no_fault'];
@@ -114,7 +127,43 @@ const paymentSchema = new mongoose.Schema({
   respondedAt: { type: Date, default: null },
   disputeReason: { type: String, enum: [...PAYMENT_DISPUTE_REASONS, null], default: null },
   disputeNote: { type: String, trim: true, maxlength: PAYMENT_NOTE_MAX, default: '' },
+  // Module 9: what an admin decided about a DISPUTED record. `status` stays as it is, because it is what the two people did and it is in
+  // the sealed work record; paymentSummary.js (effectivePayment) lets the decision count. No default: a record without a decision is as before.
+  decision: {
+    type: new mongoose.Schema({
+      result: { type: String, enum: PAYMENT_RESULTS, required: true },
+      amount: { type: Number, min: WAGE_RULES.PAYMENT_AMOUNT_MIN, max: WAGE_RULES.PAYMENT_AMOUNT_MAX, default: null }, // only `other_amount`
+      at: { type: Date, required: true },
+      caseCode: { type: String, required: true, maxlength: 20 },
+    }, { _id: false }),
+  },
 });
+
+// ---- Module 7 ---- where the worker stood in "Best match" when the customer sent the job. Computed by the
+// server, never shown to a worker or a customer; nine values between 0 and 1.
+const matchFactorsSchema = new mongoose.Schema(Object.fromEntries(MATCH_FACTORS.map((k) => [k, { type: Number, min: 0, max: 1, required: true }])), { _id: false });
+const matchSchema = new mongoose.Schema(
+  {
+    method: { type: String, enum: Object.keys(MATCH_METHODS), required: true },
+    modelId: { type: String, maxlength: 20, default: null },
+    place: { type: Number, min: 1, default: null }, // null: the worker was not in the list
+    considered: { type: Number, min: 0, required: true },
+    newWorkerPlace: { type: Boolean, default: false },
+    factors: { type: matchFactorsSchema, default: null },
+  },
+  { _id: false }
+);
+
+// ---- Module 10 ---- days are 'YYYY-MM-DD' in Pakistan; provenDay: the latest day whose arrival the customer confirmed
+const checkInSchema = new mongoose.Schema(
+  {
+    required: { type: Boolean, required: true },
+    firstAt: { type: Date, default: null },
+    lastDay: { type: String, match: /^\d{4}-\d{2}-\d{2}$/, default: null },
+    provenDay: { type: String, match: /^\d{4}-\d{2}-\d{2}$/, default: null },
+  },
+  { _id: false }
+);
 
 const bookingSchema = new mongoose.Schema(
   {
@@ -160,6 +209,10 @@ const bookingSchema = new mongoose.Schema(
     jobRequest: { type: mongoose.Schema.Types.ObjectId, ref: 'JobRequest' },
     jobCode: { type: String, maxlength: 20 }, // JR-2026-000001
     jobTaskType: { type: String, enum: [...TASK_TYPES, null] },
+    // Module 7: only on bookings sent from a job request since then (no default on purpose)
+    match: { type: matchSchema },
+    // Module 10: only on bookings accepted since then (no default on purpose)
+    checkIn: { type: checkInSchema },
   },
   { timestamps: true }
 );

@@ -17,7 +17,9 @@ import { draftOf } from './wageLogic';
 import ConditionFields from './ConditionFields';
 import ListenButton from './ListenButton';
 import PriceFields from './PriceFields';
-import { readBack, rupees, spokenRupees } from './wageText';
+import AgreementLines from '../record/AgreementLines';
+import { spokenAgreement } from '../record/recordText';
+import { readBack, rupees } from './wageText';
 import styles from './Wage.module.css';
 
 const fromTerms = (p) => ({
@@ -95,10 +97,16 @@ export default function TermsForm({ booking: b, viewer, onSent, onCancel }) {
         title={t('wage.readBack.title')}
         footer={<><Button variant="secondary" onClick={() => setReading(false)}>{t('wage.readBack.change')}</Button><Button icon={Send} loading={busy} onClick={send}>{t('wage.readBack.send')}</Button></>}
       >
-        <div className={styles.readBack} data-testid="terms-read-back">
-          <p>{readBack(t, money, shown, { category: b.category })}</p>
-          {note.trim() && <p className={styles.muted} dir="auto">{t('wage.readBack.note', { note: note.trim() })}</p>}
-          <ListenButton build={(spokenT) => readBack(spokenT, spokenRupees(spokenT), shown, { category: b.category, prefix: 'wage.spoken.price' })} />
+        {/* Module 8: the same lines as in the window "Agree to this price?"; the one 🔊 reads everything */}
+        <div className={styles.dialogBody}>
+          <AgreementLines facts={b} />
+          <div className={styles.readBack} data-testid="terms-read-back">
+            <p>{readBack(t, money, shown, { category: b.category })}</p>
+            {note.trim() && <p className={styles.muted} dir="auto">{t('wage.readBack.note', { note: note.trim() })}</p>}
+            <ListenButton written={b.description} build={(spokenT, lang) => spokenAgreement(spokenT, lang, b, { ...shown, note: note.trim() })} />
+          </div>
+          <p className={styles.muted}>{t('record.agreement.sendMeansYes')}</p>
+          {b.terms?.agreed && <p className={styles.muted}>{t('record.agreement.staysValid', { n: b.terms.agreed.version })}</p>}
         </div>
       </Dialog>
     </div>

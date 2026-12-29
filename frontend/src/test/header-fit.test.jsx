@@ -2,8 +2,8 @@
 // the header row "needs" a width that depends on the level written on <header> (data-fit), and the test
 // checks the collapse ORDER and that collapsed things stay reachable (the real widths are checked by the
 // Playwright test e2e/header-fit.e2e.js).
-import { afterEach, describe, expect, test } from 'vitest';
-import { screen, waitFor, within } from '@testing-library/react';
+import { afterEach, describe, expect, test, vi } from 'vitest';
+import { act, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { HEADER_LEVELS, fitLevel } from '../components/layout/headerFit';
 import { mockApi, me } from './mockApi';
@@ -59,7 +59,7 @@ describe('the header in the app', () => {
       if (cw) Object.defineProperty(proto, 'clientWidth', cw); else delete proto.clientWidth;
     };
   }
-  afterEach(() => { restore?.(); restore = null; });
+  afterEach(() => { restore?.(); restore = null; vi.restoreAllMocks(); vi.unstubAllGlobals(); });
 
   const CUSTOMER = { 'GET /auth/me': me('customer', { name: 'Ayesha Siddiqui (synthetic)', email: 'a.very.long.address.for.the.menu@example.com' }), 'GET /workers': { status: 200, data: { workers: [], page: 1, limit: 12, total: 0 } } };
 
@@ -122,6 +122,53 @@ describe('the header in the app', () => {
     const menu = header.querySelector('#account-menu');
     expect(within(menu).getByRole('radiogroup', { name: 'Language' })).toBeInTheDocument();
     expect(within(menu).getByRole('group', { name: 'Sound and help' })).toBeInTheDocument();
+  });
+
+  // Regression (27 Dec 2026): the Urdu font or a new count can arrive while a menu is open. The header then changes its
+  // layout, the button moves, and the menu moves with it; it was measured only once, when it opened.
+  test('an open menu is put back inside the window when the header moves under it', async () => {
+    const observers = [];
+    vi.stubGlobal('ResizeObserver', class {
+      constructor(callback) { this.callback = callback; this.seen = new Set(); observers.push(this); }
+      observe(el) { this.seen.add(el); }
+      unobserve(el) { this.seen.delete(el); }
+      disconnect() { this.seen.clear(); }
+    });
+    let left = 32; // where the menu stands by itself; the correction ("translate") comes on top
+    // As in a browser with "reduce motion": every element has a tiny transition, so right after a change of the correction
+    // the OLD place is still measured, unless the menu has no transition. (Without this the first fix looked right here,
+    // but the "More" menu of a visitor stood 30 px outside a phone.)
+    let drawn = 0;
+    const shift = (el) => parseFloat(el.style.translate) || 0;
+    const resized = (el) => act(() => {
+      drawn = shift(document.getElementById('account-menu'));
+      observers.filter((o) => o.seen.has(el)).forEach((o) => o.callback([]));
+    });
+    const rect = window.HTMLElement.prototype.getBoundingClientRect;
+    vi.spyOn(window.HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function box() {
+      if (this.id !== 'account-menu') return rect.call(this);
+      const x = left + (this.style.transition === 'none' ? shift(this) : drawn);
+      return { left: x, right: x + 300, width: 300, top: 60, bottom: 400, height: 340 };
+    });
+    mockRowWidth(1200);
+    mockApi(CUSTOMER);
+    const user = userEvent.setup();
+    renderAt('/find');
+    const header = await screen.findByRole('banner');
+    await user.click(within(header).getByRole('button', { name: /Account menu/ }));
+    const menu = header.querySelector('#account-menu');
+    expect(menu.style.translate).toBe('');
+    left = 1.66; // the links became wider: the value of the failed browser test
+    resized(within(header).getByRole('navigation'));
+    expect(menu.style.translate).toBe('6px 0');
+    resized(within(header).getByRole('navigation')); // measured once more, nothing moved: the correction stays
+    expect(menu.style.translate).toBe('6px 0');
+    left = 32; // and back again: the old correction must go
+    resized(within(header).getByRole('navigation'));
+    expect(menu.style.translate).toBe('');
+    // a closed menu is not watched any more
+    await user.keyboard('{Escape}');
+    expect(observers.filter((o) => o.seen.has(within(header).getByRole('navigation')))).toEqual([]);
   });
 
   test('phone width: the links, the account and (when needed) Sound and language are in the mobile menu', async () => {

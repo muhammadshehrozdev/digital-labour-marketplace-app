@@ -14,6 +14,8 @@ import { TAXONOMY_VERSION } from '../config/skillTaxonomy.js';
 import { JOB_PHRASES_VERSION } from '../config/jobPhrases.js';
 import { liveAnalyzer, trainedOnSummary } from '../services/jobAnalyzer/live.js';
 import { ANALYZER_VERSION, METHOD_NAMES } from '../config/jobAnalyzer.js';
+import { casesMeta } from '../config/disputes.js';
+import { publicSafety } from '../config/safety.js';
 
 const router = express.Router();
 
@@ -80,6 +82,18 @@ router.get('/job-options', (req, res) => {
       trainedOn: trainedOnSummary(model),
     },
   });
+});
+
+// Module 9: the lists and limits of a case (ids and numbers; the website words them). No input, no database.
+router.get('/cases', (req, res) => {
+  res.set('Cache-Control', 'public, max-age=300');
+  res.json(casesMeta());
+});
+
+// Module 10: the safety lists, their sources and the limits (ids and numbers; the website words them). No input, no database.
+router.get('/safety', (req, res) => {
+  res.set('Cache-Control', 'public, max-age=300');
+  res.json(publicSafety());
 });
 
 export default router;

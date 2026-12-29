@@ -7,6 +7,7 @@ import InstallHint from '../../features/app/InstallHint';
 import OfflineBanner from '../../features/app/OfflineBanner';
 import ScrollTop from '../../features/app/ScrollTop';
 import SessionWatch from '../../features/app/SessionWatch';
+import QueueSender from '../../features/visits/QueueSender';
 import PageHelp from '../../features/assist/PageHelp';
 import styles from './AppShell.module.css';
 
@@ -24,6 +25,7 @@ export default function AppShell() {
       <OfflineBanner />
       <AppHeader />
       <main id="main" tabIndex={-1} className={[styles.main, wide && styles.wide, admin && styles.admin].filter(Boolean).join(' ')}>
+        <QueueSender />
         <Outlet />
       </main>
       <Footer />

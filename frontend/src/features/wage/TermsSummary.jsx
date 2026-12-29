@@ -10,7 +10,10 @@ import { apiError } from '../../utils/apiErrors';
 import ChecksList from './ChecksList';
 import ListenButton from './ListenButton';
 import TermsForm from './TermsForm';
-import { conditionWords, priceLine, readBack, rupees, spokenRupees } from './wageText';
+import AgreementCard from '../record/AgreementCard';
+import AgreementLines from '../record/AgreementLines';
+import { spokenAgreement } from '../record/recordText';
+import { conditionWords, priceLine, readBack, rupees } from './wageText';
 import styles from './Wage.module.css';
 
 // headline: the main line (the agreed version says "Price agreed: …" instead of the bare price, so it is not said twice)
@@ -60,6 +63,8 @@ export default function TermsSummary({ booking: b, viewer, onChanged }) {
   return (
     <section className={styles.section} aria-labelledby={`terms-${b._id}`} data-testid="terms-summary" id="terms">
       <h2 id={`terms-${b._id}`} className={styles.sectionTitle}><Handshake size={20} aria-hidden="true" /> {t('wage.terms.title')}</h2>
+      {/* Module 8: what both agreed, its seal and the work record */}
+      <AgreementCard booking={b} viewer={viewer} />
       {terms.status === 'none' && <p data-testid="terms-none">{t('wage.terms.none')}</p>}
       {terms.agreed && (
         <Version
@@ -113,11 +118,16 @@ export default function TermsSummary({ booking: b, viewer, onChanged }) {
         title={t('wage.terms.agreeTitle')}
         footer={<><Button variant="secondary" onClick={() => setAgreeing(false)}>{t('common.cancel')}</Button><Button icon={Handshake} loading={busy} onClick={agree}>{t('wage.terms.agree')}</Button></>}
       >
+        {/* Module 8: the work, the day and the place are part of what is agreed; one 🔊 reads everything */}
         {terms.current && (
-          <div className={styles.readBack} data-testid="agree-read-back">
-            <p>{readBack(t, money, terms.current, { category: b.category, intro: 'wage.readBack.agree' })}</p>
-            {terms.current.note && <p className={styles.muted} dir="auto">{t('wage.readBack.note', { note: terms.current.note })}</p>}
-            <ListenButton build={(spokenT) => readBack(spokenT, spokenRupees(spokenT), terms.current, { category: b.category, prefix: 'wage.spoken.price', intro: 'wage.readBack.agree' })} />
+          <div className={styles.dialogBody}>
+            <AgreementLines facts={b} />
+            <div className={styles.readBack} data-testid="agree-read-back">
+              <p>{readBack(t, money, terms.current, { category: b.category, intro: 'wage.readBack.agree' })}</p>
+              {terms.current.note && <p className={styles.muted} dir="auto">{t('wage.readBack.note', { note: terms.current.note })}</p>}
+              <ListenButton label={t('record.agreement.hearAll')} written={b.description} build={(spokenT, lang) => spokenAgreement(spokenT, lang, b, terms.current, { intro: 'wage.readBack.agree' })} />
+            </div>
+            <p className={styles.muted}>{t('record.agreement.notLegal')}</p>
           </div>
         )}
       </Dialog>

@@ -1,0 +1,802 @@
+# SYNTHETIC: written for this project, not collected from people.
+id,situation,by,script,text,tags
+T001-customer-english,T001,customer,english,look I am a widow running this house alone and I put seven thousand in cash in that boy's hand with my mother in law watching so I don't know what this complaint is and the new switch he fixed near my bed throws sparks like a wedding night whenever I touch it,amount_in_words;unusual
+T001-customer-roman_urdu,T001,customer,roman_urdu,7000 le gaya aur board phir bhi murda,unusual
+T001-customer-urdu,T001,customer,urdu,جناب میری طرف سے حساب صاف ہے، سات ہزار روپے اس کے ہاتھ پر رکھے تھے۔ اب حال یہ ہے کہ بٹن دباؤ تو بتی کبھی جلتی ہے کبھی نہیں، ایسی وائرنگ سے تو پرانی تاریں بھلی تھیں۔,amount_in_words;unusual
+T001-customer-mixed,T001,customer,mixed,"Mene payment clear kar di thi 7000 cash, phir bhi complaint aa gayi. Wiring ka standard ye hai ke ek switch on karo to doosre room ki light trip ho jati hai.",
+T001-worker-english,T001,worker,english,"All the points are complete and tested, both boards are on the wall. Rs 4500 is still sitting with the customer and every evening he tells me tomorrow.",unusual
+T001-worker-roman_urdu,T001,worker,roman_urdu,bhai sahab me ne kamre ki sari wiring mukamal kar ke di thi har button chala ke dikhaya tha ab jab bhi apne 4500 mangta hun to kehte hain ghar mein shadi hai sabar karo sabar se mere ghar ka chulha to nahi jalta,unusual
+T001-worker-urdu,T001,worker,urdu,کام مکمل، ۴۵۰۰ ابھی تک ادھار,unusual
+T001-worker-mixed,T001,worker,mixed,"sir room ki wiring full compelte hai koi point baqi nahi, lekin customer ne mere 4500 rok liye hain, keh raha hai pehle apni wife se poochon ga",typo
+T002-customer-english,T002,customer,english,The fans he hung swing like a jhoola,unusual
+T002-customer-roman_urdu,T002,customer,roman_urdu,thandi hawa ke liye pankhe lagwaye the mager fitting aisi ki hai ke lagta hai chat par helicopter uter raha ho sari raat koi so nahi pata,unusual
+T002-customer-urdu,T002,customer,urdu,محترم، میں پچھلے مہینے ہی ریٹائر ہوا ہوں، سوچا تھا نئے پنکھوں کے نیچے آرام سے گرمی گزرے گی۔ ایک پنکھا چلتے ہی ڈولنے لگتا ہے، دوسرے کی ہوا بستر تک پہنچتی ہی نہیں۔ بیگم کہتی ہیں اس سے تو ہاتھ والا پنکھا بہتر تھا۔ بتائیے اب کس کا دروازہ کھٹکھٹاؤں؟,unusual
+T002-customer-mixed,T002,customer,mixed,"Bohat poor fitting ki hai worker ne, ek fan ka canopy latak raha hai aur doosra low speed pe hi atka hua hai. Please dekh lein.",
+T002-worker-english,T002,worker,english,sir I fitted all the fans and switched them on one by one in front of his father and there was nothing left to do not even one screw but my wages are still in his pocket and now he is making a story about noise,unusual
+T002-worker-roman_urdu,T002,worker,roman_urdu,kaam khatam mazdoori abhi tak hawa mein,unusual
+T002-worker-urdu,T002,worker,urdu,دیکھیں جی، میں نے اپنا کام آخری پیچ تک نمٹا دیا تھا۔ اب پیسوں کا نام لوں تو جواب ملتا ہے کہ پہلے آواز بند کرو۔ دیہاڑی آج تک میرے ہاتھ میں نہیں آئی۔,unusual
+T002-worker-mixed,T002,worker,mixed,"fans ka kaam 3 bajay tak complete kr dya tha aur sab theek chal rahy thay. Paymnet abhi tak nahi mili, customer phone par bas time de raha hai",typo;other_number
+T003-customer-english,T003,customer,english,"We shook hands on 2500 for the UPS wiring. Same evening, at the door, he wanted 4000. Is this how business is done?",unusual
+T003-customer-roman_urdu,T003,customer,roman_urdu,janab baat 2500 par mukki thi mera bhai sath betha tha ab mistir sahb ka munh 4000 par khul gaya hai me bhi dihari dar admi hun roz subha nikalta hun mere sehan mein note ugne wala darakht nahi laga hua,typo;unusual
+T003-customer-urdu,T003,customer,urdu,طے پچیس سو تھے مانگ لیے چار ہزار,amount_in_words
+T003-customer-mixed,T003,customer,mixed,rate final hua tha 2500 par lekin jo bill mere hath mein pakraya us par 4000 likha tha mera to dimagh hi ghoom gaya,unusual
+T003-worker-english,T003,worker,english,2500 was for pulling the wire and that was our deal but he had no terminals and no breaker at home so the material is 1500 on top and I can show the shop receipt,
+T003-worker-roman_urdu,T003,worker,roman_urdu,"Dekhein 2500 mein ups ka taar khenchna tha, is par dono razi the. Baad mein unhon ne kaha store ka pankha aur fridge bhi isi par daal do. Us alag mehnat ke 1500 bante hain, ye koi khairat to nahi.",unusual
+T003-worker-urdu,T003,worker,urdu,السلام علیکم۔ مجھے یہ کام کرتے ۲۰ سال ہو گئے، کبھی کسی کا حق نہیں کھایا۔ ہماری زبان پچیس سو پر ہوئی تھی، وہ اپنی جگہ قائم ہے۔ لیکن گاہک نے بیچ میں اوپر والا کمرہ بھی ساتھ ملوا لیا، اس کمرے کا پندرہ سو الگ بنتا ہے۔ دو بندوں کا کھانا ایک کی قیمت میں کون دیتا ہے؟,amount_in_words;other_number;unusual
+T003-worker-mixed,T003,worker,mixed,"deal 2500 thi, extra load ke 1500 alag",
+T004-customer-english,T004,customer,english,"I took half day leave from office and sat at the gate like a watchman from 10 to 2. Not even a shadow of your electrician. My kids were doing homework with a candle, so in the end I pressed cancel myself.",other_number;unusual
+T004-customer-roman_urdu,T004,customer,roman_urdu,banda aya nahi booking maine khud cancel ki,
+T004-customer-urdu,T004,customer,urdu,صبح سے شام ہو گئی مستری کی شکل تک نظر نہیں آئی آخر تنگ آ کر بکنگ میں نے ہی ختم کر دی,unusual
+T004-customer-mixed,T004,customer,mixed,"Wait karte karte maghrib ho gai, na call na message na banda. Phir mene order cancle kr diya, ab wo complaint kar raha hai ke uska time waste hua.",typo;unusual
+T004-worker-english,T004,worker,english,I was standing at his gate at 11 with my tool bag and he opened the window and called me a thief and told me to get lost with the whole street listening,other_number;unusual
+T004-worker-roman_urdu,T004,worker,roman_urdu,"Me pohancha tha ji, apni bike ka petrol jala kar pohancha tha. Bachi ne kaha abbu so rahe hain. 20 minute baad sahab bahar nikle aur aisi aisi galiyan di ke me yahan likh nahi sakta. Meri bhi koi izzat hai, ghar mein betiyan hain.",other_number
+T004-worker-urdu,T004,worker,urdu,میں گیا تھا مگر صاحب نے گالیاں دیں,
+T004-worker-mixed,T004,worker,mixed,"un ke gate ki selfie mere mobile mein hai, time bhi us par 9:45 likha hai. Badle mein customer ne mujhe wo insluting words sunaye jo me apne dushman ko bhi na bolun",typo;other_number;unusual
+T005-customer-english,T005,customer,english,"My water tank has a new window in it, exactly where his iron pipe landed. And for this favour I counted Rs. 15,000 into his hand!",unusual
+T005-customer-roman_urdu,T005,customer,roman_urdu,chat ki tilen tor di hain baarish ka pani ab seedha mere drawing room mein tapakta hai aur 15000 bhi de chuka hun,
+T005-customer-urdu,T005,customer,urdu,بھائی پندرہ ہزار بھی اس کی مٹھی میں دیے اور گھر کا بیڑا بھی غرق ہوا ڈرل چلائی تو چھت کے اندر والا پانی کا پائپ پھٹ گیا پوری دیوار میں سیلن آ گئی امی کے جہیز کی الماری تک بھیگ گئی اب یہ کون بھرے گا,amount_in_words;unusual
+T005-customer-mixed,T005,customer,mixed,15k le gaya aur dish antenna tor gaya,amount_in_words
+T005-worker-english,T005,worker,english,"System is running, work complete, 5000 still unpaid",
+T005-worker-roman_urdu,T005,worker,roman_urdu,"Janab solar chal raha hai, bill aadha ho gaya hai, is se zyada mukamal kaam aur kya hota hai. Tanki pehle se phati hui thi, mera us se koi lena dena nahi. Mere 5000 rehte hain aur sahab ne un par tanki ka bahana bitha diya hai.",unusual
+T005-worker-urdu,T005,worker,urdu,ساری پلیٹیں لگ گئیں بجلی بن رہی ہے کام میں کوئی کسر باقی نہیں مگر آخری پانچ ہزار پر گاہک نے تالا لگا رکھا ہے,amount_in_words;unusual
+T005-worker-mixed,T005,worker,mixed,"installation 100 percent done hai sir, inverter ki app mein units bhi show ho rahe hain. Remaning 5000 customer ne hold kiye huey hain, kehta hai pehle tanki ka faisla karo",typo;other_number
+T006-customer-english,T006,customer,english,the deal was ten thousand and ten thousand is what he counted with his own fingers so which balance is he dreaming about,amount_in_words;unusual
+T006-customer-roman_urdu,T006,customer,roman_urdu,"10000 mein baat pakki hui thi aur wohi 10000 usi din de diye the. Record mein ab kuch aur likha hua hai, meherbani kar ke ise theek karwa dein.",
+T006-customer-urdu,T006,customer,urdu,دس ہزار طے تھے، دس ہزار ہی دیے,amount_in_words
+T006-customer-mixed,T006,customer,mixed,bhai me accounts ka banda hun mere pas har cheez written hoti hai hum dono ka final figure 10000 tha aur mere bank se bhi poora 10000 hi us ke account mein gaya agr us ki math weak hai to ye mera probelm nahi hai,typo;unusual
+T006-worker-english,T006,worker,english,"Sir please check. Fourteen thousand with the new breakers, I told him this and he said okay bismillah start. Ten thousand he sent on the first day, I accept that, I am not a liar. Four thousand is still hanging on the wall like a calendar.",amount_in_words;unusual
+T006-worker-roman_urdu,T006,worker,roman_urdu,14000 zuban hui thi us mein se 10000 pohanch gaye baqi 4000 ka intezar karte karte dusra mahina lag gaya,unusual
+T006-worker-urdu,T006,worker,urdu,سودا ۱۴۰۰۰ کا تھا۔ ۱۰۰۰۰ وصول پائے، ۴۰۰۰ کا منہ آج تک نہیں دیکھا۔,unusual
+T006-worker-mixed,T006,worker,mixed,"agreed 14000 tha, 10000 mile, 4000 pending hain",
+T007-customer-english,T007,customer,english,"I paid 1800 for the winding and it burnt again in 4 days, bad smell in the whole room.",other_number
+T007-customer-roman_urdu,T007,customer,roman_urdu,1800 de kar bhi pankha dhuan phenk raha,unusual
+T007-customer-urdu,T007,customer,urdu,بیٹا میں بوڑھی عورت ہوں، اخبار جھل جھل کر رات کاٹتی ہوں۔ پنکھا ٹھیک کروانے کے اٹھارہ سو روپے اس کے حوالے کیے، خود گن کر۔ ہفتہ بھی نہ گزرا کہ پنکھے نے پھر جواب دے دیا۔ کپڑے سی کر جو چار پیسے بچتے ہیں وہ کہاں کہاں لگاؤں؟,amount_in_words;unusual
+T007-customer-mixed,T007,customer,mixed,fan repiar karwaya tha 1800 diye the ab speed itni slow hai ke chalte hue blade gin lo,typo;unusual
+T007-worker-english,T007,worker,english,winding is my work since my father's time and this motor I opened and cleaned and put full new copper and gave it back running so from my side the job is closed now if the voltage in their area is low what can a poor mechanic do,unusual
+T007-worker-roman_urdu,T007,worker,roman_urdu,"Winding poori ho gayi thi, pankha chalta hua wapis kiya. Un ke ghar bijli hi kam aati hai to is mein mera kya qasoor.",
+T007-worker-urdu,T007,worker,urdu,کام پورا کر کے پنکھا واپس کیا تھا,
+T007-worker-mixed,T007,worker,mixed,"Motor ka chapter to mene usi evening close kar diya tha, 2 ghante test run bhi diya. Baad mein kisi ne regulator chera hai to wo alag story hai.",other_number;unusual
+T008-customer-english,T008,customer,english,My doorbell stayed silent and then he himself cancelled,unusual
+T008-customer-roman_urdu,T008,customer,roman_urdu,subha 9 baje se chai bana ke bethe the mistri ki parchai bhi nazar nahi ayi aur dopehar ko mobile dekha to janab khud hi booking khatam kar chuke the,other_number;unusual
+T008-customer-urdu,T008,customer,urdu,ہم نے صحن کی اینٹیں تک اٹھا رکھی تھیں کہ کاریگر زمین میں راڈ ڈالے گا۔ سارا دن دروازہ کھلا رہا، دہلیز کسی نے پار نہ کی۔ پھر ایپ سے خبر ملی کہ انہوں نے خود ہی بکنگ منسوخ کر دی ہے۔ اب الٹا مجھے قصوروار ٹھہراتے ہیں۔,unusual
+T008-customer-mixed,T008,customer,mixed,"Is bande ne full day wait karwaya aur darshan tak nahi diye! Phir apni marzi se booking cancel kar di, na sorry na kuch. Next time kisi aur ko bulaon ga.",unusual
+T008-worker-english,T008,worker,english,yes it was my finger on the cancel button but tell me how do I buy a copper rod when the advance he promised never reached me,unusual
+T008-worker-roman_urdu,T008,worker,roman_urdu,"Assalam o alaikum, me saaf baat karun ga. Advance ka wada tha, roz phone kiya, har dafa jawab mila kal bhej dunga, magar wo kal kabhi aaya hi nahi. Khali jeb se earthing ka saman nahi milta, is liye majbooran booking meri taraf se khatam hui.",unusual
+T008-worker-urdu,T008,worker,urdu,بیعانہ نہیں ملا، بکنگ میں نے منسوخ کی,
+T008-worker-mixed,T008,worker,mixed,"Mene hi cancel kiya hai order, deny nahi karta. Reason ye hai ke materail ke paise customer ne send hi nahi kiye, bina paise ke me kya earthing karta",typo
+T009-customer-english,T009,customer,english,"I live alone with my two daughters so I was already nervous. He wanted more than what was settled, and when I said no he banged his fist on the table and told me he knows which school my girls go to. I have not slept properly since that night.",unusual
+T009-customer-roman_urdu,T009,customer,roman_urdu,jo tay tha us se do teen hazar upar mang raha tha mana kiya to chilane laga aur itne gnaday alfaz bole ke mohalle walon ne bhi khirkiyan khol lin,typo
+T009-customer-urdu,T009,customer,urdu,اس شخص کی زبان بہت خراب ہے، میری بوڑھی والدہ کے سامنے تو تڑاق پر اتر آیا۔ جرم میرا یہ تھا کہ طے شدہ رقم سے اوپر والی اس کی فرمائش میں نے پوری نہیں کی۔,unusual
+T009-customer-mixed,T009,customer,mixed,rate se zyada manga phir full badtameezi ki,
+T009-worker-english,T009,worker,english,madam pushed my tool bag out with her foot and said people like me should not breathe inside her house and my 1200 she has swallowed also,unusual
+T009-worker-roman_urdu,T009,worker,roman_urdu,1200 nahi diye ulta mujhe kutta kaha,
+T009-worker-urdu,T009,worker,urdu,اپنی محنت کے بارہ سو مانگنا جرم بن گیا صاحبہ نے چوکیدار سے دھکے دلوائے اور خالی ہاتھ گھر بھیج دیا,amount_in_words;unusual
+T009-worker-mixed,T009,worker,mixed,"Respect bhi koi cheez hoti hai bhai. Bathroom wale geyser ki wire short thi, 40 minute dhoop mein khara ho ke fault trace kiya. Payment ki baat ayi to madam ne sab ke samne mujhe jahil aur chor bola. 1200 abhi tak recieve nahi hue, bas ye title receive hua hai.",typo;other_number;unusual
+T010-customer-english,T010,customer,english,"He pressed work done, but my kitchen wall has 3 open holes with wires looking at me and the store room he never touched.",other_number;unusual
+T010-customer-roman_urdu,T010,customer,roman_urdu,adha ghar abhi bhi baghair button ke hai,unusual
+T010-customer-urdu,T010,customer,urdu,کام ادھورا ہے، ۴ بورڈ ابھی باقی ہیں,other_number
+T010-customer-mixed,T010,customer,mixed,actually me office mein tha jab us ne app pe done daba diya ghar ja ke dekha to upar wale portion mein wohi dada ke zamane ke sockets lage hue hain bachi ka charger tak nahi lagta phir ye kis cheez ka done hai mujhe samajh nahi aata,unusual
+T010-worker-english,T010,worker,english,all 14 points are changed nothing is remaining and the garage was never in our list so the two sockets there are 1700 separate,other_number
+T010-worker-roman_urdu,T010,worker,roman_urdu,"Ustad ne sikhaya tha ke kaam adhura chor ke uthna haram hai, aur me aakhri button laga ke hi utha tha, raat ke 8 baj gaye the. Haan garage ka naya taar list mein nahi tha, us ke 1700 alag se bante hain. Ab kehte hain kaam baqi hai, kahan baqi hai mujhe dikahen.",typo;other_number;unusual
+T010-worker-urdu,T010,worker,urdu,کام مکمل ہے، اضافی کام کے ۱۷۰۰ الگ,
+T010-worker-mixed,T010,worker,mixed,"Meri taraf se poora wrap up ho gaya tha sir, sab switches ghar walon ko on off karke check karwa diye. 1700 jo likha hai wo un extra points ka hai jo baad mein add hue.",unusual
+T011-customer-english,T011,customer,english,"Yes, I am sitting on his 2000 and I will tell you why. Five lights are still sleeping in their box and my corridor ceiling has only round holes.",other_number;unusual
+T011-customer-roman_urdu,T011,customer,roman_urdu,us ke 2000 mere paas amanat pare hain jis din baqi lightain chamkengi usi din le jaye abhi to adhi chhat andheri hai,unusual
+T011-customer-urdu,T011,customer,urdu,آدھی بتیاں لگیں تو دو ہزار ہم نے روکے,amount_in_words
+T011-customer-mixed,T011,customer,mixed,"Dekhen me koi bhagne wala customer nahi hun, meri apni shop hai isi market mein. Lounge ki lights lag gayin lekin corridor abhi tak incomplete hai, wahan sirf wires latak rahi hain. Is liye mene 2000 abhi realese nahi kiye.",typo
+T011-worker-english,T011,worker,english,we both said yes to 6000 in the beginning and I wrote it on a cigarette packet in front of him now two thousand of it is sleeping in his drawer and my shop landlord does not accept stories he accepts only cash,amount_in_words;unusual
+T011-worker-roman_urdu,T011,worker,roman_urdu,tay 6000 tha magar 2000 daba ke baitha,unusual
+T011-worker-urdu,T011,worker,urdu,بات چھ ہزار پر ختم ہوئی تھی۔ آخری دو ہزار کے لیے روز چکر لگواتے ہیں، کبھی اے ٹی ایم خراب، کبھی صاحب خود غائب۔,amount_in_words;unusual
+T011-worker-mixed,T011,worker,mixed,6000 par dono ka OK tha us mein se 2000 ka Monday aj tak nahi aya har hafte kehta hai Monday ko transfer pakka,unusual
+T012-customer-english,T012,customer,english,"Agreed 3500, gave 3500, now he demands 5500",
+T012-customer-roman_urdu,T012,customer,roman_urdu,me ne pocha bhai kitne loge bola 3500 me ne kaha manzoor aur kaam ke baad 3500 hi nikal ke de diye ab phone aata hai ke nahi ji 5500 bante hain zuban ki bhi koi qeemat hoti hai ya nahi,unusual
+T012-customer-urdu,T012,customer,urdu,ساڑھے تین ہزار پر ہاں ہوئی تھی اور وہی ساڑھے تین ہزار میں نے ادا بھی کیے۔ اب ان کی بھوک ساڑھے پانچ ہزار تک پہنچ گئی ہے، روز پیغام آتا ہے۔,amount_in_words;unusual
+T012-customer-mixed,T012,customer,mixed,3500 fix tha aur utna hi mene on the spot pay kr diya. Next day whatsapp pe mesage aata hai ke sir total 5500 hoga. Ye kya mazaq hai?,typo
+T012-worker-english,T012,worker,english,"The inverter is alive again and the job is closed. But one card inside was burnt, and a new card does not fall from the sky, it is charged apart from my labour.",unusual
+T012-worker-roman_urdu,T012,worker,roman_urdu,inverter bilkul tyar kar diya hai kuch baqi nahi aur jo naya card dala wo meri mazdoori mein shamil nahi us ka bill alag hai,
+T012-worker-urdu,T012,worker,urdu,صاحب، انورٹر میں نے پورا ٹھیک کر کے چلا کر دکھا دیا، اپنی طرف سے کوئی کسر نہیں چھوڑی۔ کھولنے پر پتا چلا تھا کہ اندر کا کارڈ جلا ہوا ہے۔ نیا کارڈ بازار سے آیا اور بازار والا میرا ماموں نہیں جو مفت دے دے، اس کا خرچہ مزدوری کے اوپر ہے۔,unusual
+T012-worker-mixed,T012,worker,mixed,"repair done, card ke paise labour se alag",
+T013-customer-english,T013,customer,english,"Booking was for Sunday because only on Sunday I am home. He appeared on Wednesday when I was going out, did the bell in a hurry and left the gate light just like that, wire hanging. Guests still phone me to come out with a torch.",unusual
+T013-customer-roman_urdu,T013,customer,roman_urdu,4 baje ka kaha tha 8 baje shakal dikhayi phir ghanti laga ke chalta bana bahar wali batti ka kaam reh gaya,other_number;unusual
+T013-customer-urdu,T013,customer,urdu,وقت کی پابندی تو ان لوگوں نے سیکھی ہی نہیں، دو دن بعد تشریف لائے۔ گھنٹی لگ گئی مگر گیٹ کی لائٹ ابھی تک ڈبے سے باہر نہیں نکلی۔,other_number;unusual
+T013-customer-mixed,T013,customer,mixed,late aya aur gate light incomplte chor di,typo
+T013-worker-english,T013,worker,english,His wallet stayed shut so half work waits,unusual
+T013-worker-roman_urdu,T013,worker,roman_urdu,"Me mukarta nahi, gate wali batti reh gayi hai. Lekin insaaf karein, ghanti lagane ki mazdoori mangi to bola sab ikatthe milenge. Us din mere paas wapsi ka kiraya bhi nahi tha. Jab ghanti ka haq nahi mila to batti kis umeed par lagata?",unusual
+T013-worker-urdu,T013,worker,urdu,آدھا کام باقی ہے یہ میں مانتا ہوں لیکن گاہک نے ابھی تک کچھ نہیں دیا پہلے حساب کرے پھر لائٹ بھی لگ جائے گی,
+T013-worker-mixed,T013,worker,mixed,"light wala part incomplete hai kyunke customer ne pyament nahi ki. Mene politely bola tha ke sir kuch to dein, answer mila baad mein dekhte hain.",typo
+T014-customer-english,T014,customer,english,his ladder kissed my dressing table and now I see ten faces of myself in the cracked mirror it was from my wedding,unusual
+T014-customer-roman_urdu,T014,customer,roman_urdu,pankha utarte hue mera jhoomar gira kar chaknachoor kar diya,
+T014-customer-urdu,T014,customer,urdu,آپ خود سوچیں ابھی عید پر نئی سیلنگ کروائی تھی پلاسٹر آف پیرس کی پنکھا بدلتے ہوئے اس نے ایسا ہتھوڑا چلایا کہ چھت کا پورا پھول زمین پر آ رہا اب جو بھی مہمان آتا ہے پہلے اوپر دیکھتا ہے پھر میرا منہ دیکھتا ہے,unusual
+T014-customer-mixed,T014,customer,mixed,TV ki screen par screwdirver gira aur ab har channel mein black line chalti hai. Bolta hai pehle se thi. Kon si nayi TV pehle se toot ke aati hai?,typo;unusual
+T014-worker-english,T014,worker,english,"Everybody cries about the mirror, nobody asks about my drill machine. His son was playing with it while I was on the ladder and it flew from the balcony to the street. That drill was my bread. And the 700 for the fan is also still a dream.",unusual
+T014-worker-roman_urdu,T014,worker,roman_urdu,un ke bachay ne meri drill neeche phenk di ab on hi nahi hoti aur mazdoori ke 700 bhi abhi tak nahi diye,
+T014-worker-urdu,T014,worker,urdu,ڈرل توڑ دی، سات سو بھی کھا گئے,amount_in_words;unusual
+T014-worker-mixed,T014,worker,mixed,"Meri drill machine ka to janaza nikal gaya sir, customer ke bete ne balcony se drop kar di. 700 labour bhi abhi pending hai.",unusual
+T015-customer-english,T015,customer,english,booking is cancelled and my 2000 went for a walk with him,unusual
+T015-customer-roman_urdu,T015,customer,roman_urdu,"2000 advance diya tha solar ki dhulai ka, ab booking cancel ho gayi hai. Mere paise kab wapas milenge?",
+T015-customer-urdu,T015,customer,urdu,میں سکول میں پڑھاتی ہوں چھٹی کے دن ہی گھر کے کام دیکھ سکتی ہوں پینلوں پر مٹی کی تہہ جمی ہوئی ہے دو ہزار روپے پہلے ہی کاریگر کو پکڑا دیے تھے اور اب موبائل پر لکھا آ رہا ہے کہ بکنگ منسوخ ہو چکی ہے,amount_in_words
+T015-customer-mixed,T015,customer,mixed,"App pe laal rang mein cancelled likha aa raha hai, reason kuch nahi. Mene to 2000 easypaisa bhi kar diye the us worker ko, wo ab kis khate mein gaye?",unusual
+T015-worker-english,T015,worker,english,I rode 12 km to his place only to shake hands with a lock. Nobody picked the phone. After one hour on the footpath I cancelled it from my side.,other_number;unusual
+T015-worker-roman_urdu,T015,worker,roman_urdu,me to waqt par un ke darwaze pe khara tha ghanti bajai phone milaya andar se bas kutta bhonkta raha insan koi na nikla dhoop itni thi ke sar chakra gaya phir me ne khud hi is booking ko salam kar diya aur khatam kar di,unusual
+T015-worker-urdu,T015,worker,urdu,گیا تو تالا تھا، بکنگ خود منسوخ کی,
+T015-worker-mixed,T015,worker,mixed,site pe pohanch gaya tha sir lekin ghar pe koi nahi tha na hi call back aai is liye cancellaiton mene khud kari meri rating pe is ka asar na dalein plz,typo
+T016-customer-english,T016,customer,english,we said 9 in the morning and he reached with the sunset and then his drill went straight through my bathroom pipe,other_number;unusual
+T016-customer-roman_urdu,T016,customer,roman_urdu,"Bhai ye log waqt ko samajhte hi kuch nahi. Jumay ko bulaya tha, itwar ki raat nazil hue jab hum khana kha rahe the. Phir bhi chup rahe. Lekin jo mere naye darwaze par hathoray ke nishan dale hain us par kon chup rahe? 3 mahine pehle hi lagwaya tha.",other_number;unusual
+T016-customer-urdu,T016,customer,urdu,دیر سے آیا اور فریج بھی جلا دیا,
+T016-customer-mixed,T016,customer,mixed,"Subah ka time dia tha, janab ne sham ko entry mari. Phir wire khenchte hue marble ki shelf mein crack dal dia, us ka kya?",unusual
+T016-worker-english,T016,worker,english,"Changeover is installed and running, I completed everything. And my tip was his hand on my collar in front of my helper!",unusual
+T016-worker-roman_urdu,T016,worker,roman_urdu,kaam khatam kiya to inam mein dhakka mila,unusual
+T016-worker-urdu,T016,worker,urdu,میں نے عمر بھر عزت کی روٹی کھائی ہے۔ سوئچ لگ گیا، جنریٹر چل گیا، سارا کام سمیٹ کر ہاتھ دھو رہا تھا کہ صاحب نے میری ذات برادری پر وہ باتیں کیں جو میں اپنے بچوں کو بتا نہیں سکتا۔ غریب ہوں، پتھر نہیں ہوں۔,unusual
+T016-worker-mixed,T016,worker,mixed,switch ka kam full done tha phir bhi sir mere upar chillaye aur bole ke police ko de dunga tujhe meri self respcet ka kya,typo
+T017-customer-english,T017,customer,english,"3200 was our price and the special regulator was 650 over that, I never argued about it. I cleared everything the same evening, so why does your app show something else?",
+T017-customer-roman_urdu,T017,customer,roman_urdu,3200 par hath milaya tha 650 achay wale regulator ke upar se the aur me ne us ka sara hisab khare khare chukta kar diya tha ab ye shor kis cheez ka hai,unusual
+T017-customer-urdu,T017,customer,urdu,محترمہ ذرا غور سے پڑھیے گا۔ بتیس سو ہماری طے شدہ رقم تھی۔ کاریگر نے کہا ایک ریگولیٹر مہنگا والا ڈالنا ہے، ساڑھے چھ سو اوپر لگیں گے، میں نے کہا ڈال دو۔ پھر سب کچھ اس کی ہتھیلی پر رکھ دیا۔ اب ریکارڈ میں آدھی بات لکھی ہے اور آدھی غائب ہے۔,amount_in_words;unusual
+T017-customer-mixed,T017,customer,mixed,"rate 3200, extra 650, sab pay kar diya",
+T017-worker-english,T017,worker,english,"3200 came to me, 650 lost its way",unusual
+T017-worker-roman_urdu,T017,worker,roman_urdu,me jhoot nahi bolta 3200 mujhe mil gaye the wo me ne likh bhi diye hain magar 650 abhi bhi un ki taraf nikalte hain aur kehte hain bhool jao bhai kese bhool jaon meri bachi ki fees itni hi hai aur shcool wale to nahi bhoolte,typo;unusual
+T017-worker-urdu,T017,worker,urdu,بتیس سو وصول ہو چکے ہیں ان پر کوئی جھگڑا نہیں جھگڑا ساڑھے چھ سو کا ہے جو صاحب دینے کا نام نہیں لیتے,amount_in_words;unusual
+T017-worker-mixed,T017,worker,mixed,"Customer sahab 3200 de kar samajh rahe hain ke matter close. 650 ka chapter abhi open hai sir, wo mujhe nahi mila.",unusual
+T018-customer-english,T018,customer,english,somebody please ask this man from which sofa he pressed that button because no electrician has put his foot in my house till today only my 1000 of advance has put its foot in his wallet I am 63 years old and I have no strength for these games,other_number;unusual
+T018-customer-roman_urdu,T018,customer,roman_urdu,"1000 peshgi thamaya, phir banda aya hi nahi",
+T018-customer-urdu,T018,customer,urdu,ایک ہزار پیشگی دے بیٹھے تھے۔ اس کے بعد نہ مستری کا پتا نہ اس کی سائیکل کا، ہم گلی میں جھانکتے ہی رہ گئے۔,amount_in_words;unusual
+T018-customer-mixed,T018,customer,mixed,mene 1000 advance online transfer kiya tha lekin worker visit pe aya hi nahi sirf app mein button daba ke so gya hai support team plz chekc kare,typo
+T018-worker-english,T018,worker,english,I came both days and left nothing undone,unusual
+T018-worker-roman_urdu,T018,worker,roman_urdu,"Do din lagataar upar wale kamre mein hazri di hai, doosre din asar tak sab kuch nipta diya tha. Un ke chokidar se pooch lein, us ne reigster mein mera naam likha tha.",typo;other_number;unusual
+T018-worker-urdu,T018,worker,urdu,مجھ پر یہ الزام کہ میں آیا ہی نہیں، سن کر ہنسی بھی آتی ہے اور رونا بھی۔ ان کی سیڑھیوں پر میری چپل کے نشان اب تک ہوں گے، ان کی اماں نے مجھے ساگ کھلایا تھا۔ کمرے کا ہر پوائنٹ چالو کر کے اٹھا ہوں، کوئی چیز ادھوری نہیں چھوڑی۔,unusual
+T018-worker-mixed,T018,worker,mixed,site pe me gaya bhi tha aur job complete bhi ki thi pura 2 din ka kam tha meri location history check kar lein,other_number
+T019-customer-english,T019,customer,english,"First he comes a day late, then he says give 1500 more than we agreed. For what, for the pleasure of waiting?",
+T019-customer-roman_urdu,T019,customer,roman_urdu,peer ka din likha hua tha aur janab budh ko nazar aye me ne phir bhi kuch nahi kaha pani pilaya khana khilaya jate jate kehte hain jo baat hui thi us se 1500 upar dena hoga yani der bhi khud karo aur jurmnaa bhi hum bharein,typo;unusual
+T019-customer-urdu,T019,customer,urdu,لیٹ آیا اور پندرہ سو زیادہ مانگے,amount_in_words
+T019-customer-mixed,T019,customer,mixed,5 ghante baad bell baji to me samjha doodh wala hai lekin ye aap ka worker tha aur phir tay shuda rate se 1500 upar ki farmaish bhi kar di,other_number;unusual
+T019-worker-english,T019,worker,english,"My rate was four thousand and he nodded to it before I opened the toolbox. I never asked for anything above that, let him swear on it also.",amount_in_words;unusual
+T019-worker-roman_urdu,T019,worker,roman_urdu,sauda 4000 ka hua tha aur bas,
+T019-worker-urdu,T019,worker,urdu,شروع دن سے چار ہزار ہی زبان پر تھے انہوں نے سر ہلایا تو میں نے تار کھولی اب کوئی مکر جائے تو اور بات ہے,amount_in_words;unusual
+T019-worker-mixed,T019,worker,mixed,"Sir mera koi extra demand nahi tha, ye sab misunderstanding hai. Pehle 3500 bola tha phir cable ka size dekh ke hum dono 4000 par agree hue, bas wohi final hai. Shayad customer ne apne dusre elecrtician ka bill mere naam pe daal dia hai, us ne kitchen ka kaam kia tha.",typo
+T020-customer-english,T020,customer,english,"Let me be honest, I gave him 1500 the same day and kept 1000 back. Why? Because the exhaust he fitted blows the kitchen smell inside instead of outside, even my office shirts smell of onion now! And I am the bad person?",unusual
+T020-customer-roman_urdu,T020,customer,roman_urdu,1500 de diye 1000 rok liye kyun ke us ka lagaya pankha hawa kam deta hai aur cheekhta zyada hai,unusual
+T020-customer-urdu,T020,customer,urdu,پندرہ سو دیے، ایک ہزار روکا، فٹنگ خراب ہے,amount_in_words
+T020-customer-mixed,T020,customer,mixed,"1500 pay kiya hai aur 1000 nahi kiya, ye me khud bata raha hun. Fan ki fitting loose hai, on karte hi pura frame vibrate karta hai. Theek kar de to blance bhi le jaye",typo
+T020-worker-english,T020,worker,english,every time I ask for my wages he says the wallet is in the other shirt tell me how many shirts does this man have because I have only one stomach,unusual
+T020-worker-roman_urdu,T020,worker,roman_urdu,"Mazdoori ke paise nahi mile. Bas itni si baat hai, baqi sab bahane hain.",
+T020-worker-urdu,T020,worker,urdu,حکم ہے کہ پسینہ خشک ہونے سے پہلے مزدور کا حق دے دو یہاں پسینہ تو کیا کپڑے بھی کئی بار دھل چکے اور میری مزدوری کا کچھ پتا نہیں,unusual
+T020-worker-mixed,T020,worker,mixed,payment ke naam pe sirf blue tick mila,unusual
+T021-customer-english,T021,customer,english,"The 1800 left my hand and went straight into his pocket, my husband was standing right there. Now the same tap cries all night, drip drip drip, and he has the courage to say I owe him something.",unusual
+T021-customer-roman_urdu,T021,customer,roman_urdu,nalka phir se tapk raha hai aur atharah so de chuki hun,amount_in_words;typo
+T021-customer-urdu,T021,customer,urdu,اٹھارہ سو روپے گن کر اس کے ہاتھ پر رکھے تھے، رسید نہیں لی یہ میری غلطی ہے۔ اور نل کا حال آج بھی یہ ہے کہ رات کو نیچے بالٹی رکھ کر سوتے ہیں۔,amount_in_words;unusual
+T021-customer-mixed,T021,customer,mixed,1800 cash diya tap abhi bhi leak hai,
+T021-worker-english,T021,worker,english,still waiting for my 1800 rupees,
+T021-worker-roman_urdu,T021,worker,roman_urdu,bhai sahab har roz kehte hain kal aana kal aana aaj gyarah din ho gaye 1800 ke peeche chakkar laga laga ke joota ghis gaya mera ghareeb admi hoon roz kamata hoon roz khata hoon kuch karein,other_number;unusual
+T021-worker-urdu,T021,worker,urdu,اٹھارہ سو کا منہ دیکھنے کو ترس گیا ہوں کام کو بھی مہینہ ہو گیا,amount_in_words;unusual
+T021-worker-mixed,T021,worker,mixed,sir customer ne mera 1800 daba liya hai wo bolta hai pay kar diya maine bola app mein dikhao phir,unusual
+T022-customer-english,T022,customer,english,"Please correct your record. The motor job was done to the last screw, I have no complaint about that, and 4,500 rupees went to him the same evening. Where the other figure in the app comes from only he can say.",unusual
+T022-customer-roman_urdu,T022,customer,roman_urdu,kaam mukamal tha isi liye 4500 poore diye app me ghalat likha hua hai,
+T022-customer-urdu,T022,customer,urdu,ادھر موٹر کا کام تمام ہوا ادھر پینتالیس سو اس کی مٹھی میں تھے,amount_in_words;unusual
+T022-customer-mixed,T022,customer,mixed,"Bhai ne motor ka kaam 100 percent complete kiya hai, mujhe us se koi issue nahi. Masla ye hai ke 4500 wasool karne ke baad entry kam ki daal di hai",other_number;unusual
+T022-worker-english,T022,worker,english,"got 2000 only, 2500 still with them",unusual
+T022-worker-roman_urdu,T022,worker,roman_urdu,do hazar mile hain baqi pachees so abhi tka latka ke rakha hua hai,amount_in_words;typo;unusual
+T022-worker-urdu,T022,worker,urdu,جناب میں نے جو لکھا ہے وہ سچ لکھا ہے۔ میری جیب میں صرف ۲۰۰۰ آئے۔ باقی ۲۵۰۰ کا نام لو تو صاحب بات بدل کر موسم کا حال پوچھنے لگتے ہیں۔,unusual
+T022-worker-mixed,T022,worker,mixed,"Total mein se sirf 2k receive hua, 2500 remaining hai",amount_in_words
+T023-customer-english,T023,customer,english,I have not paid him yet and will not until he opens the other half of the line,unusual
+T023-customer-roman_urdu,T023,customer,roman_urdu,"paise maine roke hue hain, yeh baat main khud maanta hoon. gali wala hissa khula hai magar sehan wale hissay ko us ne haath tak nahi lagaya, gutter ki boo se ghar me baithna mushkil hai",unusual
+T023-customer-urdu,T023,customer,urdu,ادھورے کام کے پیسے میں نے نہیں دیے,unusual
+T023-customer-mixed,T023,customer,mixed,dekhein main payment hold pe rakhi hui hai kyunke machine laga ke sirf 1 manhole clear kia baaki 2 waise ke waise bhare pare hian,other_number;typo;unusual
+T023-worker-english,T023,worker,english,"We shook hands on 3500, I cleared the whole line from the first manhole to the last, water was running like a river, and after that the man says he has no cash. To this day I have not seen that 3500.",unusual
+T023-worker-roman_urdu,T023,worker,roman_urdu,3500 me baat pakki hui thi line poori khol di aur wohi 3500 ab tak nahi diye,
+T023-worker-urdu,T023,worker,urdu,طے ہوئے پینتیس سو ابھی تک نہیں ملے حالانکہ لائن ساری کی ساری کھول دی ہے,amount_in_words;unusual
+T023-worker-mixed,T023,worker,mixed,"Bhai jee 3500 final hua tha, line end tak full open ki, ab bolte hain next month. Mera 3500 next month nahi abhi chahiye, bacchay ki fees bhi deni hai mujhe",unusual
+T024-customer-english,T024,customer,english,6000 was the deal and he got it,
+T024-customer-roman_urdu,T024,customer,roman_urdu,"zaban 6000 ki hui thi aur wohi 6000 main ne us ke haath me thama diye, ab kis baat ka jhagra hai mujhe samajh nahi aati. mard ki zaban ek hoti hai",unusual
+T024-customer-urdu,T024,customer,urdu,چھ ہزار پر ہاں ہوئی تھی اور پورے چھ ہزار ادا کر دیے گئے,amount_in_words;unusual
+T024-customer-mixed,T024,customer,mixed,"Deal 6k ki thi aur 6k transfer bhi ho gaya, screenshot mere paas hai.",amount_in_words
+T024-worker-english,T024,worker,english,"The old pipe inside the wall was rotten so I had to put twelve more feet of pipe and two elbows, this was never part of the first work. That is 1500 on top and nobody has given it to me.",other_number
+T024-worker-roman_urdu,T024,worker,roman_urdu,izafi pipe ke 1500 rehte hain,unusual
+T024-worker-urdu,T024,worker,urdu,دیوار کے اندر پرانا پائپ گلا ہوا نکلا تو نیا ڈالنا پڑا جو پہلے بات میں شامل نہیں تھا اس کے ۱۵۰۰ الگ بنتے ہیں اور وہ مجھے ابھی تک نہیں ملے,
+T024-worker-mixed,T024,worker,mixed,"Extra fitting ka 1500 alag tha, saman main ne apne paiso se liya aur wo pasia aaj tak wapis meri jaib mein nahi aya",typo;unusual
+T025-customer-english,T025,customer,english,I paid him everything. Also he was supposed to be here at 10 and showed up after 4.,other_number
+T025-customer-roman_urdu,T025,customer,roman_urdu,"paise to usi din chukta kar diye the, halanke janab subah ka keh kar maghrib ki azan ke sath tashreef laye the",unusual
+T025-customer-urdu,T025,customer,urdu,پیسے دیے ہیں حالانکہ وہ دیر سے آیا,
+T025-customer-mixed,T025,customer,mixed,main ne pehle advance diya phir jate waqt baqi bhi de diya ab kehta hai paymnt nai mili ek to Sunday ki jagah Tuesday ko aya hum teen din bina flush ke guzara karte rahe ooper se ye drama,other_number;typo
+T025-worker-english,T025,worker,english,Instead of my wages I got abuse,unusual
+T025-worker-roman_urdu,T025,worker,roman_urdu,mazdoori mangi to gaaliyan di aur darwaza band kar liya aaj tak kuch nahi diya,
+T025-worker-urdu,T025,worker,urdu,میں نے ہاتھ جوڑ کر اپنی مزدوری مانگی تو صاحب نے پورے محلے کے سامنے مجھے وہ وہ باتیں سنائیں جو میں اپنے بچوں کو نہیں بتا سکتا۔ مزدوری کا حساب آج بھی وہیں لٹکا ہوا ہے۔ غریب کی عزت بھی کوئی چیز ہوتی ہے۔,unusual
+T025-worker-mixed,T025,worker,mixed,"payment maango to chor ka lafz sunne ko milta hai woh bhi sab ke samne, paise abhi tak unhi ki jaib mein hain",unusual
+T026-customer-english,T026,customer,english,paid 7000 and the wall is wet again,
+T026-customer-roman_urdu,T026,customer,roman_urdu,"saat hazaar us ki hatheli par rakhe aur 3 din baad wahi geela dhabba deewar par wapis a gaya jaise mujhe salaam karne aya ho. ab subah shaam usay dekh kar dil jalta hai, bachi ki shaadi sar par hai aur bathroom ka ye haal",amount_in_words;other_number;unusual
+T026-customer-urdu,T026,customer,urdu,سات ہزار دے کر بھی پانی اندر ہی اندر رس رہا ہے,amount_in_words;unusual
+T026-customer-mixed,T026,customer,mixed,Full paymnet 7000 le gaya aur wall ne do din baad phir rona start kar diya,other_number;typo;unusual
+T026-worker-english,T026,worker,english,"My work there is complete, I closed the wall and put the tiles back in place.",
+T026-worker-roman_urdu,T026,worker,roman_urdu,kaam khatam kar ke hi uthaa tha,unusual
+T026-worker-urdu,T026,worker,urdu,نہ کوئی جوڑ باقی چھوڑا نہ کوئی ٹائل جو ذمے لیا تھا وہ سب پورا کیا,unusual
+T026-worker-mixed,T026,worker,mixed,"Sir main is line mein 15 saal se hoon. Leak trace kiya, joint change kiya, cement lagaya, sab kuch A to Z nipta ke tools uthaye. Wall ko sookhne mein time lagta hai, customer ko itna sabar to hona chahiye na",other_number;unusual
+T027-customer-english,T027,customer,english,"He turned up on the wrong day, half the floor has no tiles, and the ones he did put are already loose.",
+T027-customer-roman_urdu,T027,customer,roman_urdu,jummay ka waada tha itwar ko shakal dikhai basin deewar se hil raha hai haath lagao to darr lagta hai ke gir jaye ga aur farsh ka aadha hissa dekhein to abhi bhi nangi cement hai jaise koi khandar ho,unusual
+T027-customer-urdu,T027,customer,urdu,دیر سے آیا، ادھورا چھوڑ گیا، اور جو لگایا وہ ٹیڑھا ہے,
+T027-customer-mixed,T027,customer,mixed,late aya half tiles lagai wo bhi tehri,
+T027-worker-english,T027,worker,english,"I was at their door on time for 3 days, every tile is in its place, the basin too, nothing is left to do there. The grout and the waste pipe were not in our talk, I bought them from the market for 900 and that has to be added.",other_number;unusual
+T027-worker-roman_urdu,T027,worker,roman_urdu,main gaya tha kaam pora kiya 900 ka smaan alag se laga,typo
+T027-worker-urdu,T027,worker,urdu,نو سو روپے تو فالتو سامان کے ہیں جو بعد میں منگوایا گیا۔ باقی میں خود گیا، سارا کام کیا، ایک ٹائل بھی نہیں چھوڑی۔,amount_in_words;unusual
+T027-worker-mixed,T027,worker,mixed,"Main site pe properly gaya hun aur job full complete karke aya hun, extra material ka 900 rupay alag banta hai jo bill mein add hoga",
+T028-customer-english,T028,customer,english,another plumber flooded our kitchen two years ago so I was careful this time and still the connection this man made sprays water like a fountain every morning and my children wait for their bath until I close the main valve,other_number;unusual
+T028-customer-roman_urdu,T028,customer,roman_urdu,bilkul bekar kaam kiya hai,
+T028-customer-urdu,T028,customer,urdu,گیزر میں پانی گرم ہونے کا نام نہیں لیتا اور جوڑ سے ٹپ ٹپ الگ,unusual
+T028-customer-mixed,T028,customer,mixed,"jab se connection hua hai pressure khatam, shower se bas 2 drops aati hain. pehle wala setup is se kahin behtar tha",other_number;unusual
+T028-worker-english,T028,worker,english,"A thousand rupees is still due, and for asking it I was called a thief in front of the whole family.",amount_in_words
+T028-worker-roman_urdu,T028,worker,roman_urdu,"begum sahiba ne mujhe aise jhaara jaise main un ka nokar hoon, ungli utha utha ke. 1000 baqi tha wo bhi dabaye baithi hain",unusual
+T028-worker-urdu,T028,worker,urdu,ہزار روپے باقی اوپر سے دھمکیاں دیتے ہیں,amount_in_words
+T028-worker-mixed,T028,worker,mixed,sir un ka baita phone pe bohat abusive language use karta raha jab maine apna remaining 1000 manga jo ajj tak nai mila,typo
+T029-customer-english,T029,customer,english,we settled 2500 then he wanted 4000,
+T029-customer-roman_urdu,T029,customer,roman_urdu,dhai hazaar tay hue the ab chaar hazar mang rha hia,amount_in_words;typo
+T029-customer-urdu,T029,customer,urdu,بات پچیس سو پر ختم ہوئی تھی۔ جب جانے لگا تو پچیس سو کے چار ہزار بن گئے، کہتا ہے ٹینکی گندی زیادہ تھی۔ بھائی گندی تھی تبھی تو تمہیں بلایا تھا، صاف ہوتی تو بلاتے کیوں,amount_in_words;unusual
+T029-customer-mixed,T029,customer,mixed,"2500 ki deal thi, kaam ke end pe janab ka meter 4000 pe chala gaya",unusual
+T029-worker-english,T029,worker,english,"From the first day the figure was 4000 for both tanks and he nodded his head to it. Both tanks are done, washed and filled again, you can go and drink from them.",unusual
+T029-worker-roman_urdu,T029,worker,roman_urdu,4000 pe haan ki thi un hon ne aur dono tankiyan chamka ke de di,unusual
+T029-worker-urdu,T029,worker,urdu,چار ہزار طے تھا اور کام مکمل ہے,amount_in_words
+T029-worker-mixed,T029,worker,mixed,"bhai 2 tanks the aur 4 hazar final rate tha wo bhi un ki marzi se, maine dono ka kaam khatam kiya, photo bhi send kar di thi",amount_in_words;other_number
+T030-customer-english,T030,customer,english,wants 1200 more and left before the hand shower was even fitted,unusual
+T030-customer-roman_urdu,T030,customer,roman_urdu,1200 zayda mang rahe hain aur kam bhi beech me chor diya,typo
+T030-customer-urdu,T030,customer,urdu,پہلے بات کچھ اور تھی اور اب بارہ سو اوپر سے چاہییں، جیسے میرے گھر میں نوٹوں کا درخت لگا ہو۔ ہینڈ شاور ڈبے میں پڑا ہے، ٹونٹی بھی نہیں لگی۔ پہلے اپنا کام تو نمٹا لیتے پھر منہ کھولتے۔,amount_in_words;unusual
+T030-customer-mixed,T030,customer,mixed,Shower set ka sirf half install hua aur bhai sahab ko 1200 aur chahiye above the deal,
+T030-worker-english,T030,worker,english,1200 is for the extra copper pipe,
+T030-worker-roman_urdu,T030,worker,roman_urdu,"jo kaam bola tha us me valve badalna nahi tha. wo alag kaam tha aur us ke 1200 alag hain. main ne pehle hi bata diya tha, chhupa ke kuch nahi kiya, ab is me ghalat kya hai",
+T030-worker-urdu,T030,worker,urdu,پرانا والو بدلنا بات میں نہیں تھا بارہ سو اسی کے ہیں,amount_in_words;unusual
+T030-worker-mixed,T030,worker,mixed,"Do lines aur nikalni pari jo original plan mein thi hi nahi, un ke 1200 upar lagenge. Cheez muft mein to market se nahi milti na",other_number;unusual
+T031-customer-english,T031,customer,english,"Look, first it was 2500. He opened the pump, shook his head, and we both said fine, make it 3000. I gave the 3000. Then at the gate it was suddenly 5500! For what? For drinking my tea?",unusual
+T031-customer-roman_urdu,T031,customer,roman_urdu,3 hazaar tay tha 3 hazaar dedia ab 5500 ka mutalba hia,amount_in_words;typo
+T031-customer-urdu,T031,customer,urdu,تین ہزار کی بات تھی وہی تین ہزار دیے اور اب ساڑھے پانچ ہزار مانگ رہا ہے,amount_in_words
+T031-customer-mixed,T031,customer,mixed,"Agreed amount 3000 tha jo maine usi waqt pay kar diya, ab janab 5500 ka bill le ke gate pe khare hain jaise pump nahi koi aeroplane kholna para ho unhein",unusual
+T031-worker-english,T031,worker,english,"The pump had a second fault, a burnt seal nobody knew about. New seal, extra work, extra money, and that money is still sitting with them.",unusual
+T031-worker-roman_urdu,T031,worker,roman_urdu,alag seal dali thi uske paise nai diye,unusual
+T031-worker-urdu,T031,worker,urdu,جو پرزہ بعد میں ڈلا اس کا خرچہ الگ تھا آج تک اس رقم کی شکل نہیں دیکھی,unusual
+T031-worker-mixed,T031,worker,mixed,"additional parts lagay thay jin ka alag charge tha, payment pending hai abhi tak. mera bhi ghar ka rent hai bijli ka bill hai",
+T032-customer-english,T032,customer,english,he cracked my marble counter and left the pipe half done,
+T032-customer-roman_urdu,T032,customer,roman_urdu,sink ke neeche wali almari ka phatta do tukre ho gaya us ke hathoray se meri ammi ke jahez ki almari thi aur pipe ka kaam aadhe me chhor ke rassi se baandh gaya hai,unusual
+T032-customer-urdu,T032,customer,urdu,الماری توڑ دی اور کام بھی ادھورا ہے,
+T032-customer-mixed,T032,customer,mixed,"Cabinet ke andar sara pani bhar gaya is ki wajah se aur wood phool gayi hai. Naya pipe abhi packing mein para hai, jab tak wo lag nahi jata job kaise done keh dun",unusual
+T032-worker-english,T032,worker,english,I finished that sink properly and nothing was broken when I left. He is using the crack as an excuse to sit on my 2000.,unusual
+T032-worker-roman_urdu,T032,worker,roman_urdu,"toot phoot ka ilzaam ghalat hai. pipe laga ke paani chala ke dikhaya tha, koi kasar baqi nahi chhori. asal baat ye hai ke mere 2000 rok ke baithe hain aur bahane dhoond rahe hain",unusual
+T032-worker-urdu,T032,worker,urdu,پائپ کا کام انجام تک پہنچا دیا مگر دو ہزار مجھ تک نہیں پہنچے,amount_in_words;unusual
+T032-worker-mixed,T032,worker,mixed,kaam done hai 2000 pendng hai,typo
+T033-customer-english,T033,customer,english,Late by a whole day. The basin moves when you touch it.,unusual
+T033-customer-roman_urdu,T033,customer,roman_urdu,basin tedha lagaya aur aya bhi der se,
+T033-customer-urdu,T033,customer,urdu,مشین کا مجھے نہیں پتہ۔ مجھے یہ پتہ ہے کہ صبح نو بجے کا وقت دیا تھا اور ظہر کے بعد دروازے پر دستک ہوئی۔ اور بیسن ایسا لگایا کہ صابن رکھو تو پھسل کر نیچے آ جاتا ہے۔,other_number;unusual
+T033-customer-mixed,T033,customer,mixed,Time 11 ka diya tha shaam ko pohnacha aur basin ka level hi out hai sara pani ek side pe khara rehta hai,other_number;typo
+T033-worker-english,T033,worker,english,"Sir, my drill machine is dead because their boy threw it in a bucket of water, and when I said something the father told me he will break my legs too.",unusual
+T033-worker-roman_urdu,T033,worker,roman_urdu,meri drill machine tori aur gaali bhi di,
+T033-worker-urdu,T033,worker,urdu,جس مشین سے میں بچوں کی روٹی کماتا ہوں وہ ان کے گھر میں پانی گرنے سے جل گئی اور انہوں نے معذرت کی جگہ مجھے دھکے دے کر نکالا,
+T033-worker-mixed,T033,worker,mixed,"Customer ke ghar short circuit se meri drill jal gayi hai, us ka koi zikr hi nahi. Ulta uncle ne itni besti ki ke parosi bahar nikal aye dekhne",unusual
+T034-customer-english,T034,customer,english,"He raised his voice at my mother, who is 70, and stood in the doorway until the neighbours came out. All this because we would not give more than what was agreed, which he kept demanding.",other_number;unusual
+T034-customer-roman_urdu,T034,customer,roman_urdu,ghar me sirf aurtein thi aur wo unchi awaz me chillata raha ke paisay bhrao jo baat hui thi wo nahi chalay gi,typo;unusual
+T034-customer-urdu,T034,customer,urdu,زبان بھی گندی تھی اور مطالبہ بھی طے شدہ رقم سے اوپر کا تھا,unusual
+T034-customer-mixed,T034,customer,mixed,zyada paise mange phir abuse kiya,
+T034-worker-english,T034,worker,english,I came to repair a toilet and got sworn at like a stray dog,unusual
+T034-worker-roman_urdu,T034,worker,roman_urdu,"main waqt par gaya tha, us ka shohar shuru se hi aisi zaban bol raha tha jo koi shareef admi apne ghar me nahi bolta. mujhe oye kar ke bulata raha aur aakhir me bola shakal gum karo",unusual
+T034-worker-urdu,T034,worker,urdu,میں پہنچا تو گالیوں سے استقبال ہوا,unusual
+T034-worker-mixed,T034,worker,mixed,"main un ke ghar gya tha kaam ke liay, uncle ne bina kisi reason ke tu tarak shuru kar di, collar tak pakr liya mera",typo;unusual
+T035-customer-english,T035,customer,english,"The machine he used scratched the whole steel sink. And the drain? He opened half of it, packed up and said the rest tomorrow.",unusual
+T035-customer-roman_urdu,T035,customer,roman_urdu,"spring wali tar ghuma ghuma ke neeche wala pipe hi chatkha diya, kal tak wo pipe bilkul theek tha. nali jahan band thi wahan tak tar gayi hi nahi, aadhe raste me hi saman lapet ke chal diya",unusual
+T035-customer-urdu,T035,customer,urdu,سنک کا پائپ پھاڑ دیا اور نالی ابھی بھی آدھی بند ہے کام بیچ میں چھوڑ گیا,
+T035-customer-mixed,T035,customer,mixed,kam adha chora hai aur meri kitchen tile bhi tor di,typo
+T035-worker-english,T035,worker,english,drain was fully cleared then he called me names my own father never called me,unusual
+T035-worker-roman_urdu,T035,worker,roman_urdu,kaam mukamal kiya phir bhi zaleel kiya gaya,
+T035-worker-urdu,T035,worker,urdu,نالی صاف، پانی رواں، میرا کام ختم۔ بدلے میں کیا ملا؟ کمینہ، جاہل، اور پتہ نہیں کیا کیا۔ ہم لوگ گندے پانی میں ہاتھ ڈالتے ہیں تو کیا ہماری کوئی عزت نہیں؟,unusual
+T035-worker-mixed,T035,worker,mixed,"Drain ka kaam 2 ghantay mein final kar diya tha. Madam ke voice notes sunein, aisi gandi zaban hai ke aap kaan band kar lein ge",other_number;unusual
+T036-customer-english,T036,customer,english,"I gave a thousand as advance, that is correct. But the pipe ends in the middle of the courtyard like a road to nowhere and the machine is still waiting in its box.",amount_in_words;unusual
+T036-customer-roman_urdu,T036,customer,roman_urdu,1000 advance diya tha kaam aadha para hai,
+T036-customer-urdu,T036,customer,urdu,ایک ہزار پہلے دن ہی پکڑا دیا تھا اور کام ہے کہ پورا ہونے کا نام نہیں لیتا,amount_in_words;unusual
+T036-customer-mixed,T036,customer,mixed,bhai isne done kaise daba diya abhi to tap bhi nahi laga na hi drain ka pipe connetc hua 1000 already le chuka hai,typo;unusual
+T036-worker-english,T036,worker,english,"job finished, 3200 not received",
+T036-worker-roman_urdu,T036,worker,roman_urdu,"line chalu kar ke chabi un ke haath me di thi, us waqt sab khush the. kaam me se kuch bhi rehta nahi tha. ab 3200 un ke paas hi pare hain aur kehte hain kaam hi nahi hua, wah ji wah",unusual
+T036-worker-urdu,T036,worker,urdu,میری طرف سے کام کا قصہ تمام ہے مگر بتیس سو کا قصہ ابھی چل رہا ہے وہ نہیں ملے,amount_in_words;unusual
+T036-worker-mixed,T036,worker,mixed,"Maine app mein done isi liye press kiya kyunke line 100% ready hai, custmer ne mera 3200 clear nahi kiya aur opposite button daba diya",other_number;typo
+T037-customer-english,T037,customer,english,"Nobody has climbed my roof. Nobody rang my bell. The tank is overflowing since Monday and the app tells me the work is done, I want to know by which ghost.",unusual
+T037-customer-roman_urdu,T037,customer,roman_urdu,banda aya hi nahi,
+T037-customer-urdu,T037,customer,urdu,تین دن دروازے پر نظر رکھی کسی پلمبر کی شکل نہیں دیکھی,other_number;unusual
+T037-customer-mixed,T037,customer,mixed,sir status mein completed likha hai lekin is bande ne to hamari street mein qadam tak nahi rakha,unusual
+T037-worker-english,T037,worker,english,went there changed the valve job complete,
+T037-worker-roman_urdu,T037,worker,roman_urdu,"aap un ke chowkidar se pooch lein, us ne khud mujhe seerhi la kar di thi. chhat par charha, purana valve utar ke naya lagaya aur sara kaam nipta ke neeche utra. ab koi aankhein band kar le to main kya karun",unusual
+T037-worker-urdu,T037,worker,urdu,میں خود گیا تھا اور کام پورا کر کے لوٹا,
+T037-worker-mixed,T037,worker,mixed,"6 baje main un ki roof pe tha, aunty ne chai bhi pilayi. 40 minute mein float valve change, testing, sab over.",other_number;unusual
+T038-customer-english,T038,customer,english,"500 advance gone, plumber never seen",unusual
+T038-customer-roman_urdu,T038,customer,roman_urdu,paanch so pehle hi le liye the is ne phir saara din intezar karwaya shaam ko phone bhi band na banda aya na paise wapis aye hum us din balti se nahaye aur ghar me mehman alag the,amount_in_words
+T038-customer-urdu,T038,customer,urdu,پانچ سو ایڈوانس دے کر ہم راہ تکتے رہ گئے وہ آیا ہی نہیں,amount_in_words
+T038-customer-mixed,T038,customer,mixed,"500 rupees ka advance Easypaisa kiya tha, uske baad plumber sahab ne hamare ghar ka rasta hi nahi dekha",unusual
+T038-worker-english,T038,worker,english,"I reached the gate at 2 with my full tool bag on the bike, the guard saw me, and right then the family called the whole booking off from upstairs. So please tell me how I am the one who was absent.",other_number;unusual
+T038-worker-roman_urdu,T038,worker,roman_urdu,"main pohancha tha, booking unhon ne cancel ki",
+T038-worker-urdu,T038,worker,urdu,گیٹ تک جا کر لوٹایا گیا ہوں۔ ادھر میں گھنٹی بجا رہا تھا ادھر صاحب نے بکنگ ہی ختم کر دی۔,unusual
+T038-worker-mixed,T038,worker,mixed,main loaction pe khara tha calls kar raha tha aur customer ne app se booking cancel maar di phir bolte hain worker aya nahi,typo;unusual
+T039-customer-english,T039,customer,english,"never came, then cancelled it himself",
+T039-customer-roman_urdu,T039,customer,roman_urdu,"hum subah se raah dekhte rahe, purane nalkay khol ke rakhe hue the. dopehar ko app khola to pata chala janab ne booking hi kaat di hai, hamare ghar ki dehleez tak nahi dekhi",unusual
+T039-customer-urdu,T039,customer,urdu,آیا نہیں اور بکنگ بھی کینسل کر دی,
+T039-customer-mixed,T039,customer,mixed,"Office se leave li, gate khula rakha, aur mila kya? App pe notification ke worker ne cancel kar diya. Aane ki zehmat hi nahi ki",unusual
+T039-worker-english,T039,worker,english,"We had fixed 5000. On the morning of the work he messages me that he will only give 3500. I have a family too, so I pressed cancel. What else should a man do?",
+T039-worker-roman_urdu,T039,worker,roman_urdu,paanch hazaar ki zaban de kar mukar gaye to main ne booking khatam kar di,amount_in_words;unusual
+T039-worker-urdu,T039,worker,urdu,پانچ ہزار طے تھے، پھر صاحب بولے کم کرو۔ میں نے ہاتھ کھڑے کر دیے اور بکنگ خود ہی بند کر دی۔ اس میں میرا قصور کہاں سے آ گیا، آپ ہی انصاف کریں۔,amount_in_words;unusual
+T039-worker-mixed,T039,worker,mixed,"5000 final tha, maine cancel kiya",
+T040-customer-english,T040,customer,english,"My 2000 is in his pocket and the booking is dead, killed by him with one click.",unusual
+T040-customer-roman_urdu,T040,customer,roman_urdu,do hazaar advnace diya tha ulta usi ne cancel kar diya,amount_in_words;typo
+T040-customer-urdu,T040,customer,urdu,دو ہزار روپے پیشگی دیے تاکہ پائپ خرید لائے۔ اب وہ کہتا ہے کام نہیں کرنا، بکنگ بھی خود ہی توڑ دی۔ وہ پیسے کس کھاتے میں گئے، کوئی مجھے بتائے۔ ہم تو آج بھی زنگ والا پانی پی رہے ہیں۔,amount_in_words
+T040-customer-mixed,T040,customer,mixed,advance 2000 le ke cancel mar diya,
+T040-worker-english,T040,worker,english,"Heavy rain, the road from my village was under water, so I got there one day after the date. The customer was in no mood to talk. I saw there was no use and took my name off the job in the app.",unusual
+T040-worker-roman_urdu,T040,worker,roman_urdu,"jumme ka waada tha hafte ko ja saka bukhar ki wajah se, phir booking bhi khud hi khatam ki",unusual
+T040-worker-urdu,T040,worker,urdu,دیر سے پہنچا پھر خود ہی منسوخ کیا,
+T040-worker-mixed,T040,worker,mixed,"bike punchar ho gai thi 9 ki jagah 1 baje pohancha, customer already gussay mein tha to maine socha behter hai request cancel kar dun aur kar di",other_number;typo
+T041-customer-english,T041,customer,english,"Eight thousand rupees left my pocket on Friday and went straight into his hand, my brother was standing there. And what did I get for it? The colour comes off on your shirt if you lean on the wall, and the rooms look like a map of rivers.",amount_in_words;unusual
+T041-customer-roman_urdu,T041,customer,roman_urdu,8000 diyye aur rnag abhi se jhar raha,typo
+T041-customer-urdu,T041,customer,urdu,میں نے آٹھ ہزار روپے گن کر ان کے حوالے کیے تھے، رسید نہیں لی یہ میری غلطی ہے۔ دیواروں کا حال یہ ہے کہ ہاتھ لگاؤ تو ہتھیلی سفید ہو جاتی ہے۔,amount_in_words;unusual
+T041-customer-mixed,T041,customer,mixed,bhai payment to main ne clear kar di thi 8000 cash usi din lekin paint ki quality dekho patches hi patches hain bilkul third class kaam,
+T041-worker-english,T041,worker,english,nothing is left to paint in either room and 4000 of mine is still sleeping in his drawer,unusual
+T041-worker-roman_urdu,T041,worker,roman_urdu,"Dono kamron ka kaam poora kar ke, jharoo bhi laga ke, chabi wapas de di thi. Ab jab bhi baqi 4000 ka kehta hun to jawab milta hai kal aana, parson aana. Teen haftay se yehi sun raha hun, bachay mere bhi hain.",other_number;unusual
+T041-worker-urdu,T041,worker,urdu,چار ہزار نہیں ملے حالانکہ رنگ مکمل ہے,amount_in_words
+T041-worker-mixed,T041,worker,mixed,sir kaam 100 percent ho chuka hai koi aik inch bhi bata dein jo reh gaya ho magar mera 4k unki jeb mein hi atka hua hai,amount_in_words;other_number;unusual
+T042-customer-english,T042,customer,english,paid in full and the plaster is falling,
+T042-customer-roman_urdu,T042,customer,roman_urdu,seelan ke liye plaster karwaya tha ab to pehle se ziada bura haal hai haath maaro to khokhli awaz aati hai aur jagah jagah se phool gaya hai dil dukhta hai ke poore ke poore paise pehle din hi us ki mutthi mein de diye thay,unusual
+T042-customer-urdu,T042,customer,urdu,میری طرف سے پائی پائی ادا ہو چکی، حساب صاف ہے۔ مگر پلستر ایسا کہ ناخن سے کریدو تو ریت کی طرح جھڑتا ہے، پانچ سال کا بچہ بھی گرا دے۔,other_number;unusual
+T042-customer-mixed,T042,customer,mixed,"Total payment done hai meri side se. Lekin wall ka plaster do hafte bhi nahi tika, cracks aa gaye hain! Aisa kaam hota hai kya?",other_number
+T042-worker-english,T042,worker,english,"I handed that wall over from corner to corner, smooth as glass, nothing was left for the next day. The damp sits in the foundation, I told them so on the very first morning. A plaster cannot fight with water from the ground. Please send somebody who understands walls.",unusual
+T042-worker-roman_urdu,T042,worker,roman_urdu,apni taraf se koi kona baqi nahi chora,unusual
+T042-worker-urdu,T042,worker,urdu,پلستر میں نے پورا کر دیا تھا سیمنٹ بھی اچھی کمپنی کا لگایا اب نمی نیچے زمین سے چڑھ رہی ہے تو اس میں میرا کیا قصور,
+T042-worker-mixed,T042,worker,mixed,"Dekhein sir, plaster ka kaam compleet kar ke diya tha maine, unho ne khud chek bhi kiya tha. Ab complaint kyun?",typo
+T043-customer-english,T043,customer,english,We shook hands on 5000 for the gate and the grills. The same evening he wanted 7500. Since when does paint get costlier while it dries?,unusual
+T043-customer-roman_urdu,T043,customer,roman_urdu,baat 5000 ki thi ab 7500 maang raha,
+T043-customer-urdu,T043,customer,urdu,گیٹ اور گرل کا سودا پانچ ہزار میں ہوا تھا گواہ میرا بیٹا ہے اب وہ صاحب کہتے ہیں ساڑھے سات ہزار سے ایک روپیہ کم نہیں لوں گا میں ریٹائرڈ آدمی ہوں پنشن پر گھر چلتا ہے بتائیں کہاں سے لاؤں,amount_in_words;unusual
+T043-customer-mixed,T043,customer,mixed,"Rate final hua tha 5000. Then suddenly uska message aata hai ke 7500 bhejo, koi reason nahi, koi explanation nahi. This is not fair na?",
+T043-worker-english,T043,worker,english,five thousand was the deal for the gate and the grills nobody denies that but then madam showed me the store room door and the water tank stand also and said do these too so that is 2500 on top for the paint and for another day of my work,amount_in_words
+T043-worker-roman_urdu,T043,worker,roman_urdu,"5000 gate ka tay tha, woh main maanta hun. Grill pe zang itna tha ke pehle red oxide lagana para, uska 2500 alga banta hai. Apni jeb se to nahi lgaaunga na.",typo
+T043-worker-urdu,T043,worker,urdu,پانچ ہزار طے ڈھائی ہزار اضافی کام کا,amount_in_words
+T043-worker-mixed,T043,worker,mixed,bhai jis 5000 pe haan hui thi us mein sirf gate aur do grill thi third floor wali grills baad mein add karwayin to 2500 ka farq to aayega na,other_number;unusual
+T044-customer-english,T044,customer,english,the hole for the window is only half cut and my wife's sewing machine under it will never sew again because a brick landed on it,unusual
+T044-customer-roman_urdu,T044,customer,roman_urdu,"Khirki ke liye deewar torni thi. Aadhi tori aur chor di, malba abhi tak sehan mein para hai. Upar se hamari LCD ab sirf kaali screen hai, hathori seedhi us pe giri thi. Abbu roz khabrein dekhtay thay us pe, ab chup baithay hotay hain.",unusual
+T044-customer-urdu,T044,customer,urdu,پنکھا توڑ دیا کھڑکی کا کام بھی ادھورا,
+T044-customer-mixed,T044,customer,mixed,"Work incomplete hai, frame lagne ki jagah hi nahi bani abhi. Aur jo gas pipe deewar ke peeche thi uska kya? Ab leak ho rhai hai, unke hathore ki meherbani se!",typo;unusual
+T044-worker-english,T044,worker,english,"I broke nothing in that house, please write this down. The opening is done, full size, four feet by three, and I am sitting here without my money.",other_number;unusual
+T044-worker-roman_urdu,T044,worker,roman_urdu,kaam poora kiya paisa aik nahi mila,
+T044-worker-urdu,T044,worker,urdu,کھڑکی کی جگہ جتنی انہوں نے چاک سے بنائی تھی اتنی ہی نکال کر کام اسی شام سمیٹ دیا تھا ایک انچ کم نہیں اب میری مزدوری کی باری آئی تو کہتے ہیں پہلے پنکھا ٹھیک کرواؤ پنکھے کو میں نے ہاتھ بھی نہیں لگایا اور مزدوری آج تک رکی ہوئی ہے,unusual
+T044-worker-mixed,T044,worker,mixed,opning complete ho gai thi sir lekin payment ka sirf naam suna hai dekhi aaj tak nahi har dafa bolte hain online tranfer kar dein ge,typo;unusual
+T045-customer-english,T045,customer,english,he never showed up then cancelled on me,
+T045-customer-roman_urdu,T045,customer,roman_urdu,Subah 8 se farsh pe akhbar bicha ke bethi thi. Na koi ustad aya na us ka saya. Shaam ko mobile dekha to janab ne booking hi khatam kar di thi.,other_number;unusual
+T045-customer-urdu,T045,customer,urdu,فرنیچر نکال کر برآمدے میں رکھ دیا کہ رنگ والے بھائی پہنچیں گے سارا دن ہم راہ تکتے رہے اور دروازے کی گھنٹی تک نہیں بجی پھر انہوں نے اپنی طرف سے کام منسوخ کر دیا اب عید سر پر ہے بتائیں میں کس کو ڈھونڈوں,unusual
+T045-customer-mixed,T045,customer,mixed,painter saab aaye hi nahi aur booking bhi khud cancle kar di mera pura sunday waste ho gaya,typo
+T045-worker-english,T045,worker,english,"Yes, the button was pressed by me and I will explain why. The paint had to be bought first and the 2000 for it never reached me. I waited three days. How can a poor man fill the buckets from his own pocket? So I called it off.",other_number;unusual
+T045-worker-roman_urdu,T045,worker,roman_urdu,2000 advance nahi mila to maine cancel kiya,
+T045-worker-urdu,T045,worker,urdu,بکنگ سے ہاتھ میں نے ہی کھینچا ہے، چھپانے والی کوئی بات نہیں۔ پیشگی کے دو ہزار مجھے ملے ہی نہیں تو چھت کا رنگ کہاں سے خریدتا؟,amount_in_words;unusual
+T045-worker-mixed,T045,worker,mixed,sir booking se apna naam main ne khud wapas liya hai kyun ke material ke 2000 unho ne release hi nahi kiye bina advance ke ceiling ka paint kaise start karta,unusual
+T046-customer-english,T046,customer,english,agreed 12000 paid 12000 why this drama,
+T046-customer-roman_urdu,T046,customer,roman_urdu,jis 12000 pe zuban hui thi wohi gin ke us ke hath pe rakh diye thay ab ye kehna ke kam mile hain sarasar ziadti hai,unusual
+T046-customer-urdu,T046,customer,urdu,وال پیپر کا کام بارہ ہزار میں ٹھہرا تھا۔ ایک لفافہ صبح دیا، دوسرا بعد میں، ملا کر پورے بارہ ہزار بنتے ہیں۔ میرے پاس بینک سے نکلوانے کی پرچی بھی ہے۔ اب ان کو یاد نہیں تو میں کیا کروں؟,amount_in_words;unusual
+T046-customer-mixed,T046,customer,mixed,"Deal 12k ki hui thi aur main ne 12k hi trasnfer kiye hain, screenshot mere paas hai. Record mein ghalat amount kyun show ho raha hai?",amount_in_words;typo
+T046-worker-english,T046,worker,english,count it with me sir 9000 came into my hand on the day of the work and the last 3000 is still somewhere between his wallet and mine he says he gave everything but I can count even without school,unusual
+T046-worker-roman_urdu,T046,worker,roman_urdu,"9000 wali raseed pe mera angootha laga hai, us se inkar nahi. Magar jo 3000 us ke baad anay thay un ka rasta aaj tak dekh raha hun.",unusual
+T046-worker-urdu,T046,worker,urdu,نو ہزار ملے تین ہزار ابھی باقی ہیں,amount_in_words
+T046-worker-mixed,T046,worker,mixed,app mein jo full payment likhi hai wo wrong hai mere acount mein sirf nine thousand aaye hain aur teen hazar ka gap hai jo unho ne fill nahi kiya,amount_in_words;typo;unusual
+T047-customer-english,T047,customer,english,"The words he used on my staircase I cannot repeat to you, my daughters were listening. I closed the booking myself that same hour.",unusual
+T047-customer-roman_urdu,T047,customer,roman_urdu,us ne mere saath intehai badtameezi ki gaalyian tak di is liye main ne khud hi booking cancel kar di,typo
+T047-customer-urdu,T047,customer,urdu,گالیاں دیں تو میں نے بکنگ منسوخ کردی,
+T047-customer-mixed,T047,customer,mixed,"Mujhe ghar mein koi aisa banda nahi chahiye jo ladies ke saamne finger utha ke baat kare aur bole ke dekh lunga tum logon ko. Maine politely bola tha ke colour thora light rakhein, bas. Phir maine app khol ke kaam wahin cancel kar diya.",unusual
+T047-worker-english,T047,worker,english,I came and she screamed at me,
+T047-worker-roman_urdu,T047,worker,roman_urdu,main to waqt pe un ke darwaze pe khara tha brush aur balti le kar do manzil tak saman charhaya aur unho ne aesi aesi baatein sunayin ke banda apne kutay ko bhi na kahe gareeb ki bhi koi izzat hoti hai sahab,other_number;unusual
+T047-worker-urdu,T047,worker,urdu,صبح نو بجے میں ان کی سیڑھیوں پر موجود تھا۔ جواب میں دھکا ملا اور نکل جاؤ یہاں سے کی آواز۔ رنگ کی بات تو بہت بعد میں آتی ہے۔,other_number;unusual
+T047-worker-mixed,T047,worker,mixed,"Main time pe pohanch gaya tha. Customer ne mujhe bohat insult kiya, chor tak bola! Kya painter insaan nahi hota?",
+T048-customer-english,T048,customer,english,5000 has gone from me to him and what stands on my roof is a wall for a cat three rows of bricks and then open sky,other_number;unusual
+T048-customer-roman_urdu,T048,customer,roman_urdu,"Kaam khatam nahi hua bhai, jhoot mat likho. Chhat ki deewar do taraf se bilkul khuli hai aur main 5000 de bhi chuka hun.",other_number
+T048-customer-urdu,T048,customer,urdu,بچے چھت پر کھیلتے ہیں اس لیے منڈیر بنوا رہا تھا۔ ایک طرف کی بنی، باقی تین طرف آج بھی کھائی ہے۔ پانچ ہزار دے کر بھی سیڑھیوں کے دروازے پر تالا لگا رکھا ہے، نیند نہیں آتی۔,amount_in_words;other_number;unusual
+T048-customer-mixed,T048,customer,mixed,5000 paid hain phir bhi wall incomplete hai,
+T048-worker-english,T048,worker,english,"The wall is finished. All four sides, plastered on top, even the loose bricks carried down by my own boy. He presses some button that says the work was not done, and then he goes up every evening to drink his tea leaning on it. Explain that to me.",other_number
+T048-worker-roman_urdu,T048,worker,roman_urdu,aakhri eent tak laga ke utra hun,unusual
+T048-worker-urdu,T048,worker,urdu,منڈیر پر اب ایک اینٹ کی بھی گنجائش نہیں رہی چاروں طرف سے بند ہو چکی اور سیمنٹ سوکھنے تک میں پانی بھی دیتا رہا پھر بھی کہتے ہیں کام نہیں ہوا,other_number;unusual
+T048-worker-mixed,T048,worker,mixed,roof ki wall main ne complte kar di hai photo bhi khenchi thi unko chahye ke work done press karen takay mera case close ho,typo
+T049-customer-english,T049,customer,english,"He has had my 1500 since Sunday, the advance. Tuesday passed, Wednesday passed, and I have yet to see this man's face in my street. Now he writes that he was at my gate? Which gate, the neighbour's?",unusual
+T049-customer-roman_urdu,T049,customer,roman_urdu,1500 advance le liya aur aaya hi nahi,
+T049-customer-urdu,T049,customer,urdu,پندرہ سو پہلے ہی بھجوا دیے تھے کہ کام پکا رہے اس دن کھانا بھی دیر سے کھایا کہ مستری آتا ہوگا نہ آیا نہ بتایا,amount_in_words
+T049-customer-mixed,T049,customer,mixed,jazzcash se 1500 send kiye thay aur uske baad banda ghost ho gaya poora weekend wait kiya ghar pe kisi ne qadam tak nahi rakha,unusual
+T049-worker-english,T049,worker,english,"It is not right to say nobody came. I came, I rang the bell, I stood there. Late, yes, I admit, nearly two hours because of the bus, but I came.",other_number
+T049-worker-roman_urdu,T049,worker,roman_urdu,jis din ka bola tha us din bachi hospital mein thi agle din gaya tha un ke ghar gate khat khataya paros walay chacha ne bhi dekha un se pooch lein taala laga hua tha main kya karta putty ka thela kandhe pe utha ke wapas ho liya,unusual
+T049-worker-urdu,T049,worker,urdu,دیر سے سہی مگر میں آیا ضرور تھا,
+T049-worker-mixed,T049,worker,mixed,"Unke gate ki bell maine khud bajai thi, chowkidar witnes hai. Haan ghari us waqt 11 baja rahi thi aur slot 9 ka tha, ye meri galti. But no show ka ilzam galat hai yaar.",other_number;typo;unusual
+T050-customer-english,T050,customer,english,"For 18000, that was the agreed figure, I expected a wall. The back side has not seen a brush at all and the front is already blistering after one rain.",unusual
+T050-customer-roman_urdu,T050,customer,roman_urdu,"Baat 18000 pe pakki hui thi, poori bahar wali deewar. Ab dekhein to upar ka hissa waisa hi kaala para hai jaise pehle tha kyun ke seerhi chhoti par gayi thi, aur neeche ka rang pehli barish mein beh gaya. Meri gali walay hanstay hain.",unusual
+T050-customer-urdu,T050,customer,urdu,اٹھارہ ہزار طے ہوئے تھے دیوار کا پچھلا حصہ ابھی رہتا ہے اور جتنا کیا ہے اس میں بھی برش کے نشان اور دھبے ہیں,amount_in_words
+T050-customer-mixed,T050,customer,mixed,18000 final tha wall adhoori paint bhi kharab,
+T050-worker-english,T050,worker,english,not one brick of that wall is without paint I gave two coats and the crack filler before it was never in our talk that is 3500 extra for material and labour,other_number;unusual
+T050-worker-roman_urdu,T050,worker,roman_urdu,"Kaam mukmaal hai, dono side. Aur 3500 primer ka alag hai kyun ke deewar purani thi aur bina primer rang pakarti nahi.",typo
+T050-worker-urdu,T050,worker,urdu,جھولا باندھ کر تیسری منزل تک رنگ پہنچایا ہے، اوپر سے نیچے تک کوئی جگہ رہ گئی ہو تو میرا ہاتھ کاٹ دیں۔ جھولے کا کرایہ ساڑھے تین ہزار میں نے بھرا، وہ کام کی اجرت سے الگ ہے اور انہی کے ذمے بنتا ہے۔,amount_in_words;other_number;unusual
+T050-worker-mixed,T050,worker,mixed,complete hai bas scaffolding ke 3500 extra hain,
+T051-customer-english,T051,customer,english,"Look up in that room and you see wires and grey pipes, the boards that should hide them are still leaning on my sofa. He already took 5000 for this.",unusual
+T051-customer-roman_urdu,T051,customer,roman_urdu,5000 us ko mil chuke hain mere haath se aur wo do khaane khulay ke khulay chor gaya un mein sheet lagni abhi rehti hai har raat choohay udhar se jhankte hain amma darti hain so nahi patin,other_number;unusual
+T051-customer-urdu,T051,customer,urdu,پانچ ہزار دیے چھت ابھی بھی آدھی ہے,amount_in_words
+T051-customer-mixed,T051,customer,mixed,"Paanch hazar already pay kar diye hain main ne. False ceiling ka kaam incomplete hai, sirf frame laga hua hai, isko done kaise bol sakte hain?",amount_in_words
+T051-worker-english,T051,worker,english,"The ceiling is up, lights, corners, everything, nothing left for anybody to add. The bargain was 15000. One single note of 5000 is all that I have seen of it so far. The other 10000 lives only in his promises.",unusual
+T051-worker-roman_urdu,T051,worker,roman_urdu,"15000 tay hue, 5000 diye, baqi 10000 pe saanp ban ke betha hai. Ceiling mukamml hai, ja ke dekh lo.",typo;unusual
+T051-worker-urdu,T051,worker,urdu,پندرہ ہزار میں بات ہوئی تھی پانچ ہزار ملے ہیں دس ہزار اب بھی ان کی طرف ہیں چھت میں نے پوری کر کے چابی واپس کر دی تھی,amount_in_words
+T051-worker-mixed,T051,worker,mixed,15000 tay 5000 mile 10000 pending ceiling complete,
+T052-customer-english,T052,customer,english,2500 a day was agreed he demanded 3500,
+T052-customer-roman_urdu,T052,customer,roman_urdu,"Dihari 2500 tay hui thi, mere bhai ke samne haath milaya tha. Shaam ko hisaab karne baitha to parchi 3500 ke hisaab se bani hui thi. Din to 4 hi thay, rate raat ko barh gaya kya?",other_number;unusual
+T052-customer-urdu,T052,customer,urdu,دیہاڑی پچیس سو پر زبان دی تھی مستری صاحب نے اب پینتیس سو سے نیچے کی بات ہی نہیں سنتے مہنگائی سب کے لیے ہے صرف ان کے لیے نہیں,amount_in_words;unusual
+T052-customer-mixed,T052,customer,mixed,"Listen, maine app mein clealry 2500 per day likha tha aur usne agree kiya tha. Phir end pe bola 3500 daily do, market rate yehi hai. Agar market rate chahiye tha to start mein bolta na, main kisi aur ko call kar leta. Ye to cheating hai.",typo
+T052-worker-english,T052,worker,english,"Thirty five hundred a day, he nodded to it himself before I mixed the first cement. I have not asked for one rupee above what he nodded to.",amount_in_words;unusual
+T052-worker-roman_urdu,T052,worker,roman_urdu,mistri ki dihari aaj kal kahin bhi 3500 se kam nahi un ke sehan mein khare ho kar yehi bataya tha aur sun ke unho ne khud kaha manzoor hai kal se bismillah karo chai bhi pilai thi ab bolte hain 2500 suna tha shayad kaan mein kuch masla hai,unusual
+T052-worker-urdu,T052,worker,urdu,پینتیس سو دیہاڑی طے تھی پچیس سو نہیں,amount_in_words
+T052-worker-mixed,T052,worker,mixed,daily 3500 fianl hua tha sir unki wife bhi wahan thi ab 2500 ka naya rate kahan se nikal aaya mujhe samajh nahi aati,typo
+T053-customer-english,T053,customer,english,"There is a cream carpet in my drawing room that my mother brought from Multan. Now it has a blue lake in the middle of it. They said a sheet would be put on the floor, and the sheet was there, folded, next to the lake. What do I tell her?",unusual
+T053-customer-roman_urdu,T053,customer,roman_urdu,qaleen pe rang gira ke barbad kar diya,
+T053-customer-urdu,T053,customer,urdu,شیشے کی الماری میں دادی کے ہاتھ کے بنے برتن تھے۔ رنگ والوں کا بانس لگا اور اب ہم ٹکڑے گن رہے ہیں۔ پیسوں سے یہ واپس آئیں گے کیا؟,unusual
+T053-customer-mixed,T053,customer,mixed,"Paint theek hai, uska issue nahi. Issue ye hai ke unho ne mera AC ka outer cover crack kar diya aur bataya bhi nahi! Main ne khud notice kiya.",
+T053-worker-english,T053,worker,english,my spray machine went into their house in one piece and came out in three and as for my wages I am still looking at an empty hand,other_number;unusual
+T053-worker-roman_urdu,T053,worker,roman_urdu,"Un ke larkay ne rang ke dauran meri seerhi pe gari charha di, ab us se sirf chulha jal sakta hai. Upar se mazdooir bhi nahi di.",typo;unusual
+T053-worker-urdu,T053,worker,urdu,میری سیڑھی توڑ دی مزدوری بھی نہیں دی,
+T053-worker-mixed,T053,worker,mixed,sir mera spray compressor brand new tha unke ghar ke voltage ne usko jala diya ab woh sirf aik dabba hai start hi nahi hota main ne kaha chalo koi baat nahi kam az kam meri labour to clear karo us ka bhi abhi tak wait hi kar raha hun,unusual
+T054-customer-english,T054,customer,english,nobody ever came but he got the advance,
+T054-customer-roman_urdu,T054,customer,roman_urdu,App mein likha hai kaam ho gaya. Kaunsa kaam? Hamare ghar to us ke jootay bhi nahi dekhay kisi ne. Do teen hazar advance us ke account mein zaroor gaye hain.,unusual
+T054-customer-urdu,T054,customer,urdu,میں نے پیشگی دے دی تھی یہی میری بے وقوفی تھی تین دن گیلی دیوار کے سامنے کرسی ڈال کر بیٹھا رہا جیسے کوئی مہمان آنا ہو مہمان نے شکل نہیں دکھائی اور موبائل پر لکھا آ گیا کہ کام ہو گیا ہے یہ تو جادو ہوا,other_number;unusual
+T054-customer-mixed,T054,customer,mixed,usko advnace main ne de diya tha but woh aya hi nahi aur app pe work done press kar diya yeh kis tarah allowed hai,typo
+T054-worker-english,T054,worker,english,ask the lady who opened the door for me and gave me water she watched me rub the very last line of that plaster smooth and pack up my tools,unusual
+T054-worker-roman_urdu,T054,worker,roman_urdu,aaya bhi tha kaam bhi poora kiya tha,
+T054-worker-urdu,T054,worker,urdu,میں خود گیا تھا، ان کا چھوٹا بیٹا ساتھ کھڑا رہا۔ پائپ والی پوری نالی بھر دی، پلستر بھی مکمل۔ اب کہتے ہیں کوئی نہیں آیا، حد ہے۔,
+T054-worker-mixed,T054,worker,mixed,"Jo pipe wali lines thin na sir, unko maine cement se fill kiya, level kiya, kuch pending nahi chora. Evening tak wall aisi thi ke pata hi na chale kahan cut laga tha. Uncle ne khud mujhe gate se andar bulaya tha. Ab woh bolte hain main aya hi nahi, strange hai.",unusual
+T055-customer-english,T055,customer,english,The debris truck was booked for nine and standing there with the meter running. At half past twelve this gentleman finally appears. I said one sentence about the time and the next thing on my phone is that he has called the whole job off.,other_number;unusual
+T055-customer-roman_urdu,T055,customer,roman_urdu,"Zuhr ki azan ho chuki thi jab janab ki shakal nazar aayi, bulaya subah tha. Phir khud hi booking cancel kar ke chala gaya aur ab mujhe bura bana raha hai.",unusual
+T055-customer-urdu,T055,customer,urdu,بلایا ہفتے کو تھا نمودار اتوار کو ہوئے وہ بھی جب گھر میں مہمان بیٹھے تھے اور پھر خود ہی بکنگ ختم کر کے چلتے بنے,unusual
+T055-customer-mixed,T055,customer,mixed,itna late aya phir khud cancel kar gaya,
+T055-worker-english,T055,worker,english,"I reached there with my hammer and two helpers. He called me a dog in front of them and told me to get out of his sight. What should I do, say thank you? I cancelled.",other_number
+T055-worker-roman_urdu,T055,worker,roman_urdu,un ke darwaze pe pohancha hi tha ke shor macha diya tum log sab chor ho mera girebaan pakra main ne bhi hathora wapas bori mein dala aur mobile nikal ke booking se jawab de diya izzat pehle hai roti baad mein,unusual
+T055-worker-urdu,T055,worker,urdu,پہنچا تو گالیاں ملیں میں نے منسوخ کیا,
+T055-worker-mixed,T055,worker,mixed,main site pe present tha unka behaviour dekh ke mera BP high ho gaya zor zor se cheekh rahe thay mohalla jama ho gaya to cancel ka button main ne hi dabaya,unusual
+T056-customer-english,T056,customer,english,my father taught me to write everything down so here it is from my diary three rooms 22000 both of us signed under it and on the next page 22000 handed over to him in front of the shopkeeper I owe nobody anything,other_number;unusual
+T056-customer-roman_urdu,T056,customer,roman_urdu,22000 pe sauda hua tha. Yehi 22000 teen qiston mein us tak pohanch gaye. Ab naya khaata kyun khol raha hai?,other_number;unusual
+T056-customer-urdu,T056,customer,urdu,تین کمروں کے بائیس ہزار طے تھے، بائیس ہزار ہی دیے۔ نہ ایک روپیہ کم، نہ زیادہ۔ اب اور کیا چاہیے ان کو؟,amount_in_words;other_number
+T056-customer-mixed,T056,customer,mixed,22000 fix tha 22000 hi pay kiya hai,
+T056-worker-english,T056,worker,english,the extra 4000 for primer is still unpaid,
+T056-worker-roman_urdu,T056,worker,roman_urdu,aik deewar se purana wallpapr khurchna para jo baat mein tha hi nahi us mehnat ke 4000 bante hain aur wo 4000 ab tak mere haath nahi lagay,typo;unusual
+T056-worker-urdu,T056,worker,urdu,باجی نے بیچ کام میں رنگ بدلوا دیا، ہلکے سبز سے گہرا نیلا۔ نئے ڈبے میں خود بازار سے اٹھا کر لایا، ان پر اوپر سے چار ہزار لگے۔ یہ چار ہزار آج تک میری کاپی میں ادھار لکھے ہیں۔ دکاندار روز مجھ سے پوچھتا ہے، میں کس سے پوچھوں؟,amount_in_words;unusual
+T056-worker-mixed,T056,worker,mixed,"Extra coat ka charge 4000 hai jo maine pehle bata diya tha. Wo amount abhi tak receive nahi hui, please resolve karwa dein.",
+T057-customer-english,T057,customer,english,"It still drips on my bed, right on the pillow. And for this excellent service he wants 2000 more than what we settled!",unusual
+T057-customer-roman_urdu,T057,customer,roman_urdu,chhat pe jo kaala lep kia tha us ke baad to baltiyan aik se do ho gayi hain pehle aik jagah se tapakta tha ab do jagah se aur bhai sahab farma rahe hain ke tay shuda se 2000 ziada do wah ji wah,other_number;unusual
+T057-customer-urdu,T057,customer,urdu,چھت پھر ٹپکی اور دو ہزار زیادہ مانگے,amount_in_words
+T057-customer-mixed,T057,customer,mixed,"Watreproofing fail ho gayi, seelan wapis aa gayi. Phir bhi usne bola ke agreed amount se 2000 upar bhejo. Kis khushi mein?",typo
+T057-worker-english,T057,worker,english,"Under the old tiles I found a crack as wide as my thumb. Nobody had told me about it. Two bags of chemical went into it, bought by me, and that is where the 2000 on top comes from. I am not a thief, I can show the shop receipt to anybody you send.",other_number;unusual
+T057-worker-roman_urdu,T057,worker,roman_urdu,2000 extra chemical ka hai koi lalach nahi,
+T057-worker-urdu,T057,worker,urdu,چھت کی ڈھلان نئے سرے سے بنانی پڑی جو شروع کی بات میں تھی ہی نہیں اس محنت کے دو ہزار پہلے والی رقم میں نہیں سماتے بس اتنی سی بات ہے,amount_in_words;unusual
+T057-worker-mixed,T057,worker,mixed,"Sir plan mein sirf ek layer thi. Unho ne khud second layer demand ki, to 2000 ka additional material laga. Simple maths hai.",other_number
+T058-customer-english,T058,customer,english,he was told Monday he turned up Thursday and now half of my courtyard is floor and the other half is a sand pit for the neighbour's cats,unusual
+T058-customer-roman_urdu,T058,customer,roman_urdu,aik to late aya phir farsh adhura chora,
+T058-customer-urdu,T058,customer,urdu,وقت کی پابندی تو ان صاحب نے شاید سنی ہی نہیں، سات بجے کا کہہ کر گیارہ بجے صورت دکھائی۔ صحن کا فرش آدھا ہی ڈالا اور باقی پر تختے رکھ کر کہا ان پر چلتے رہیں۔ میری والدہ لاٹھی سے چلتی ہیں، وہ تختوں پر کیسے چلیں گی؟,other_number;unusual
+T058-customer-mixed,T058,customer,mixed,"Timing ka koi concept nahi, 2 din late aya. Floor abhi bhi incompelte hai, gate ke paas wala portion reh gaya hai.",other_number;typo
+T058-worker-english,T058,worker,english,"There is still bare earth to see in one corner of the yard, I say it myself. The ground was soft and swallowed more cement and gravel, and that comes on top of the price.",unusual
+T058-worker-roman_urdu,T058,worker,roman_urdu,farsh ka darwaze wala hissa abhi kacha hai main manta hun lekin zameen neeche se khokhli nikli teen trolley bajri pee gayi wo bajri asal raqam ke upar ka kharcha hai main koi seth to nahi hun,other_number;unusual
+T058-worker-urdu,T058,worker,urdu,ابھی ایک چوتھائی صحن مٹی ہی ہے جھوٹ کیوں بولوں سیمنٹ کی جو بوریاں بعد میں منگوائیں ان کا خرچہ اصل حساب سے الگ ہے یہ طے ہو جائے تو آگے بڑھیں,unusual
+T058-worker-mixed,T058,worker,mixed,floor half hua material ka kharcha extra hai,
+T059-customer-english,T059,customer,english,I can push that wall with a finger and it waves back at me like a curtain,unusual
+T059-customer-roman_urdu,T059,customer,roman_urdu,"Deewar seedhi honi chahiye ya saanp jaisi? Main ne dhaga laga ke dekha, beech se poori teen inch bahar nikli hui hai. Barish hui to sab se pehle yehi giray gi aur meri gari neeche khari hoti hai. Hisaab baad mein, pehle ye dekhein.",other_number;unusual
+T059-customer-urdu,T059,customer,urdu,دیوار نہیں جھولا ہے ہوا سے ہلتی ہے,unusual
+T059-customer-mixed,T059,customer,mixed,"Boundary wall ki quality zero hai. Cement itna kam dala ke bricks haath se nikal aati hain, ye safe nahi hai bachon ke liye!",
+T059-worker-english,T059,worker,english,"I only knocked to ask about my 7000, which I have still not seen. He set his tongue on me the way one sets a dog on a stranger. My own son was with me.",unusual
+T059-worker-roman_urdu,T059,worker,roman_urdu,7000 baqi hain mangne gaya to dhmaki di ke police bula lunga aur sari gali ke samne chor chor chillaya,typo
+T059-worker-urdu,T059,worker,urdu,سات ہزار کے لیے چار چکر لگا چکا ہوں، ہر بار ہاتھ خالی ہی لوٹا ہوں۔ آخری بار تو انہوں نے ایسی زبان استعمال کی کہ میں نے کان بند کر لیے۔ دیوار سے اینٹ نکالنا آسان ہے، ان کی جیب سے مزدوری نکالنا مشکل۔,amount_in_words;other_number;unusual
+T059-worker-mixed,T059,worker,mixed,7000 pending hain upar se threat bhi diya,
+T060-customer-english,T060,customer,english,"My number plate, my lamp and my flower pots all wear his green paint now. When I pointed at them he stood nose to nose with me and told me he knows where my office is.",unusual
+T060-customer-roman_urdu,T060,customer,roman_urdu,gari ka shehsa tor diya aur poocha to aankhein dikhane laga badzubani ki meri missiz ke samnay,typo
+T060-customer-urdu,T060,customer,urdu,گملے توڑے پھر مجھ پر ہی چیخنے لگا,
+T060-customer-mixed,T060,customer,mixed,hamari nameplate marble ki thi dada ke time se lagi hui ab uska aik corner zameen pe para hai ladder wahin girayi thi usne aur sorry bolne ki jagah mujhe keh raha hai tumhari aukaat kya hai aisi language main ne life mein nahi suni,unusual
+T060-worker-english,T060,worker,english,finished his whole front and got only abuse,
+T060-worker-roman_urdu,T060,worker,roman_urdu,"Front poora rang ke aakhri brush maar ke neeche utra to unho ne balti ko laat maari aur maa behan ki sunai. Shaam ka waqt tha, sab dukandar dekh rahay thay.",unusual
+T060-worker-urdu,T060,worker,urdu,سامنے کا پورا حصہ چمکا کر دیا تھا کوئی کسر باقی نہیں تھی سوچا شاباش ملے گی الٹا انہوں نے سب کے سامنے میری ذات پر جو کچھ کہا وہ میں لکھ نہیں سکتا رات بھر نیند نہیں آئی اٹھارہ سال سے یہ کام کر رہا ہوں,other_number;unusual
+T060-worker-mixed,T060,worker,mixed,"Front elevation ka paint complete kar diya tha. Uske baad customer ne misbehave kiya, collar pakra aur bola dobara is street mein nazar na aana.",
+T061-customer-english,T061,customer,english,I counted 2500 into his hand right there in the corridor and the door still has to be kicked before it shuts,unusual
+T061-customer-roman_urdu,T061,customer,roman_urdu,dhai hazar uski jaib mein gaye aur darwaza ab bhi farsh pe ragar khata hai ab aap batain mein kya karoon ghar mein shadi aane wali hai aur mehman kamre ka darwaza khol hi nahi pate,amount_in_words;unusual
+T061-customer-urdu,T061,customer,urdu,۲۵۰۰ دے دیے، دروازہ پھر بھی اٹکتا ہے۔,
+T061-customer-mixed,T061,customer,mixed,Full payment 2500 main same day de chuka hoon lakn door lock karne ke liye ab bhi shoulder maarna parta hai yaar,typo;unusual
+T061-worker-english,T061,worker,english,"Sir, the hinges are in, the edge is planed and I even swept up the shavings, so there is nothing more to do on that door. But 800 is still sitting in his pocket, and every time I mention it he talks about the weather.",unusual
+T061-worker-roman_urdu,T061,worker,roman_urdu,darwaze ka kaam mukammal kar ke nikla tha 800 rupay abhi tak nahi mile,
+T061-worker-urdu,T061,worker,urdu,جناب میں نے دروازہ رندا کر کے نئے قبضے لگائے اور پورا کام نمٹا دیا۔ صاحب نے کہا آٹھ سو روپے شام کو لے جانا، وہ شام آج تک نہیں آئی۔,amount_in_words;unusual
+T061-worker-mixed,T061,worker,mixed,"door done hai boss, 800 abhi bhi pending",
+T062-customer-english,T062,customer,english,"Half a wardrobe, and even that half wobbles.",unusual
+T062-customer-roman_urdu,T062,customer,roman_urdu,almari ka aik palla patri se utar jata hai dosra palla abi tak laga hi nahi andar ke khnaay bhi nahi banaye mein kapre charpai pe rakh ke betha hoon,typo
+T062-customer-urdu,T062,customer,urdu,یہ الماری ہے یا مذاق؟ سلائیڈنگ دروازہ ہاتھ لگاتے ہی ریل سے اتر کر گود میں آ گرتا ہے، اور دراز تو مستری صاحب بنانا ہی بھول گئے، خالی خانہ منہ کھولے بیٹھا ہے۔ بیٹی کے جہیز کی چیز ہے، کچھ تو خیال کریں۔,unusual
+T062-customer-mixed,T062,customer,mixed,wardrobe ka haal ye hai ke door slide karo tou jam ho jata hai aur handles shelves sab baqi hain carpenter sahab ne kaam beech mein chor dia hai plz kuch karein,
+T062-worker-english,T062,worker,english,"The whole wardrobe is standing, sliding doors and all, I put the last screw in on Thursday. The thicker board she picked afterwards was never part of it, that is 4500 separate.",unusual
+T062-worker-roman_urdu,T062,worker,roman_urdu,"almari tayar hai, lakri ke 4500 alag hain",
+T062-worker-urdu,T062,worker,urdu,میں نے الماری کی آخری کیل تک ٹھونک دی ہے باجی نے بعد میں شیشے والا پلہ مانگا تھا وہ ساڑھے چار ہزار اوپر کا خرچہ ہے اب یہ میری جیب سے تو نہیں نکلے گا,amount_in_words;unusual
+T062-worker-mixed,T062,worker,mixed,"work 100 percent complete hai ji. Extra sheet madam ne khud lagwai thi, uska 4,500 upar se hai, ye baat unko us waqt bhi boli thi",other_number
+T063-customer-english,T063,customer,english,My whole Sunday went in staring at the gate with the tea getting cold and not even his shadow crossed our street,unusual
+T063-customer-roman_urdu,T063,customer,roman_urdu,"Carpenter aya hi nahi, sara din zaya.",
+T063-customer-urdu,T063,customer,urdu,میں نے دفتر سے چھٹی لی، بچوں کو نانی کے گھر بھیجا، کمرہ خالی کیا اور صبح ۱۰ بجے سے مغرب تک گھنٹی پر کان لگائے رکھے۔ نہ گھنٹی بجی نہ دروازے پر کوئی شکل نظر آئی۔ اب وہ کہتا ہے کہ میں تو آیا تھا، یہ کیسی بات ہے؟,other_number;unusual
+T063-customer-mixed,T063,customer,mixed,"Sir main 3 baje tak wait karti rahi, phir 5 baje tak, banda show up hi nahi hua aur app pe likhta hai arrived. Ye tou kamaal hai",other_number
+T063-worker-english,T063,worker,english,I was standing at her gate with my drill at 4 o'clock and she called me a thief in front of the whole lane,other_number;unusual
+T063-worker-roman_urdu,T063,worker,roman_urdu,"main gaya tha ji bilkul gaya tha, ghanti bajai to andar se gaaliyan sunne ko milin. baji ne khirki se wo wo baatain sunain ke banda zameen mein garh jaye. mein gareeb admi hoon, kirya laga ke pohncha tha aur ulta ilzam mujh pe ke koi aya nahi",typo
+T063-worker-urdu,T063,worker,urdu,میں پہنچا تھا مگر باجی نے گالیاں دیں,
+T063-worker-mixed,T063,worker,mixed,unke darwaze pe khare ho kar us din ki meri selfie bhi hai aur gate khulne ke bajaye uncle ka shouting session chala mere upar poori gali ne tamasha dekha,unusual
+T064-customer-english,T064,customer,english,"Six thousand was the figure we shook hands on. Then beside the truck the man suddenly says nine thousand, as if the road had grown longer on the way. I am a school teacher, not a bank.",amount_in_words;unusual
+T064-customer-roman_urdu,T064,customer,roman_urdu,baat 6000 ki hui thi ab 9000 mang raha hai,
+T064-customer-urdu,T064,customer,urdu,سامان کے ساتھ ساتھ ان کا ریٹ بھی سیڑھیاں چڑھ گیا۔ زبان چھ ہزار کی ہوئی تھی، اور اب ہتھیلی نو ہزار کے لیے آگے ہے۔,amount_in_words;unusual
+T064-customer-mixed,T064,customer,mixed,loader wale ke sath 6000 final tha magr unloading ke baad uncle ne apna meter 9000 pe la ke rok dia,typo;unusual
+T064-worker-english,T064,worker,english,"3000 extra for the stairs, lift was dead",
+T064-worker-roman_urdu,T064,worker,roman_urdu,bhai jaan lift band thi 4 manzil seerhiyan charh ke sofa fridge almari sab kandhon pe uthaya us mehnat ke 3000 alag se bante hain gaari ke kiraye mein ye cheez kahan aati hai aap khud insaf karein,other_number
+T064-worker-urdu,T064,worker,urdu,پہلے ایک ہی چکر کی بات تھی، دوسرا انہوں نے خود لگوایا۔ پیٹرول نلکے سے تو نہیں آتا، دوسرے چکر کا تین ہزار اوپر سے ہے۔,amount_in_words;unusual
+T064-worker-mixed,T064,worker,mixed,ek loading ka plan tha lekin saman itna nikla ke doosri trip lagani pari us trip ka 3000 extra hai main apni jaib se tou nahi dal sakta na,
+T065-customer-english,T065,customer,english,"They turned up on Tuesday for a Monday job, and my mother's glass showcase reached the new house in pieces.",unusual
+T065-customer-roman_urdu,T065,customer,roman_urdu,subah 8 ka time tha zuhr ke baad ja ke aye aur fridge ka darwaza pichka hua mila,other_number
+T065-customer-urdu,T065,customer,urdu,وقت صبح کا دیا تھا اور گاڑی مغرب کی اذان کے ساتھ آئی۔ پھر جلدی میں ایسی پھرتی دکھائی کہ میرے جہیز کے ڈنر سیٹ کی اب صرف چند پلیٹیں سلامت ہیں، باقی کچرے کے ڈبے میں گئیں۔ رات بھر رونا آتا رہا۔,unusual
+T065-customer-mixed,T065,customer,mixed,"LED ki screen crack, aur aye bhi late",
+T065-worker-english,T065,worker,english,"Everything is standing in the new house, beds, cooker, even the flower pots. Money? I am still waiting for it.",unusual
+T065-worker-roman_urdu,T065,worker,roman_urdu,shifting puri ho gai thi paisy abi tk nhai mile,typo
+T065-worker-urdu,T065,worker,urdu,سارا سامان نئے گھر میں اتار کر ترتیب سے رکھ دیا، ایک چمچ بھی پیچھے نہیں چھوڑا۔ مزدوری کے وقت صاحب کبھی کہتے ہیں کل، کبھی پرسوں، اور میرے ہاتھ آج تک خالی ہیں۔ لڑکے روز مجھ سے اپنی دیہاڑی پوچھتے ہیں، میں ان کو کیا منہ دکھاؤں؟,unusual
+T065-worker-mixed,T065,worker,mixed,Sunday raat ko last carton bhi andar rakh ke job wind up ki ab 3 din se meri payment hawa mein latki hui hai aur uncle message read kar ke bhi chup hain,other_number;unusual
+T066-customer-english,T066,customer,english,"Look, I am not running from anything. My wife's household diary says 5000 went to the carpenter, and in the store room there is a bare frame, two planks and a lot of dust where the shelves should be.",other_number;unusual
+T066-customer-roman_urdu,T066,customer,roman_urdu,"5000 le gaya, khaanay adhooray chor gaya",
+T066-customer-urdu,T066,customer,urdu,پانچ ہزار میں نے اپنے ہاتھ سے گن کر دیے اس کے بعد سے سٹور کا دروازہ لگنے کی بجائے دیوار کے ساتھ کھڑا میرا منہ دیکھ رہا ہے,amount_in_words;unusual
+T066-customer-mixed,T066,customer,mixed,maine 5000 online bhej diye they scrnshot bhi hai mere paas ab shelves ka kaam 50 percent pe ruka hua hai aur wo bolta hai pehle baqi hisaab phir baqi kaam,other_number;typo
+T066-worker-english,T066,worker,english,"8000 was fixed, 5000 received, 3000 missing",
+T066-worker-roman_urdu,T066,worker,roman_urdu,aath hazar mein baat pakki hui thi panch hazar mil gaye aur baqi teen hazar ka naam lo to bhai sahab ka phone silent ho jata hai mein ne koi udhaar khata to nahi khol rakha,amount_in_words;unusual
+T066-worker-urdu,T066,worker,urdu,سودا ۸۰۰۰ کا ہوا تھا، ۵۰۰۰ مل گئے، ۳۰۰۰ آج تک نہیں ملے۔ جناب مجھے بھی بیٹی کی فیس بھرنی ہے۔,
+T066-worker-mixed,T066,worker,mixed,"Deal 8000 ki thi ji. 5000 aa gaye, shukriya unka, magar 3000 wala part woh har dafa next week pe daal dete hain",unusual
+T067-customer-english,T067,customer,english,all of a sudden he wanted 1500 more than we had said and when I shook my head out came words I would not repeat in front of my children,unusual
+T067-customer-roman_urdu,T067,customer,roman_urdu,"1500 zyada mange, mana kiya to dhamki di",
+T067-customer-urdu,T067,customer,urdu,پلنگ کا بس ایک پایہ جوڑنا تھا۔ طے شدہ سے پندرہ سو اوپر مانگ رہے تھے، میں نے انکار کیا تو چیخ چیخ کر پورا محلہ اکٹھا کر لیا اور مجھے بدتمیز عورت کہا۔ میرے شوہر ملک سے باہر ہیں، مجھے بہت ڈر لگا۔,amount_in_words
+T067-customer-mixed,T067,customer,mixed,"sofa frame ki repair thi bas, us pe 1500 mazeed maang liye aur mera refuse karna tha ke uncle ka volume full ho gaya, table pe haath maar maar ke sunane lage. Please aise logon ko app se hatayein",unusual
+T067-worker-english,T067,worker,english,"I am a worker, not a dog. That is exactly the animal she named while I was holding up her sofa.",unusual
+T067-worker-roman_urdu,T067,worker,roman_urdu,behan ji ne bachon ke samne mujhe jahil gawar kaha mein chup kar ke bardasht karta raha,
+T067-worker-urdu,T067,worker,urdu,صاحب نے میرا گریبان پکڑ لیا,
+T067-worker-mixed,T067,worker,mixed,mera 22 saal ka experience hai aaj tak kisi customer ne ustaad ke siwa kuch nahi bulaya aur in sahab ki zuban ne mere marhoom walid sahab tak ko nahi chora itni insult to dushman ki bhi nahi karte,other_number;unusual
+T068-customer-english,T068,customer,english,"Three of my cupboards are still wearing their old skin, and the new hob now has a scratch as long as my finger.",other_number;unusual
+T068-customer-roman_urdu,T068,customer,roman_urdu,kitchen ke 4 palle abhi reh gaye hain aur chulhe wali slab pe hathori maar ke tukra ura dia,other_number
+T068-customer-urdu,T068,customer,urdu,کام ادھورا اوپر سے ٹائل بھی توڑ دی,
+T068-customer-mixed,T068,customer,mixed,"App pe done ka button dabane se kaam done nahi ho jata bhai sahab. Neeche wale cabinets ko to abhi sheet lagni hai, aur mera naya sink jo pichlay mahine lagwaya tha us mein ab crack hai unke toolbox ki meharbani se",unusual
+T068-worker-english,T068,worker,english,"I reached there at seven on both mornings, and when I closed my toolbox every single cupboard had its new sheet, corners trimmed, glue wiped off.",other_number;unusual
+T068-worker-roman_urdu,T068,worker,roman_urdu,dono din time pe pohncha aur kitchen ka saara kaam mukammal kar ke diya ab kehte hain adhoora hai mujhe smjah nahi aata kis cheez ko adhoora keh rahe hain,typo
+T068-worker-urdu,T068,worker,urdu,جی میں پورے دو دن ان کے باورچی خانے میں بیٹھا ہوں، ان کی والدہ نے چائے بھی پلائی، اور اٹھا تب جب کسی پلے پر ہاتھ لگانے کی گنجائش نہیں بچی۔,other_number;unusual
+T068-worker-mixed,T068,worker,mixed,"aaya bhi, finish bhi kiya, proof pictures maujood",
+T069-customer-english,T069,customer,english,"My 2000 reached him as advance, he never reached me, and by evening he had struck the booking off with his own hand. The guests ate from a mat on the floor.",unusual
+T069-customer-roman_urdu,T069,customer,roman_urdu,2000 advance dia wo nahi aya phir booking bhi usi ne cancel kar di,
+T069-customer-urdu,T069,customer,urdu,دو ہزار پیشگی پکڑ کر موصوف نے پھر شکل ہی نہیں دکھائی۔ دوپہر کو میں نے ایپ کھولی تو بکنگ پر لکھا تھا کہ کاریگر نے منسوخ کر دی۔ چھ کرسیاں صحن میں پڑی ہیں اور میری نند کی منگنی سر پر ہے۔,amount_in_words;other_number;unusual
+T069-customer-mixed,T069,customer,mixed,"cancel usne kiya, aaya nahi, 2000 advance lia",
+T069-worker-english,T069,worker,english,"Yes, I pressed cancel. After the names he called me on the phone I was not going to polish even a toothpick for that man.",unusual
+T069-worker-roman_urdu,T069,worker,roman_urdu,booking mein ne khud khatam ki hai is liye ke sahab phone pe chillate thay aur mere khandan ko beech mein late thay bhai izzat se brah ke koi kaam nahi hota,typo
+T069-worker-urdu,T069,worker,urdu,بکنگ سے ہاتھ میں نے ہی اٹھایا تھا مانتا ہوں مگر پہلے یہ بھی تو پوچھیں کہ باجی نے مجھے فون پر کیسی کیسی سنائی تھیں,unusual
+T069-worker-mixed,T069,worker,mixed,cancel ka button maine dabaya sahi hai but unka last message open karein threat likha hai saaf saaf ke tumhari taangein tod dunga main apne chotay bhai ke sath kaam karta hoon wo sirf 16 saal ka hai,other_number
+T070-customer-english,T070,customer,english,"7000 was agreed and 7000 was given, sir, what is left to discuss?",
+T070-customer-roman_urdu,T070,customer,roman_urdu,saat hazar tay hue thay aur saat ke saat us ki hatheli pe rakh diye ab mein aur kya saboot laoon mujhe to is shikayat ki smajh hi nahi lagi achha bhala banda tha,amount_in_words;typo;unusual
+T070-customer-urdu,T070,customer,urdu,سات ہزار طے تھے، پورے دے دیے,amount_in_words
+T070-customer-mixed,T070,customer,mixed,"Partition ka rate 7000 lock hua tha aur wohi exact amount mere account se uske account mein gayi, transaction ki history nikal ke dikha sakta hoon. Main har cheez ka record rakhta hoon, meri wife hansti hai is aadat pe",unusual
+T070-worker-english,T070,worker,english,"The glass strip in the middle was his wife's idea, it was not in the drawing we started from. Glass costs money, 1800 to be exact, and so far it has come out of my pocket and not out of his.",unusual
+T070-worker-roman_urdu,T070,worker,roman_urdu,sheeshe wali patti ke 1800 alag thay wo abhi tak nahi diye,
+T070-worker-urdu,T070,worker,urdu,کام کے بیچ میں صاحب نے کہا اوپر جالی کا ڈیزائن بھی ڈال دو میں نے ڈال دیا اس کے اٹھارہ سو الگ بنتے ہیں جالی تو روز دیکھ کر خوش ہوتے ہیں مگر وہ پیسے ابھی تک ان کی جیب سے باہر نہیں نکلے,amount_in_words;unusual
+T070-worker-mixed,T070,worker,mixed,"extra design ke 1800, not received yet",
+T071-customer-english,T071,customer,english,"Bravo, what a masterpiece. The mosquitoes now have a private entrance at the corner of that mesh door, and for this he appeared on Sunday instead of Friday.",unusual
+T071-customer-roman_urdu,T071,customer,roman_urdu,jali abhi se ukhar rahi hai aur aye bhi agle din thay,
+T071-customer-urdu,T071,customer,urdu,جالی ڈھیلی، مچھر اندر، آئے بھی دیر سے,
+T071-customer-mixed,T071,customer,mixed,"net wala door dengue ke darr se lagwaya tha lekin bottom pe itna gap hai ke billi bhi guzar jaye. Time 11 ka dia tha aur doorbell baji asar ke waqt, us din mera blood test bhi miss ho gaya",other_number;unusual
+T071-worker-english,T071,worker,english,"The mesh door is up, spring, latch, paint, not one screw left to turn, and the 3500 he handed me has already gone into my electricity bill.",unusual
+T071-worker-roman_urdu,T071,worker,roman_urdu,jali wala drwaza mukamal laga dia tha 3500 bhi usi shaam meri jaib mein aa gaye thay ab shikayat kis baat ki,typo;unusual
+T071-worker-urdu,T071,worker,urdu,میرا کام اسی دن ختم ہو گیا تھا اور صاحب نے ساڑھے تین ہزار دے کر چائے بھی پلائی تھی تب تو بہت تعریف کی تھی اب اچانک کیا ہو گیا,amount_in_words
+T071-worker-mixed,T071,worker,mixed,"Customer happy tha bhai, apni khushi se 3500 diye aur bola ustaad kamaal kar dia. Mere hisaab se ye chapter usi din close ho gaya tha, jali ka ek corner bhi baqi nahi chora",unusual
+T072-customer-english,T072,customer,english,Nobody came so I cancelled it myself,
+T072-customer-roman_urdu,T072,customer,roman_urdu,mein intzaar mein sookh gayi par koi mai ka laal seerhiyon pe nzar nahi aya akhir tang aa ke booking mein ne apne hath se hata di aur bhanje ko bula ke almari utarwai,typo;unusual
+T072-customer-urdu,T072,customer,urdu,وعدہ ظہر کا تھا۔ عصر گزری، مغرب گزری، نہ گاڑی نہ بندہ۔ آخر میں نے ایپ میں جا کر خود ہی یہ قصہ ختم کر دیا، اور اب الزام بھی مجھ پر؟,unusual
+T072-customer-mixed,T072,customer,mixed,"team aayi hi nahi yaar, 2 ghante baad maine cancel daba dia. Mera bhi koi time hota hai",other_number
+T072-worker-english,T072,worker,english,I accept I was an hour late because the road was closed for a procession but by then she had already cancelled on me and I drove home with an empty truck,
+T072-worker-roman_urdu,T072,worker,roman_urdu,"der hui manta hoon, booking baji ne kaati",
+T072-worker-urdu,T072,worker,urdu,گیارہ کی جگہ میں سوا بارہ پہنچا ہوں، ٹائر نے راستے میں دھوکا دیا۔ اتنی سی بات پر باجی نے بکنگ پر لکیر پھیر دی، نہ فون نہ سلام، حالانکہ الماری اٹھانے والے تین لڑکے میرے ساتھ گاڑی میں بیٹھے تھے۔,other_number;unusual
+T072-worker-mixed,T072,worker,mixed,google map ne ghalat gali mein daal dia tha is liye jab pohncha tou mera time slot nikal chuka tha aur app pe customer side se cancelled aa raha tha ab batao qasoor kis ka,unusual
+T073-customer-english,T073,customer,english,He went home with 1200 from me and the same night the curtain rod was lying on my carpet,unusual
+T073-customer-roman_urdu,T073,customer,roman_urdu,1200 dene ke baad bhi parda nahi tikta aik taraf se rod latak jati hai shelf pe quran pak rakhna tha ab us pe rakhte hue dar lagta hai,unusual
+T073-customer-urdu,T073,customer,urdu,بارہ سو دیے، راڈ اگلے دن گر گئی,amount_in_words
+T073-customer-mixed,T073,customer,mixed,"shelf ka level dekh lein aap, pencil rakho tou khud hi roll ho kar neeche aa jati hai. Is engineering ke maine 1200 cash pay kiye hain ji",unusual
+T073-worker-english,T073,worker,english,"My drill machine is dead. His boy dropped it down the stairs while playing, and when I complained the father told me to shut up and called me a beggar.",
+T073-worker-roman_urdu,T073,worker,roman_urdu,"meri drill tori, upar se gaali bhi di",
+T073-worker-urdu,T073,worker,urdu,میری پندرہ سال پرانی ڈرل مشین اب صرف لوہے کا ٹکڑا ہے کیونکہ صاحب کے بیٹے نے اسے چھت سے نیچے پھینک دیا میں نے بات کی تو صاحب نے مجھے وہ الفاظ بولے کہ سننے والا کانوں کو ہاتھ لگائے,other_number;unusual
+T073-worker-mixed,T073,worker,mixed,"mere tool bag se drill nikaal ke bacha khelta raha aur ab us ki motor jal chuki hai. Complait ki tou customer ne gate pe mujhe dhakka dia, ye koi tareeqa hai?",typo
+T074-customer-english,T074,customer,english,"The word was 1500 for the drawers. He strolled in at 4 instead of noon, and by tea the number in his mouth was 2600. Last year another carpenter did the same work for my sister in an hour without any drama.",other_number;unusual
+T074-customer-roman_urdu,T074,customer,roman_urdu,"1500 tay thay, 2600 mange, aya bhi late",
+T074-customer-urdu,T074,customer,urdu,پندرہ سو پر ہاتھ ملا تھا۔ جناب صبح کی بجائے چراغ جلنے کے وقت تشریف لائے اور آخر میں چھبیس سو کا پرچہ میرے ہاتھ میں تھما دیا۔,amount_in_words;unusual
+T074-customer-mixed,T074,customer,mixed,mera budget simple tha kyun ke 1500 pe deal ho chuki thi magar woh apne time se 3 ghante baad aya aur phir bill bhi ghari ki tarah aage khisak ke 2600 ho gaya,other_number;unusual
+T074-worker-english,T074,worker,english,"All six drawers run like butter and nothing is left to repair. The new rails came from the shop, so that bill sits on top of my labour, I told her this before buying.",other_number;unusual
+T074-worker-roman_urdu,T074,worker,roman_urdu,daraaz sab theek kar diye kaam khtam magar lock naya dala hai us ke paise alag hain mazdoori mein shamil nahi,typo
+T074-worker-urdu,T074,worker,urdu,کام پورا ہے تالے کا خرچہ الگ ہے,
+T074-worker-mixed,T074,worker,mixed,"Madam ke drawers ki file meri taraf se close hai, sab smooth chal rahe hain. Lekin channel aur lock market se aaye thay, dukan wala mujhe free mein tou nahi deta, wo labour ke upar add hoga",unusual
+T075-customer-english,T075,customer,english,"In this whole business only my 3000 has travelled, from me to him. No carpenter has ever set foot in this house, ask the guard, ask the neighbour's parrot.",unusual
+T075-customer-roman_urdu,T075,customer,roman_urdu,3000 phele hi de diye thay aur banda aaj tak nahi aya bas button daba dia done ka,typo
+T075-customer-urdu,T075,customer,urdu,تین ہزار لیے اور پھر آئے ہی نہیں,amount_in_words
+T075-customer-mixed,T075,customer,mixed,"Carpenter ne mujhe aaj tak darshan nahi diye, 5 din se har bell pe bhaag ke jati hoon tou kabhi doodh wala kabhi courier. Aur 3000 ka transfer tou main ne booking wale din hi kar dia tha",other_number;unusual
+T075-worker-english,T075,worker,english,"Came, finished both cupboards, still owed 2000",
+T075-worker-roman_urdu,T075,worker,roman_urdu,gaya bhi tha dono almariyan jor ke kaam pura bhi kar dia tha chabi baji ke hath mein di thi ab 2000 baqaya hai aur wo kehti hain aap kaun,
+T075-worker-urdu,T075,worker,urdu,میں ان کے گھر کی تیسری منزل تک اپنے پاؤں سے چڑھا ہوں، ہوا میں اڑ کر نہیں گیا۔ دونوں الماریاں جوڑ کر چابی تک گھما کر دکھائی، کوئی پیچ باقی نہیں رہا۔ دو ہزار ابھی تک ان کی طرف نکلتے ہیں اور وہ کہتے ہیں تم آئے ہی نہیں تھے۔,amount_in_words;unusual
+T075-worker-mixed,T075,worker,mixed,bhai main us address pe pure 4 ghante raha hoon unka guard bhi witness hai dono cupboards ki assembling full done thi aur baqi 2000 abhi tak clear nahi hue,other_number;unusual
+T076-customer-english,T076,customer,english,"First it was 12000, then he showed me better wood and we both said yes to 14000. As for my side, 10000 has already left my bank in his direction, the slip is in my drawer.",unusual
+T076-customer-roman_urdu,T076,customer,roman_urdu,"14000 final tha, 10000 mein ne de diye",
+T076-customer-urdu,T076,customer,urdu,شروع میں بارہ ہزار کی بات تھی پھر دیودار کی لکڑی پر چودہ ہزار پر دونوں راضی ہو گئے دس ہزار میں نے ان کے بیٹے کے سامنے میز پر رکھے اور انہوں نے اٹھا کر جیب میں ڈالے بیٹے سے پوچھ لیں,amount_in_words;unusual
+T076-customer-mixed,T076,customer,mixed,front door ki deal 14000 pe lock thi aur 10000 ki payment main ne Eid se pehle kar di thi ab mujhe ye smajh nahi aa rahi ke mera naam complaint mein kyun hai,typo
+T076-worker-english,T076,worker,english,"The door is hung, locked and painted, my part of it is over. There is 3000 on top for the brass handles he picked from the catalogue, and of my money I have so far seen nothing but promises.",unusual
+T076-worker-roman_urdu,T076,worker,roman_urdu,darwaza lag gaya kaam khatam hai peetal ke handle ke 3000 upar se hain magar seth sahab ne abhi tak aik rupiya nahi diya,
+T076-worker-urdu,T076,worker,urdu,دروازہ مکمل، ہینڈل کے ۳۰۰۰ اضافی، پیسے ندارد,unusual
+T076-worker-mixed,T076,worker,mixed,"Sir door ka kaam 1 hafta pehle wrap up ho gaya, key bhi unhi ke paas hai. Branded lock un ki demand thi, us ka 3000 add hota hai. Lekin meri payment wala khana abhi tak khali hai, bas message seen ho jata hai",other_number;unusual
+T077-customer-english,T077,customer,english,He was due with the morning tea and rang my bell at dinner time and out of four shelves two are on the wall and two are lying behind my sofa,other_number;unusual
+T077-customer-roman_urdu,T077,customer,roman_urdu,"late aye, aadha kaam chor ke nikal gaye",
+T077-customer-urdu,T077,customer,urdu,میں غصہ نہیں کرتی مگر سن لیں، وقت کا یہ حال کہ ناشتے پر بلایا تھا اور رات کے کھانے پر آئے، کام کا یہ حال کہ اوپر والے تختے کی جگہ صرف دو سوراخ ہیں جن میں چڑیا گھونسلا بنا لے۔,other_number;unusual
+T077-customer-mixed,T077,customer,mixed,kitchen loft ka upar wala portion abhi pending hai aur ye log booking se agle din aye thay main ne koi ghalat baat nahi ki bas poocha tha ke complete kab hoga,
+T077-worker-english,T077,worker,english,"900 rupees is a small thing and I still have not seen it, but the way he spat on the floor next to my shoes, that I will take with me to the grave.",unusual
+T077-worker-roman_urdu,T077,worker,roman_urdu,mere 900 nahi diye upar se bachon ke samne kehta hai bahr nikl chor kahin ka,typo
+T077-worker-urdu,T077,worker,urdu,نو سو باقی ہیں، اوپر سے گالم گلوچ,amount_in_words
+T077-worker-mixed,T077,worker,mixed,"mazdoori ka last 900 poocha tou jawab mein slipper hawa mein ata nazar aya, main jhuk gaya warna seedha face pe lagta. Ye hai humari respect, aur wo 900 aaj bhi unki taraf baqi hai",unusual
+T078-customer-english,T078,customer,english,"The cancel came from him, not from me.",
+T078-customer-roman_urdu,T078,customer,roman_urdu,packing ho chuki thi chulha tak khol dia tha ke mobile baja aur gaari wale ki taraf se cancel ka tohfa aa gaya hum log carton pe beth ke bread khate rahe,unusual
+T078-customer-urdu,T078,customer,urdu,نکلنے سے ذرا پہلے گاڑی والے صاحب نے خود پیچھے ہٹ کر بکنگ پر کاٹا لگا دیا ہم نے تو چابیاں بھی مالک مکان کو دے دی تھیں,unusual
+T078-customer-mixed,T078,customer,mixed,"Booking cancelled by worker, ye mere phone ki screen pe likha hai, aap khud dekh lein. Main ne tou kisi button ko touch bhi nahi kiya tha ji, mera tou lunch bhi pack tha",
+T078-worker-english,T078,worker,english,"The truck died on the motorway with smoke pouring out of it. I never got as far as their street, and I closed the booking from my own phone so that they could find somebody else in time.",unusual
+T078-worker-roman_urdu,T078,worker,roman_urdu,mein ja nahi saka abba hospital mein thay is liye booking khud cancel ki,
+T078-worker-urdu,T078,worker,urdu,جس دن ان کا سامان اٹھنا تھا اس دن ہم نے والدہ کا جنازہ اٹھایا۔ میں ان کی گلی تک نہیں جا سکا اور بکنگ بھی اپنے ہاتھ سے کاٹ دی۔ اس میں میرا کیا قصور بنتا ہے جناب؟,unusual
+T078-worker-mixed,T078,worker,mixed,"engine seize tha, pohncha nahi, cancel maine kiya",
+T079-customer-english,T079,customer,english,4000 paid. Drawers still missing. Exam next week.,
+T079-customer-roman_urdu,T079,customer,roman_urdu,meri beti istri ke mez pe parh rahi hai kyun ke study table ki sirf tangein aur takhta bana hai darazon ka naam o nishan nahi aur us bande ko 4000 ginwa chuka hoon,unusual
+T079-customer-urdu,T079,customer,urdu,چار ہزار ان کو جا چکے ہیں اور میز ابھی تک آدھی بنی ہوئی ہے۔ کاریگر کہتا ہے لکڑی ختم ہو گئی، تو میں کیا کروں، جنگل لگاؤں؟,amount_in_words
+T079-customer-mixed,T079,customer,mixed,table ka kaam incomplte hai bhai keyboard tray aur 2 drawers missing hain 4000 transfer ho chuka hai receipt chahiye tou bhej dun,other_number;typo
+T079-worker-english,T079,worker,english,"The table is still waiting for its drawers, I do not hide it. The client changed the wood to teak in the middle, and teak does not cost what chipboard costs, that difference has to come on top.",unusual
+T079-worker-roman_urdu,T079,worker,roman_urdu,abhi kaam baqi hai ji daraaz rehte hain rail ka kharcha alag se hai kyun ke wo unhon ne baad mein bola tha,
+T079-worker-urdu,T079,worker,urdu,میز ابھی میری دکان میں بغیر درازوں کے بیٹھی ہے یہ میں مانتا ہوں اور جو موٹا شیشہ وہ اوپر رکھوانا چاہتے ہیں وہ میری مزدوری میں نہیں آتا اس کی قیمت انہیں الگ بھرنی ہو گی,unusual
+T079-worker-mixed,T079,worker,mixed,"table half ready, channel ka paisa extra hai",
+T080-customer-english,T080,customer,english,"From my hand to his hand, 6500, under the street light. And since we are counting, count my washing machine too, it went into that truck with a lid and came out without one.",unusual
+T080-customer-roman_urdu,T080,customer,roman_urdu,"6500 diye thay, almari ka sheesha tor dia",
+T080-customer-urdu,T080,customer,urdu,پینسٹھ سو روپے لے کر ڈرائیور نے سلام بھی کیا تھا اب کہتا ہے کچھ نہیں ملا دوسری طرف میری امی کی سلائی مشین جو چالیس سال سے چل رہی تھی اس شفٹنگ کے بعد ایک ٹانکا نہیں لگاتی,amount_in_words;other_number;unusual
+T080-customer-mixed,T080,customer,mixed,payment 6500 cash mein ho gayi thi truck ke paas hi us waqt 3 banday aur bhi khare thay aur fridge ka handle jo loading mein toot gaya us pe main ne kuch bola bhi nahi tha,other_number
+T080-worker-english,T080,worker,english,"We had fixed 6500. Every chair and every box is upstairs where she wanted it, the truck is empty, my wages however are still sitting in her purse.",unusual
+T080-worker-roman_urdu,T080,worker,roman_urdu,6500 tay hua tha char manzil seerhiyan charh ke saman pohnchaya kaam mukaml ho gaya mazdoori abhi tak nahi di larkon ki dihari mein ne udhaar le ke di hai,other_number;typo
+T080-worker-urdu,T080,worker,urdu,ساڑھے چھ ہزار طے، کام مکمل، پیسے غائب,amount_in_words
+T080-worker-mixed,T080,worker,mixed,"Sir 6500 ka fare lock tha, sofa se le kar shoe rack tak sab kuch 4th floor pe set kar dia. Ab payment ka reminder bhejta hoon tou reply mein sirf thumbs up aata hai, thumbs up se tou petrol nahi bharta",other_number;unusual
+T081-customer-english,T081,customer,english,4500 went from my hand into his and the AC still blows like a hair dryer so tell me which of us should be complaining here,unusual
+T081-customer-roman_urdu,T081,customer,roman_urdu,4500 diye thay AC phir bhi tandoor hai,unusual
+T081-customer-urdu,T081,customer,urdu,السلام علیکم۔ گزارش ہے کہ مستری صاحب کو ساڑھے چار ہزار روپے اسی وقت گن کر تھما دیے تھے، میری بیگم گواہ ہیں۔ اب رات کے دو بجے بچے پسینے میں اٹھ بیٹھتے ہیں کیونکہ مرمت کے باوجود اے سی صرف پنکھے کا کام دے رہا ہے۔,amount_in_words;other_number;unusual
+T081-customer-mixed,T081,customer,mixed,"Bhai maine to full 4500 cash dia tha, ab woh keh raha hai ke payment incomplete hai! Upar se cooling zero hai, service ka koi faida nahi hua.",
+T081-worker-english,T081,worker,english,"Sir, I did the job from the first screw to the last screw. But 2000 of my money is still sitting in his pocket.",unusual
+T081-worker-roman_urdu,T081,worker,roman_urdu,janab main gareeb admi hun roz kamata hun roz khata hun in sahab k AC ka sara kam mukmaal kr k dia ab jab bhi paiosn ka kehta hun to kehte hain kal kal mere 2000 rehte hain ab tk nahi mile,typo
+T081-worker-urdu,T081,worker,urdu,کام مکمل ہے دو ہزار نہیں ملے,amount_in_words
+T081-worker-mixed,T081,worker,mixed,yar customer bolta hai AC thanda nahi karta magar mera kaam complete tha ab wo isi bahane se mere 2000 daba ke baitha hai,unusual
+T082-customer-english,T082,customer,english,"Three and a half thousand, handed over personally.",amount_in_words
+T082-customer-roman_urdu,T082,customer,roman_urdu,"Main ne app mein 3500 likha hua hai aur karigar usay confirm hi nahi kar raha. Bhai apni jeb se nikal kar tere hath pe rakhe thay, bhool gaya kya?",unusual
+T082-customer-urdu,T082,customer,urdu,پینتیس سو روپے لے کر اس نے میرے سامنے گنے بھی تھے اور اب ایپ پر چپ سادھے بیٹھا ہے,amount_in_words;unusual
+T082-customer-mixed,T082,customer,mixed,dekhein ji pichle saal aik plumber mera tub tor ke gaya tha tab se main har cheez ka record rakhti hun is machine wale ko maine khud 12 tareekh ko 3500 rupees diye thay aur abhi tak us ne accept pe click nahi kiya pata nahi kis baat ka wait hai,other_number
+T082-worker-english,T082,worker,english,"Look, the deal for the motor was 5000. I got 3500 that evening, yes, I never denied it. The other 1500 has been ""next week, next week"" ever since, and the shopkeeper who gave me the motor on credit sits on my head every morning.",unusual
+T082-worker-roman_urdu,T082,worker,roman_urdu,5000 pe hath milaya tha 3500 aye or 1500 ka abi tak inztar kr rha hn allah pochy ga,typo;unusual
+T082-worker-urdu,T082,worker,urdu,طے پانچ ہزار ملے ۳۵۰۰ باقی ۱۵۰۰ غائب,amount_in_words;unusual
+T082-worker-mixed,T082,worker,mixed,"Bhai rate 5000 final hua tha, us mein se 3500 receive ho gaye. Baqi 1500 madam ki taraf hain, yaad dilao to unhein koi zaroori call aa jati hai.",unusual
+T083-customer-english,T083,customer,english,"I'm honestly exhausted. The fridge was ""repaired"" on Monday and by Wednesday the milk had turned again, same as before. That's 6000 rupees of my salary gone to this gentleman, and my mother's insulin is now sitting in the neighbour's fridge.",unusual
+T083-customer-roman_urdu,T083,customer,roman_urdu,6 hazar us ko pakraye or fridg ka hal wohi ka wohi hai dhoodh roz pht jata hai,amount_in_words;typo;unusual
+T083-customer-urdu,T083,customer,urdu,چھ ہزار دیے فریج پھر سے بند,amount_in_words
+T083-customer-mixed,T083,customer,mixed,"Aisi repairing ka kya faida? 2 din cooling ki aur phir tata bye bye. Meri taraf se 6000 ki payment clear hai, app mein dekh lein.",other_number;unusual
+T083-worker-english,T083,worker,english,yes okay I reached after Maghrib instead of noon but when I left that fridge was fully done thermostat relay everything nothing was pending,
+T083-worker-roman_urdu,T083,worker,roman_urdu,"Der sawer ho jati hai bhai, us din traffic jam tha is liye der se pohancha. Magar kaam adhura chor kar nahi gaya, sab nipta kar nikla tha.",unusual
+T083-worker-urdu,T083,worker,urdu,بات یہ ہے کہ گیارہ بجے کا وقت تھا اور میں تین بجے پہنچ سکا کیونکہ راستے میں بائیک پنکچر ہو گئی تھی مگر اس کے بعد میں نے پانی تک نہیں پیا اور فریج کا سارا کام اسی شام ختم کر کے اٹھا,other_number;unusual
+T083-worker-mixed,T083,worker,mixed,late zaroor hua magar repair complete kar di,
+T084-customer-english,T084,customer,english,arrived hours late and skipped the whole kitchen,unusual
+T084-customer-roman_urdu,T084,customer,roman_urdu,"Baji ne kaha tha subah ajaongi, dopehar dhal gai tab ja ke drawaza baja. Phir jaldi jaldi do kamre kar ke keh dia ke bas mera time khatam, bathroom or balcony jaisi thi waisi hi chor di. Mehman aa gaye or main sharam se pani pani.",other_number;typo;unusual
+T084-customer-urdu,T084,customer,urdu,صفائی ادھوری ہے، باتھ روم کو ہاتھ تک نہیں لگایا گیا۔ اور بلایا جمعے کو تھا، تشریف ہفتے کو لائیں!,unusual
+T084-customer-mixed,T084,customer,mixed,flat abhi bhi aadha ganda para hai windows untouched hain aur time ka to poochein hi mat lunch ke baad shuru kiya jab ke morning ka slot tha,unusual
+T084-worker-english,T084,worker,english,I cleaned every single room and the job was over by evening she checked it herself and nodded and then suddenly she starts calling me a thief and worse things in front of my daughter I have never been spoken to like that in fifteen years of work,other_number
+T084-worker-roman_urdu,T084,worker,roman_urdu,"Ghar sheeshay ki tarah chamka kar nikli thi, koi kona baqi nahi chora. Badlay mein kya mila? Baji ki gaaliyan.",unusual
+T084-worker-urdu,T084,worker,urdu,جھاڑو پونچھا دھلائی سب نمٹا دیا تھا پھر بھی انہوں نے میرے ساتھ وہ زبان استعمال کی جو میں آپ کو بتا بھی نہیں سکتی,unusual
+T084-worker-mixed,T084,worker,mixed,"Kaam complete tha, phir bhi mujh pe chillayi.",
+T085-customer-english,T085,customer,english,"Eight thousand, that was our word. He had barely opened his toolbox when he wanted 3000 on top of it!",amount_in_words;unusual
+T085-customer-roman_urdu,T085,customer,roman_urdu,janab faisla 8000 ka hua tha saaf saaf baat hui thi or phir achanak beech mein bolta hai ke 3000 ooper se dein ye kahan ka insaf hai ap log hi batain main tankhwah dar banda hun mahine ka akhir chal raha hai,
+T085-customer-urdu,T085,customer,urdu,طے آٹھ ہزار پھر تین ہزار مزید مانگے,amount_in_words
+T085-customer-mixed,T085,customer,mixed,deal 8000 me lock hui thi ab usko achanak yaad aya ke 3000 or chahiye bhai ye installtion hai ya auction,typo;unusual
+T085-worker-english,T085,worker,english,"Extra copper pipe, 3000. And everything is finished.",
+T085-worker-roman_urdu,T085,worker,roman_urdu,pipe 10 foot ka ata hai inka rasta 22 foot ka tha baqi copper asman se to nahi girta uska 3000 alag se para or AC laga kr chala kr inke hawale kr dia,other_number;unusual
+T085-worker-urdu,T085,worker,urdu,محترم، انہوں نے خود کہا تھا کہ یونٹ دوسری دیوار پر لگا دیں، اب وہاں تک پائپ ہوا میں تو نہیں جائے گا۔ اس اضافی پائپ اور بریکٹ کے ۳۰۰۰ الگ بنتے ہیں۔ باقی اے سی لگ چکا، چل رہا ہے، میری طرف سے ایک پیچ بھی باقی نہیں۔,unusual
+T085-worker-mixed,T085,worker,mixed,"Sir ye overcharging nahi hai, material ka bill hai! Extra pipe aur wire 3000 ke lage, maine receipt bhi dikhai. Installation meri side se done hai.",
+T086-customer-english,T086,customer,english,my new kitchen floor has a crack running right across it where he dragged the fridge and for this honour I paid him 12000,
+T086-customer-roman_urdu,T086,customer,roman_urdu,Fridge kheecnha to neeche ki tile tukre tukre. 12 hazaar fees bhi le gaya aur mera farsh bhi kha gaya!,amount_in_words;typo;unusual
+T086-customer-urdu,T086,customer,urdu,میں نے اس شخص کو پورے بارہ ہزار روپے ادا کیے ہیں، رسید ایپ میں موجود ہے۔ مگر جو نقصان وہ کر گیا ہے اس کا حساب کون دے گا؟ کچن کی الماری کا شیشہ چکنا چور پڑا ہے اور بچے ننگے پاؤں پھرتے ہیں۔,amount_in_words
+T086-customer-mixed,T086,customer,mixed,12000 payment ki usne cabinet ka glass tora,
+T086-worker-english,T086,worker,english,I did not break any tile that crack is older than my career I put the new compressor in and closed the job the same night and since then I am chasing my wages like a beggar while they give me lectures about floors,unusual
+T086-worker-roman_urdu,T086,worker,roman_urdu,compressor lag gaya kaam khatam paise nahi diye,
+T086-worker-urdu,T086,worker,urdu,کام اپنی طرف سے مکمل کر کے دیا تھا اب شیشے کا بہانہ بنا کر میری مزدوری پر سانپ بن کر بیٹھے ہیں,unusual
+T086-worker-mixed,T086,worker,mixed,"Sheesha pehle se cracked tha, mera us se koi lena dena nahi. Compressor change, gas charge, job over 1 din mein. Lekin meri mehnat ki payment? Abhi tak sirf ""dekhte hain, dekhte hain"".",other_number;unusual
+T087-customer-english,T087,customer,english,"Her day started at eleven, not at nine as we had fixed. And the rice? You could have built a wall with it.",other_number;unusual
+T087-customer-roman_urdu,T087,customer,roman_urdu,rozana late ati thi or salan me nmaak itna k kutta b na khaye sach bata rhi hun,typo;unusual
+T087-customer-urdu,T087,customer,urdu,ہم نے کسی سے بدتمیزی نہیں کی بس اتنا پوچھا تھا کہ بی بی آپ کو صبح کا کہا تھا اور آپ دوپہر کو کیوں آئی ہیں اور یہ روٹیاں ادھر سے جلی ادھر سے کچی کون کھائے گا بس اس پر وہ ناراض ہو گئیں,unusual
+T087-customer-mixed,T087,customer,mixed,"Khana bilkul tasteless, aur aati hamesha late thi.",
+T087-worker-english,T087,worker,english,she threw the plate near my feet and screamed that people like me should stay in the gutter and after all that my salary is still not given,
+T087-worker-roman_urdu,T087,worker,roman_urdu,"Main ne us ghar ka chulha apna samajh ke jalaya. Sahab ne mere sath jo lehja rakha wo koi apne janwar se bhi nahi rakhta, sab ke samne zaleel kiya. Tankhwah aaj tak haath nahi lagi, naam lo to darwaza band.",unusual
+T087-worker-urdu,T087,worker,urdu,گالیاں مفت میں ملیں تنخواہ ابھی تک نہیں,unusual
+T087-worker-mixed,T087,worker,mixed,uncle ne mujhe jahil bola wo b 2 martaba guests ke samne or mera pay abi tk nahi mila pendign hai please help karein,other_number;typo
+T088-customer-english,T088,customer,english,"I have three ACs. One got washed, the other two are still wearing last year's dust. My 2500 is already with him.",other_number;unusual
+T088-customer-roman_urdu,T088,customer,roman_urdu,2500 diye teen mein se aik AC dhoya,other_number;unusual
+T088-customer-urdu,T088,customer,urdu,بیٹا میں بوڑھی عورت ہوں، مجھے بٹن دبانا بھی نواسے نے سکھایا ہے۔ کاریگر نے لکھ دیا کہ کام ہو گیا، حالانکہ اوپر والے کمروں کے اے سی کا ڈھکن تک نہیں کھلا۔ پچیس سو میں اس کے ہاتھ پر رکھ چکی ہوں، اللہ دیکھ رہا ہے۔,amount_in_words;unusual
+T088-customer-mixed,T088,customer,mixed,usne app pe done press kr dia lekin kaam to half bhi nahi hua bedroom wala AC waise ka waisa hai or meri payemnt 2500 ja chuki hai,typo
+T088-worker-english,T088,worker,english,all her machines were opened washed dried and put back and I even wiped the water from her floor so when I pressed that button I was not lying there was nothing left to do maybe she wanted me to wash the clouds too,unusual
+T088-worker-roman_urdu,T088,worker,roman_urdu,"Kaam poora kiya tha, qasam se poora.",
+T088-worker-urdu,T088,worker,urdu,تینوں اے سی کی سروس میں نے مکمل کی تھی اب کوئی نہ مانے تو میں کیا کر سکتا ہوں,other_number
+T088-worker-mixed,T088,worker,mixed,"Dekho ji, main jab tak last filter fit na kar dun tools pack nahi karta. Us din bhi last filter lagaya, phir bag uthaya. Job wrapped up thi, baqi un ki marzi.",unusual
+T089-customer-english,T089,customer,english,"We kept the washing machine pulled out in the middle of the bathroom the whole day and not even his shadow appeared. I even moved my dentist to another week for this! And mind you, the 1000 advance had already been sent to him that same morning.",unusual
+T089-customer-roman_urdu,T089,customer,roman_urdu,hazar rupay advance le kr banda eid ka chand ho gaya intezar krte krte sham ho gai machine wahin ki wahin,amount_in_words;unusual
+T089-customer-urdu,T089,customer,urdu,ہزار روپے دیے مگر وہ آیا ہی نہیں,amount_in_words
+T089-customer-mixed,T089,customer,mixed,"Bhai sahab maine 1000 online bheja tha advacne mein. Uske baad na koi aya, na koi gaya. Ab woh keh raha hai ke main aya tha? Kis planet pe?",typo
+T089-worker-english,T089,worker,english,ask the guard at the gate he wrote my name in his register and I stood outside that green door pressing the bell like a fool,unusual
+T089-worker-roman_urdu,T089,worker,roman_urdu,"Main gaya tha bhai! 4 baje un ke darwaze pe khara tha, andar se kisi ne jawab nahi diya.",other_number
+T089-worker-urdu,T089,worker,urdu,ان کی بلی تک مجھے پہچانتی ہے آدھا گھنٹہ ان کی سیڑھیوں پر اوزار لے کر بیٹھا رہا گلی کی تصویر بھی کھینچی تھی پھر پڑوسن نے کہا کہ وہ لوگ تو بازار گئے ہیں اب بتائیں اس میں میرا کیا قصور ہے,unusual
+T089-worker-mixed,T089,worker,mixed,doorbell bajai thi main ne gate locked tha,unusual
+T090-customer-english,T090,customer,english,one hour before the guests she presses cancel and leaves me with a mop in my wedding clothes she never set foot in this house,other_number;unusual
+T090-customer-roman_urdu,T090,customer,roman_urdu,"Suniye, kasoor kis ka hai ye to app khud bata rahi hai. Bokking unhon ne cancel ki, main ne nahi. Subah se shaam ho gai, na khud ain na kisi or ko bheja, or mujhe shadi wale ghar me akeli jharu lagani pari. Buhat dukh hua.",typo
+T090-customer-urdu,T090,customer,urdu,اس نے منسوخ کیا، شکل تک نہیں دکھائی۔,unusual
+T090-customer-mixed,T090,customer,mixed,cancellation unki side se aayi thi aur ghar pe bhi koi nahi pohncha to phir ye complaint mujh pe kyun,
+T090-worker-english,T090,worker,english,"Yes, I cancelled it. After this man told me on the phone that he would drag me by the hair, would you still go and clean for him?",unusual
+T090-worker-roman_urdu,T090,worker,roman_urdu,booking maine hi khatam ki thi lekin majboori me baji phone pe itna ganda bol rhi thin k kaan jal gaye,unusual
+T090-worker-urdu,T090,worker,urdu,میں بیوہ ہوں، تین گھروں میں کام کرتی ہوں، آج تک کسی نے اونچی آواز میں بات نہیں کی۔ انہوں نے فون پر مجھے چور کہا اور میری ماں تک کو نہیں بخشا۔ پھر میں نے خود ہی اس بکنگ سے ہاتھ کھینچ لیا، اور دوبارہ بھی یہی کروں گی۔,other_number;unusual
+T090-worker-mixed,T090,worker,mixed,insult hui to cancel maine kar diya,
+T091-customer-english,T091,customer,english,we are decent people we settled on 6000 with the cook a week before the function and the same 6000 was given to him in an envelope while he was washing his hands now he has some story about coal and chicken that nobody had heard before,
+T091-customer-roman_urdu,T091,customer,roman_urdu,6000 zuban di thi 6000 hi diye,unusual
+T091-customer-urdu,T091,customer,urdu,چھ ہزار پر بات پکی ہوئی تھی۔ اتنے ہی ادا کر دیے، اب کھاتہ بند سمجھیں۔,amount_in_words
+T091-customer-mixed,T091,customer,mixed,"Rate lock tha 6000 pe, screenshot bhi hai. Aur woh 6000 uske hath mein gaya, meri sister ne khud dehka. Ab ye naya bill kidher se nikal aya yar?",typo;unusual
+T091-worker-english,T091,worker,english,"They said forty guests, sixty sat down. Twenty more plates don't cook themselves: that is 1800 on top, and not one rupee of that 1800 has reached me.",other_number;unusual
+T091-worker-roman_urdu,T091,worker,roman_urdu,gosht or koyla dobara mangwana para 1800 mera apna laga jo rate me shaiml nai tha or wo ab tk nahi mila smajh nai ati kis se mangun,typo
+T091-worker-urdu,T091,worker,urdu,دیگ بڑی ہو تو خرچہ بھی بڑا ہوتا ہے اضافی سامان کے ۱۸۰۰ میری جیب سے گئے اور ابھی تک میری جیب میں لوٹے نہیں,unusual
+T091-worker-mixed,T091,worker,mixed,"Sir main simple banda hun, seedhi baat karta hun. Menu mein 2 dishes thi, phir function wale din unhon ne kheer aur kebab bhi add karwa diye. Us extra kaam ka 1800 banta hai aur woh 1800 mujhe nahi diya gaya, bas itni si baat hai.",other_number
+T092-customer-english,T092,customer,english,my 2000 reached him he never reached here,unusual
+T092-customer-roman_urdu,T092,customer,roman_urdu,"2000 peshgi di thi freezer ke liye. Aaj kal aaj kal karta raha magar aaya nahi, mera to ab dil hi uth gaya hai.",
+T092-customer-urdu,T092,customer,urdu,ایڈوانس کے دو ہزار اس کی جیب میں ہیں اور میرا فریزر آج بھی اس کی راہ دیکھ رہا ہے ایک بار بھی ہماری چوکھٹ پر قدم نہیں رکھا,amount_in_words;unusual
+T092-customer-mixed,T092,customer,mixed,"Meri request sirf itni hai ke payment record ko theek kiya jaye. Maine 2000 online transfer kiye, scrennshot attached hai, aur woh bola main 5 baje aa raha hun. Paanch baje, chhe baje, raat ho gai, banda ghayab. Kabhi aaya hi nahi, phir bhi record pe silent hai.",other_number;typo
+T092-worker-english,T092,worker,english,"I have no quarrel about the 2000, I got it. What hurts is being called a no-show when I was standing at their gate with the gas gauge in my hand.",unusual
+T092-worker-roman_urdu,T092,worker,roman_urdu,2000 mujhe mil gaye thay is se inkar nahi lekin ye kehna k main aya nahi ye sarasar ghalat hai main unke ghar gaya tha biijli nahi thi or freezer bina bijli k check nahi hota main ne khud unke bhai se bat ki thi,typo
+T092-worker-urdu,T092,worker,urdu,دو ہزار ملے اور میں گیا بھی تھا,amount_in_words
+T092-worker-mixed,T092,worker,mixed,advance 2000 receive hua tha main deny nahi karta aur unki gali ke har dog ne mujh pe bhaunka hai phir bhi kehte hain visit nahi hui,unusual
+T093-customer-english,T093,customer,english,after his great repair the spinner sounds like a helicopter and refuses to turn and the water from his loose pipe has ruined the carpet in my lounge,unusual
+T093-customer-roman_urdu,T093,customer,roman_urdu,"Spinner phir kharab, upar se carpet bhi barbaad.",
+T093-customer-urdu,T093,customer,urdu,مشین ٹھیک کروائی تھی یا مصیبت خریدی تھی سمجھ نہیں آتا کپڑے ویسے ہی ٹپکتے نکلتے ہیں جیسے پہلے نکلتے تھے اور اس نے مشین کھسکاتے ہوئے دیوار کا نلکا توڑ کر الگ کر دیا جس سے سارا غسل خانہ تالاب بن گیا,unusual
+T093-customer-mixed,T093,customer,mixed,"Repair ke 3 din baad machine dobrara dead! Aur jo mera dryer sath para tha uska dhakkan bhi tor gaya, sorry tak nahi bola. Kaisa mistri hai ye?",other_number;typo
+T093-worker-english,T093,worker,english,"Kindly note that the spinner was running when I handed it back, and the lady herself dried a school uniform in it. So the work was complete, in full. The 1200, however, is still living in her purse and I would like it to move to mine.",unusual
+T093-worker-roman_urdu,T093,worker,roman_urdu,kam to pura kr k dia tha ab 1200 dete hue inki jan nikalti hai roz kal pe taal dete hain,unusual
+T093-worker-urdu,T093,worker,urdu,کام ختم، بارہ سو باقی، صبر ختم۔,amount_in_words;unusual
+T093-worker-mixed,T093,worker,mixed,machine ka kaam complete hai aur mujhe 1200 abhi tak nahi mile koi mujhe bataye ke main kis office mein jaun,
+T094-customer-english,T094,customer,english,"My husband took a spoon of that daal and quietly ordered a burger. Half raw, half salt. That is my whole review of her cooking.",unusual
+T094-customer-roman_urdu,T094,customer,roman_urdu,salan jala hua roti kachi bilkul bekar khana,
+T094-customer-urdu,T094,customer,urdu,پانچ دن کا کھانا تھا اور پانچوں دن ایک ہی کہانی۔ کبھی گوشت میں خون نظر آ رہا ہے، کبھی چاول لیس دار۔ میری ساس نے تو صاف کہہ دیا کہ اس سے اچھا تو ہم بھوکے رہ لیتے۔ ایسے پکانے کو کوئی پکانا نہیں کہتا۔,other_number;unusual
+T094-customer-mixed,T094,customer,mixed,honestly quality itni low thi ke birynai wali plate kisi ne khatam nahi ki sab ne baad me toast khaya,typo
+T094-worker-english,T094,worker,english,I was late on the first day because the bus broke down I accept that but the chicken and oil I bought for 900 is separate from my cooking charges,
+T094-worker-roman_urdu,T094,worker,roman_urdu,"Ghari ne dhoka diya, subah ki jagah zohar pe pohanchi, maaf karein. Lekin masalay aur ghee ka 900 meri pakwai mein nahi aata, wo alag hai.",unusual
+T094-worker-urdu,T094,worker,urdu,دیر ہوئی مانتی ہوں سودے کے ۹۰۰ الگ,
+T094-worker-mixed,T094,worker,mixed,dekhein ji ghar me kuch tha hi nahi na pyaz na tel to maine apne paison se groceries uthai jo 900 ki ayi thi ye cooking fee se bahar ki cheez hai aur haan timing ka blame main leti hun 9 baje ka kaha tha aur 11 baje pohnchi rickshaw hi nahi mil raha tha,other_number;unusual
+T095-customer-english,T095,customer,english,"We shook hands on 3500. By evening his figure had grown to 5500, and when I said no he told me I would regret it.",unusual
+T095-customer-roman_urdu,T095,customer,roman_urdu,"Sofe or qaleen ki dhulai 3500 me tay hui thi, likha hua hai. Akhir me janab ne 5500 mang liye or jab main ne sawal kia to oonchi awaz me gali de kar bola ke paise nikalo. Ghar me bachiyan thin, sehm gayin.",
+T095-customer-urdu,T095,customer,urdu,ساڑھے تین ہزار طے تھے ساڑھے پانچ ہزار مانگنے لگا اور انکار پر مجھے پورے محلے کے سامنے ذلیل کیا,amount_in_words
+T095-customer-mixed,T095,customer,mixed,3500 final tha 5500 maanga plus galiyan di,
+T095-worker-english,T095,worker,english,"Price was 5500, not 3500. 2000 still unpaid.",
+T095-worker-roman_urdu,T095,worker,roman_urdu,bhai 5500 pe haan inhon ne khud ki thi sofa b tha qaelen b tha ab mere 2000 kha kar masoom ban rahe hain,typo;unusual
+T095-worker-urdu,T095,worker,urdu,سات سیٹوں کا صوفہ اور دو بڑے قالین تھے اسی لیے ۵۵۰۰ کی بات ہوئی تھی اور انہوں نے سر ہلا کر کہا تھا ٹھیک ہے اب میرے ۲۰۰۰ روک کر کہتے ہیں کہ شکایت کرو جہاں کرنی ہے تو میں نے یہاں کر دی,other_number;unusual
+T095-worker-mixed,T095,worker,mixed,customer ki memory weak hai agreement 5500 ka tha 3500 ka nahi aur baqi ka 2000 shayad unke dream mein pay hua hai mujhe to nahi mila,unusual
+T096-customer-english,T096,customer,english,the outdoor unit is still hanging on a rope in my balcony that is where he left things and yes we had settled the rate before he touched a single screw,unusual
+T096-customer-roman_urdu,T096,customer,roman_urdu,"Pump ke ilzam se mera koi taluq nahi, meri baat sunein. Rate pehle din hi tay ho gaya tha or AC abhi tak doosre kamre me nahi laga, pipe bahar latak rahe hain or kaam beech manjhdhar me para hai. Garmi se dimagh phat raha hai.",unusual
+T096-customer-urdu,T096,customer,urdu,ریٹ طے تھا، کام ادھورا چھوڑ دیا۔,
+T096-customer-mixed,T096,customer,mixed,shfiting half way pe ruk gai hai andar wala unit laga hi nahi jab ke paise pehle se fix thay koi hidden baat nahi thi,typo
+T096-worker-english,T096,worker,english,my vacuum pump is how I feed my children and now it is a box of loose parts because his son used it as a stool and fell down with it and on top of this they have not given me my money for the day not even tea,unusual
+T096-worker-roman_urdu,T096,worker,roman_urdu,mera pump tora or mazdoori b nahi di,
+T096-worker-urdu,T096,worker,urdu,میرا گیج سیٹ ان کے گھر میں سلامت گیا تھا، ٹکڑوں میں واپس نکلا۔ اور میری مزدوری؟ وہ ابھی تک صرف وعدوں میں ہے۔,unusual
+T096-worker-mixed,T096,worker,mixed,"Meri drill machine unke bache ne 3 manzil neeche phenk di, wo total damgae hai. Meri payment bhi nahi mili, koi date tak nahi de raha.",other_number;typo
+T097-customer-english,T097,customer,english,she cursed my mother and left halfway through,
+T097-customer-roman_urdu,T097,customer,roman_urdu,"Us ke munh se apne hi ghar mein aisi baatein sunni parin jo main dohra nahi sakti. Pocha baalti mein para reh gaya, adha farsh waise ka waisa hai.",unusual
+T097-customer-urdu,T097,customer,urdu,جب میں نے کہا کہ سیڑھیاں رہ گئی ہیں تو اس نے جھاڑو میری طرف پھینکا اور چیخ کر بولی کہ خود کر لو۔ سیڑھیاں آج بھی ویسی ہی ہیں، چھت بھی نہیں دھلی۔ میں دل کی مریضہ ہوں، میرے ہاتھ کانپ رہے تھے۔,
+T097-customer-mixed,T097,customer,mixed,attitude aisa tha jaise main uski servant hun language bilkul third class gaali ke baghair baat nahi aur bathrrom usne touch bhi nahi kiya kaam wahin chor dia,typo;unusual
+T097-worker-english,T097,worker,english,Ask her what word she used for me and my caste. I won't write it here. My 1500 for the week she has also kept for herself.,unusual
+T097-worker-roman_urdu,T097,worker,roman_urdu,me kam wali hun janwra nahi hun us aurat ne mujhe dhaka dia or kaha k nikal ja mere ghar se or mere 1500 b nahi diye bache ghar pe bhukay baithe hain main kis k paas jaun allah ka wasta koi sunay,typo
+T097-worker-urdu,T097,worker,urdu,پندرہ سو دبا لیے، اوپر سے بدزبانی کی۔,amount_in_words;unusual
+T097-worker-mixed,T097,worker,mixed,mam ne mujhe 2 bar stupid kaha aur finger dikha ke warning di ke police bula lungi aur mera 1500 bhi hold pe rakha hua hai,other_number
+T098-customer-english,T098,customer,english,This man has never seen the inside of my house. I don't even know if he is tall or short.,unusual
+T098-customer-roman_urdu,T098,customer,roman_urdu,koi nahi aya bhai koi nahi aya main pura din ghar pe thi mera beta b ghar pe tha,
+T098-customer-urdu,T098,customer,urdu,میں نے اس دن دفتر سے چھٹی لی تھی اور صبح نو بجے سے کرسی دروازے کے پاس رکھ کر بیٹھا رہا دودھ والا آیا ڈاک والا آیا اور نہیں آیا تو بس وہ نہیں آیا جس کے لیے چھٹی لی تھی,other_number;unusual
+T098-customer-mixed,T098,customer,mixed,"Wroker sirf app mein dekha, ghar pe nahi.",typo;unusual
+T098-worker-english,T098,worker,english,I was there from ten till half past eleven and I installed the full machine inlet drain level everything complete and now he says nobody came,other_number
+T098-worker-roman_urdu,T098,worker,roman_urdu,"Ajeeb baat hai, jis ghar mein main ne beth kar chai pi, wahan ke log kehte hain ke main aya hi nahi! Un ki machine meri lagai hui hai, pehla chakkar bhi main ne chala kar dikhaya. Us ke baad kaam mein kuch bacha nahi tha.",unusual
+T098-worker-urdu,T098,worker,urdu,گیا بھی تھا اور کام پورا بھی کیا,
+T098-worker-mixed,T098,worker,mixed,"Unki kitchen ki tiles blue hain, fridge pe magnet laga hai. Ghar ke andar gaye baghair kaise pata? Machine fit karke, test karke, full ready chor ke nikla tha.",unusual
+T099-customer-english,T099,customer,english,"I waited, I called, I waited again. He never came. So in the evening I cancelled the booking myself, which I think any sane person would do. My mother-in-law is still keeping her medicines in a bucket of ice, if that helps you understand my mood.",
+T099-customer-roman_urdu,T099,customer,roman_urdu,wo aya nahi to booking maine cancel ki,
+T099-customer-urdu,T099,customer,urdu,انتظار کی بھی حد ہوتی ہے۔ سارا دن اس کی ایک دستک نہ ہوئی تو بکنگ میں نے ہی منسوخ کر دی۔,unusual
+T099-customer-mixed,T099,customer,mixed,mere liye to woh ghost nikla sara din online dikhta raha ghar pe kabhi nahi to phir cancel ka butotn maine hi dabaya,typo;unusual
+T099-worker-english,T099,worker,english,I was at her door at four instead of noon because my last customer's compressor would not let me go but by then she had already killed the booking,other_number;unusual
+T099-worker-roman_urdu,T099,worker,roman_urdu,"Main der se pohancha tha, maanta hun, barish thi. Lekin cancel to unhon ne kiya, main ne nahi!",
+T099-worker-urdu,T099,worker,urdu,جی ہاں وقت پر نہیں پہنچ سکا سڑک پر جلوس نکلا ہوا تھا مگر جب پسینے میں شرابور دیر سے ان کے دروازے پر پہنچا تو پتا چلا کہ بیگم صاحبہ بکنگ کا قصہ پہلے ہی تمام کر چکی ہیں اب سارا الزام مجھ پر ڈالا جا رہا ہے,unusual
+T099-worker-mixed,T099,worker,mixed,"Main late pohancha, booking unhon ne cancel ki.",
+T100-customer-english,T100,customer,english,"He gave me his word at 3500, then his word went up to 5500, and when I didn't smile he cancelled on me.",unusual
+T100-customer-roman_urdu,T100,customer,roman_urdu,3500 me bat pakki thi phir 5500 mang liye main ne mana kia to us ne khud hi boking cnacel kar di or ab mazloom bana phirta hai,typo
+T100-customer-urdu,T100,customer,urdu,طے ۳۵۰۰ مانگے ۵۵۰۰ پھر منسوخ کر گیا,
+T100-customer-mixed,T100,customer,mixed,"Mera AC 1.5 ton ka hai, koi plane ka engine nahi. Pehle 3500 pe done hua, phir mera area sun kar uski demand 5500 pe jump kar gai. Maine kaha bhai agreement yaad karo, to janab ne app khol kar khud booking hi ura di.",other_number;unusual
+T100-worker-english,T100,worker,english,I closed the booking from my side I am not hiding it the leak was inside the coil and the coil needs a new part for 2000 which is not in the service price I told them politely and they wanted it free so what should I do buy it from my own kitchen money,unusual
+T100-worker-roman_urdu,T100,worker,roman_urdu,"2000 ka part alag, cancel main ne kia.",
+T100-worker-urdu,T100,worker,urdu,گیس کا پرزہ درخت پر نہیں اگتا اس کے دو ہزار الگ سے لگنے تھے وہ نہیں مانے تو میں نے معذرت کر کے بکنگ ختم کر دی,amount_in_words;unusual
+T100-worker-mixed,T100,worker,mixed,"Valve ka 2000 service se extra lagta hai, ye mera rule nahi, market ka rule hai. Customer ne no bola, to cancel ka faisla mera tha.",unusual

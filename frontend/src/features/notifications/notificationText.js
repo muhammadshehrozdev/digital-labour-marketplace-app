@@ -7,7 +7,14 @@ export const BOOKING_TYPES = Object.freeze([
 ]);
 // Module 5: price terms and payment records. Their texts are in wage.notify.<type>.
 export const WAGE_TYPES = Object.freeze(['terms_proposed', 'terms_agreed', 'payment_recorded', 'payment_confirmed', 'payment_disputed']);
-export const notificationTextKey = (type) => (WAGE_TYPES.includes(type) ? `wage.notify.${type}` : BOOKING_TYPES.includes(type) ? `booking.notify.${type}` : `workerx.notifications.types.${type}`);
+// Module 8: photos of the work. Their texts are in record.notify.<type>.
+export const RECORD_TYPES = Object.freeze(['work_photo_added', 'work_photo_removed']);
+// Module 9: cases. Their texts are in cases.notify.<type>.
+export const CASE_TYPES = Object.freeze(['case_opened', 'case_answered', 'case_question', 'case_withdrawn', 'case_decided']);
+// Module 10: arrivals and safety. Their texts are in visits.notify.<type>; the first two have one text for each reason code.
+export const VISIT_TYPES = Object.freeze(['worker_arrived', 'arrival_answered', 'safety_report_closed']);
+const visitTextKey = (type, reason) => (type === 'safety_report_closed' ? `visits.notify.${type}` : `visits.notify.${type}.${reason ?? (type === 'worker_arrived' ? 'please_confirm' : 'yes')}`);
+export const notificationTextKey = (type, reason) => (VISIT_TYPES.includes(type) ? visitTextKey(type, reason) : CASE_TYPES.includes(type) ? `cases.notify.${type}` : RECORD_TYPES.includes(type) ? `record.notify.${type}` : WAGE_TYPES.includes(type) ? `wage.notify.${type}` : BOOKING_TYPES.includes(type) ? `booking.notify.${type}` : `workerx.notifications.types.${type}`);
 
 function bookingLink(n, role) {
   const id = n.params?.bookingId ? encodeURIComponent(n.params.bookingId) : null;
@@ -20,7 +27,8 @@ function bookingLink(n, role) {
 
 // Where a notification leads (the place where the person can act on it). role: the reader's role.
 export function notificationLink(n, role = 'worker') {
-  if (BOOKING_TYPES.includes(n.type) || WAGE_TYPES.includes(n.type)) return bookingLink(n, role);
+  if (CASE_TYPES.includes(n.type)) return n.params?.caseId ? `${bookingLink(n, role)}/cases/${encodeURIComponent(n.params.caseId)}` : bookingLink(n, role);
+  if ([...BOOKING_TYPES, ...WAGE_TYPES, ...RECORD_TYPES, ...VISIT_TYPES].includes(n.type)) return bookingLink(n, role);
   if (n.type.startsWith('identity_')) return '/worker/profile/edit?section=about';
   const skill = n.params?.skillId ? `&skill=${encodeURIComponent(n.params.skillId)}` : '';
   return `/worker/profile/edit?section=proof${skill}`;
@@ -30,5 +38,5 @@ export const NOTIFICATION_POLL_MS = 60000; // once a minute, no websockets
 
 // The tone of the little dot / icon: good news green, problems red.
 const GOOD = ['terms_agreed', 'payment_confirmed', 'identity_verified', 'evidence_approved', 'booking_accepted', 'booking_completed', 'review_received', 'review_reply', 'review_restored', 'review_requested'];
-const NEUTRAL = ['terms_proposed', 'payment_recorded', 'booking_requested', 'booking_confirm_request', 'review_reminder', 'dispute_decided', 'booking_declined', 'booking_expired'];
+const NEUTRAL = ['worker_arrived', 'arrival_answered', 'safety_report_closed', 'case_answered', 'case_withdrawn', 'case_decided', 'work_photo_added', 'terms_proposed', 'payment_recorded', 'booking_requested', 'booking_confirm_request', 'review_reminder', 'dispute_decided', 'booking_declined', 'booking_expired'];
 export const notificationTone = (type) => (GOOD.includes(type) ? 'success' : NEUTRAL.includes(type) ? 'info' : 'danger');

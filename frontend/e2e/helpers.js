@@ -151,6 +151,13 @@ export async function uploadProof(page, { skillId = 'elec_wiring', seed = 1, typ
   return (await res.json()).evidence._id;
 }
 
+// Module 10: an accepted booking needs an arrival before the worker's "Work done". Without a code and without a place, through the API;
+// the arrival itself has its own tests (module10.e2e.js).
+export async function arrive(worker, bookingId) {
+  const res = await worker.page.request.post(`/api/bookings/${bookingId}/check-in`, { data: { clientId: crypto.randomUUID(), noCode: 'other', readingProblem: 'skipped' } });
+  expect(res.ok(), await res.text()).toBe(true);
+}
+
 // The wordmark: the full name as one element, one weight (700), and the colour of its
 // logo (dark text on light surfaces, light text on dark ones). Checks every visible wordmark on the page.
 export async function checkWordmarks(page, lang, label) {

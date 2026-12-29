@@ -207,7 +207,7 @@ const EXPORTS = {
       const range = dateRange(from, to);
       if (range) filter.createdAt = range;
       return Booking.find(filter)
-        .select('code skillId category region status createdAt completedAt terms.agreed.unit terms.agreed.total terms.agreed.agreedAt payments.kind payments.amount payments.status payments.paidOn paymentState synthetic')
+        .select('code skillId category region status createdAt completedAt terms.agreed.unit terms.agreed.total terms.agreed.agreedAt payments.kind payments.amount payments.status payments.paidOn payments.decision paymentState synthetic')
         .sort({ createdAt: 1, _id: 1 })
         .limit(EXPORT_MAX_ROWS + 1)
         .lean();

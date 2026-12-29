@@ -51,6 +51,9 @@ export default defineConfig({
         // Many synthetic accounts are created in one run; the limits themselves are tested in the backend suite.
         AUTH_RATE_LIMIT: '1000',
         UPLOAD_RATE_LIMIT: '1000',
+        CHECK_RATE_LIMIT: '1000',
+        // Module 8: a fixed key for the seals of the e2e database only (32 bytes, base64; never used anywhere else)
+        SEAL_KEY: Buffer.alloc(32, 8).toString('base64'),
       },
     },
     {

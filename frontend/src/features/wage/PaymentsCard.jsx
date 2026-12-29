@@ -4,12 +4,13 @@
 // edited or deleted; a mistake is disputed and recorded again. The server decides the buttons (paymentActions).
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { CalendarCheck, CalendarDays, Check, Flag, Plus, Printer, Wallet } from 'lucide-react';
+import { CalendarCheck, CalendarDays, Check, Flag, Gavel, Plus, Printer, ShieldQuestion, Wallet } from 'lucide-react';
 import API from '../../api';
 import { Alert, Badge, Button, ConfirmDialog, Dialog, MaskedField, RadioCardGroup, TextArea, TextField, useToast } from '../../components/ui';
 import { useT } from '../../i18n';
 import { apiError, apiFieldErrors } from '../../utils/apiErrors';
 import { pktDay } from '../booking/bookingText';
+import { casePath, decisionText, problemPath } from '../cases/caseText';
 import ListenButton from './ListenButton';
 import { amountOf, summaryLine } from './wageLogic';
 import { KIND_ICONS, METHOD_ICONS, REASON_ICONS, RECORD_LOOK, STATE_LOOK, dayDate, rupees, spokenRupees } from './wageText';
@@ -118,6 +119,7 @@ export default function PaymentsCard({ booking: b, viewer, onChanged, recordPath
   if (!s) return null;
   const actions = b.paymentActions ?? { record: false, respond: [] };
   const money = (n) => rupees(t, formatNumber, n);
+  const caseOf = (p) => (b.cases ?? []).find((c) => c.status === 'open' && c.payment === String(p._id));
   const done = (fresh, key) => {
     setOpen(null);
     toast.show({ tone: 'success', title: t(key) });
@@ -165,6 +167,10 @@ export default function PaymentsCard({ booking: b, viewer, onChanged, recordPath
                   <Badge tone={look.tone} icon={look.icon}>{t(`wage.record.${p.status}`)}</Badge>
                 </div>
                 {p.status === 'disputed' && <p className={styles.muted}>{t('wage.pay.disputedBecause', { reason: t(`wage.pay.reasons.${p.disputeReason}`) })}{p.disputeNote && <> · <span dir="auto">{p.disputeNote}</span></>}</p>}
+                {/* Module 9: an admin's decision (the record itself never changes), the open case, or the button to ask */}
+                {p.decision && <p className={styles.recordText}><Gavel size={18} aria-hidden="true" /> <strong>{decisionText(t, money, p.decision)}</strong></p>}
+                {caseOf(p) && <Link to={casePath(viewer, b._id, caseOf(p)._id)} className={styles.link}><ShieldQuestion size={18} aria-hidden="true" /> {t('cases.card.paymentAsked')}</Link>}
+                {b.caseActions?.payments?.includes(String(p._id)) && <div className={styles.actions}><Button to={problemPath(viewer, b._id, p._id)} variant="secondary" icon={ShieldQuestion}>{t('cases.askAdmin')}</Button></div>}
                 {p.status === 'awaiting_confirmation' && mine && <p className={styles.muted}>{t('wage.pay.waitingOther')}</p>}
                 {actions.respond.includes(String(p._id)) && (
                   <div className={styles.actions}>

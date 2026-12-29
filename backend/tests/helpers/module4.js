@@ -1,6 +1,7 @@
 // Helpers for the Module 4 tests (synthetic accounts only, in-memory MongoDB).
 // Time is controlled, never waited for: `shiftBooking` moves a booking's dates into the past, and the
 // sweep is called with an explicit `now`.
+import { randomUUID } from 'node:crypto';
 import Booking from '../../models/Booking.js';
 import { createAdminAccount } from '../../services/adminAccounts.js';
 import { pktDate } from '../../services/booking/schedule.js';
@@ -47,7 +48,23 @@ export async function request(app, customer, worker, extra = {}) {
   return res.body.booking;
 }
 
-export const act = (app, who, id, action, body) => api(app, who.cookie).post(`/api/bookings/${id}/${action}`).send(body);
+const post = (app, who, id, action, body) => api(app, who.cookie).post(`/api/bookings/${id}/${action}`).send(body);
+
+// Module 10: a worker's "Work done" needs an arrival first. Without a code, as somebody does whose customer is not at home. For tests that
+// count or interrupt database writes: call it before the counting begins. Does nothing when no arrival is needed.
+export async function arrive(app, who, id) {
+  const b = (await api(app, who.cookie).get(`/api/bookings/${id}`)).body.booking;
+  if (!b?.visitActions?.includes('arrive') || b.noShow?.reportedAt) return null; // after "did not come" only the customer's code counts: the test then sees the refusal
+  const res = await post(app, who, id, 'check-in', { clientId: randomUUID(), noCode: 'nobody_home' });
+  if (res.status !== 200) throw new Error(`arrive failed: ${res.status} ${JSON.stringify(res.body)}`);
+  return res.body.booking;
+}
+
+// "Work done" of a worker who has not arrived yet: he arrives first (the tests of Modules 4 to 9 are about what comes after it).
+export async function act(app, who, id, action, body) {
+  if (action === 'confirm-done') await arrive(app, who, id);
+  return post(app, who, id, action, body);
+}
 
 export async function acceptedBooking(app, customer, worker, extra) {
   const b = await request(app, customer, worker, extra);

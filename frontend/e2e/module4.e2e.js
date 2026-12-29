@@ -5,7 +5,7 @@
 // Synthetic accounts, the e2e database only. Time is moved in the e2e DATABASE (never waited for).
 import { test, expect } from '@playwright/test';
 import mongoose from '../../backend/node_modules/mongoose/index.js';
-import { T, login, readyWorker, registerUser, setLanguage, skipTour, uniqueEmail, watchConsole } from './helpers.js';
+import { T, arrive, login, readyWorker, registerUser, setLanguage, skipTour, uniqueEmail, watchConsole } from './helpers.js';
 import { E2E_ADMIN } from './accounts.js';
 
 const t = T('en');
@@ -95,6 +95,8 @@ test('request -> hear and accept -> both see Call -> both press Work done -> rat
   await expect(contact.getByRole('link', { name: t('booking.contact.whatsapp') })).toHaveAttribute('href', `https://wa.me/92${worker.whatsapp.slice(1)}`);
 
   // both press "Work done"
+  await arrive(worker, bookingId);
+  await worker.page.reload();
   await worker.page.getByRole('button', { name: t('booking.action.workDone') }).first().click();
   await worker.page.getByRole('dialog').getByRole('button', { name: t('booking.action.workDone') }).click();
   await expect(worker.page.getByText(t('booking.done.confirmed'))).toBeVisible();
@@ -198,6 +200,7 @@ test('the worker reports a review, an admin hides it: the list and the score cha
   const customer = await newCustomer(browser, 'E2E Report Customer (synthetic)');
   const b = await apiBooking(customer, worker);
   await step(worker, b._id, 'accept');
+  await arrive(worker, b._id);
   await step(worker, b._id, 'confirm-done');
   await step(customer, b._id, 'confirm-done');
   expect((await customer.page.request.post(`/api/bookings/${b._id}/review`, { data: { rating: 2, comment: 'This is about another job. [e2e]' } })).status()).toBe(201);

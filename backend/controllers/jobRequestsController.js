@@ -21,6 +21,7 @@ import { canJob, jobActions, reservationIsFree } from '../services/jobs/state.js
 import { stateOf, statesFor } from '../services/jobs/load.js';
 import { jobBookingView, ownerJobView } from '../services/jobs/views.js';
 import { workersForJob } from '../services/jobs/workersForJob.js';
+import { matchWorkers, safeMatchRecord, saveMatchRecord } from '../services/matching/matchWorkers.js';
 import { peopleFor, respond } from './bookingsController.js';
 
 const nextJobCode = (now) => nextYearlyCode('jobRequestCode', 'JR', now);
@@ -188,14 +189,16 @@ export const deleteJob = async (req, res) => {
   res.status(204).end();
 };
 
-// GET /api/job-requests/:id/workers  (customer, owner) — "workers for this job" (a filter, not a ranking)
+// GET /api/job-requests/:id/workers  (customer, owner) — "workers for this job": sort=match is Best match (Module 7, ranked,
+// with reasons); every other sort, and no sort, is the Module 6 filter, unchanged
 export const listWorkersForJob = async (req, res) => {
   const now = new Date();
   const job = await loadOwnJob(req);
   const { state } = await stateOf(job, now);
   if (!canJob('find_workers', state)) throw httpError(409, 'JOB_NOT_OPEN');
   noStore(res);
-  res.json(await workersForJob(job, req.validated.query));
+  const { query } = req.validated;
+  res.json(query.sort === 'match' ? await matchWorkers(job, query) : await workersForJob(job, query));
 };
 
 // POST /api/job-requests/:id/request { jobVersion, workerIdCode, skillId, preferredDate, timeSlot, offer? }  (customer,
@@ -204,6 +207,7 @@ export const listWorkersForJob = async (req, res) => {
 //   3. reserve: one conditional update from the value read to a new booking id (the loser of two taps gets 409)
 //   4. write the booking with that id; city, area and description are copied from the job; never the budget
 //   5. if writing the booking fails, release the reservation and rethrow
+//   6. add the match record to the saved booking (Module 7); no error of the matching can stop the request
 export const requestWorkerForJob = async (req, res) => {
   const now = new Date();
   const body = req.validated.body;
@@ -218,6 +222,8 @@ export const requestWorkerForJob = async (req, res) => {
   const read = job.activeBooking ?? null;
   const current = read ? bookings.find((b) => String(b._id) === String(read)) ?? null : null;
   if (!reservationIsFree(read, current, now)) throw httpError(409, 'JOB_HAS_OPEN_REQUEST');
+  // Module 7: where this worker stood in Best match, read before the booking exists (null when that fails)
+  const match = await safeMatchRecord(job, checked.profile._id);
   const bookingId = new mongoose.Types.ObjectId();
   const reserved = await JobRequest.findOneAndUpdate(
     { _id: job._id, customer: req.user._id, status: 'open', version: job.version, activeBooking: read },
@@ -236,5 +242,6 @@ export const requestWorkerForJob = async (req, res) => {
     throw err;
   }
   await afterBookingRequest(req.user, created);
+  await saveMatchRecord(job, bookingId, match);
   await respond(res, created.booking.toObject(), req, now, 201);
 };

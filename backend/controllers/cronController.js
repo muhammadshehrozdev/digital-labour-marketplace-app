@@ -10,6 +10,9 @@ import { getEnv } from '../config/env.js';
 import { errorBody } from '../utils/httpError.js';
 import { sweepBookings } from '../services/booking/sweep.js';
 import { safeRecompute } from '../services/reputation/recompute.js';
+import { cleanUpPhotos, runRecordCheck } from '../services/record/daily.js';
+import { cleanUpRecordings } from '../services/dispute/recordings.js';
+import { deleteOldPlaces } from '../services/visits/forget.js';
 
 // Constant-time comparison (both sides hashed first, so the lengths are always equal).
 export function secretMatches(header, secret) {
@@ -31,6 +34,20 @@ export const runDaily = async (req, res) => {
   const workers = await Booking.distinct('worker');
   let refreshed = 0;
   for (const worker of workers) if (await safeRecompute(worker, now)) refreshed += 1;
+  // Module 8: photos whose time is over, then the check of the work records (it reads only; nothing is ever repaired)
+  const photos = await quietly('photo clean-up', () => cleanUpPhotos({ now }));
+  const recordings = await quietly('recording clean-up', () => cleanUpRecordings({ now })); // Module 9: 180 days after the case was closed
+  const places = await quietly('deleting of saved places', () => deleteOldPlaces({ now })); // Module 10
+  const records = await quietly('record check', () => runRecordCheck({ now }));
   res.set('Cache-Control', 'no-store');
-  res.json({ ok: true, at: now, swept, refreshed });
+  res.json({ ok: true, at: now, swept, refreshed, photos, recordings, places, records });
 };
+// A problem in one of the steps of Modules 8 to 10 must not stop the daily job: it answers null for that step.
+async function quietly(what, run) {
+  try {
+    return await run();
+  } catch (err) {
+    console.error(`daily job: the ${what} failed (${err?.name ?? 'Error'})`);
+    return null;
+  }
+}

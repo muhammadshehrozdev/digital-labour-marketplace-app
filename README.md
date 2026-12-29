@@ -2,8 +2,10 @@
 
 A web app where daily-wage and skilled workers in Pakistan (electricians, plumbers, painters, masons, carpenters,
 AC technicians, domestic workers and movers) build a profile that people can trust, and customers find, book and
-review them. It works in **English, Urdu (right to left) and Roman Urdu**, with voice help and picture choices for
-people who read very little.
+review them. A job with agreed terms gets a signed record of what was promised and what was done. The app works in
+**English, Urdu (right to left) and Roman Urdu**, with voice help and picture choices for people who read very little.
+
+**Author:** Muhammad Shehroz ([@muhammadshehrozdev](https://github.com/muhammadshehrozdev)), with the project [team](#team)
 
 **Live website:** https://digital-labour-web.vercel.app/
 
@@ -12,6 +14,14 @@ people who read very little.
 | Describe a job in your own words | A worker's reputation |
 |---|---|
 | ![Describe a job](screenshots/describe-a-job.png) | ![Worker reputation](screenshots/worker-reputation.png) |
+
+| The best match for a job, with the reasons | The sealed work record |
+|---|---|
+| ![Best match](screenshots/best-match.png) | ![Work record](screenshots/work-record.png) |
+
+| A dispute, compared with the record (admin) | Arrival with the customer's code |
+|---|---|
+| ![Case in the admin area](screenshots/case.png) | <img src="screenshots/arrival-phone.png" alt="The arrival page on a worker's phone" width="300"> |
 
 | Admin area | Urdu on a phone |
 |---|---|
@@ -29,6 +39,10 @@ The screenshots show synthetic demo data.
 | 4. Bookings and reputation | Request, accept, "work done" by both sides, disputes, reviews, and a reputation score that also says how sure it is |
 | 5. Fair wage | Usual prices from completed jobs, the government minimum wage as a reference, agreed price terms and payment records (the app never moves money) |
 | 6. Job analyzer | The customer writes or speaks a job in their own words; the app suggests the trade, skills, city, day, time and budget, and the customer confirms |
+| 7. Fair matching | The workers for a job in "Best match" order, each with the reasons in plain words; workers from nearby cities; a reserved place for a suitable new worker |
+| 8. Work agreement and record | Both sides agree on the same terms; every step, payment and photo goes into a signed record; a receipt that anyone can check without an account |
+| 9. Dispute cases | Each side tells what happened in their own words or by voice; the app compares it with the work record; an admin decides and gives the reasons |
+| 10. Check-in and safety | The worker proves the arrival with a four-digit code from the customer, also without internet; a safety list for the trade, emergency numbers and safety reports to the admin |
 
 **For every user:** a Listen button that reads each field aloud, voice typing, picture choices, dark mode, text size,
 an installable app (PWA), and phone numbers that stay hidden until a booking is accepted.
@@ -43,9 +57,19 @@ an installable app (PWA), and phone numbers that stay hidden until a booking is 
   arrive within a few days.
 - **Job analyzer** (`backend/services/jobAnalyzer/`): word lists first. When they find no trade, a small naive Bayes
   text classifier may suggest one, but only if the text has clear words for it.
-- **Evaluation** (`backend/evaluation/`): scripts that compare each method with simpler ones. The reputation and price
-  tests are simulations, and the job analyzer uses a synthetic dataset prepared for this project (not collected from
-  people), so the numbers do not describe real users.
+- **Matching** (`backend/services/matching/`): nine values between 0 and 1 for each worker and job (for example skills,
+  proof, city and reputation) and a logistic regression trained on simulated jobs. Customers see the reasons, not a
+  score.
+- **Work record** (`backend/services/record/`): each step is hashed (SHA-256), chained in the audit log and signed with
+  Ed25519, so a later change in the database is found.
+- **Dispute cases** (`backend/services/dispute/`): word lists find the claims in a statement, and each claim is compared
+  with the record. The answer can be "the record says the same", "something else" or "no record". It never says who is
+  right: an admin decides.
+- **Check-in** (`backend/services/visits/`): only the customer's code or the customer's own "Yes" confirms an arrival.
+  The phone's location is optional and only a hint, because a phone can report a false place.
+- **Evaluation** (`backend/evaluation/`): scripts that compare each method with simpler ones. The reputation, price,
+  matching, work record and check-in tests are simulations, and the job analyzer and the dispute cases use synthetic
+  texts prepared for this project (not collected from people), so the numbers do not describe real users.
 
 ## Technology
 
@@ -68,7 +92,7 @@ backend/
   models/        MongoDB collections
   routes/        API addresses
   scripts/       local database, demo data, admin tools
-  services/      the logic: skills, evidence, bookings, reputation, prices, jobs
+  services/      the logic: skills, evidence, bookings, reputation, prices, jobs, matching, records, cases, visits
   tests/         unit and integration tests
   validators/    input checks
 frontend/
@@ -172,7 +196,7 @@ To start with fresh demo data, run `npm run demo:setup` again (it deletes everyt
 
 ## Settings
 
-`backend/.env.example` explains every setting. The required ones:
+`backend/.env.example` explains every setting. The main ones:
 
 | Name | Meaning |
 |---|---|
@@ -180,6 +204,7 @@ To start with fresh demo data, run `npm run demo:setup` again (it deletes everyt
 | `JWT_SECRET` | Secret that signs the login cookie (32 characters or more) |
 | `CLIENT_ORIGIN` | Website addresses that may call the API |
 | `CNIC_ENC_KEY`, `CNIC_HASH_KEY` | Two different keys that protect CNIC numbers |
+| `SEAL_KEY` | Key that signs the work records and receipts (without it the app runs, but new steps are not signed) |
 
 ## Tests
 
@@ -218,15 +243,17 @@ npm run e2e
 
 - Passwords are hashed with bcrypt, and login uses HttpOnly cookies with origin checks against CSRF.
 - CNIC numbers are encrypted with AES-256-GCM; showing one to an admin is written to a tamper-evident audit log.
-- Login attempts and uploads are rate limited, every input is validated, and the profiles that customers see never contain
-  phone numbers, addresses or CNIC numbers.
+- Work records and receipts are signed, and a daily check finds any later change in them.
+- Login attempts, uploads and receipt checks are rate limited, every input is validated, and the profiles that customers
+  see never contain phone numbers, addresses or CNIC numbers.
+- A saved place of work is deleted a few days after the job.
 - An admin account can be created only on the server (`npm run create-admin`).
 
 ## Team
 
 Final Year Project, BS Software Engineering, SZABIST Islamabad.
 
-- Muhammad Shehroz
+- Muhammad Shehroz (author of this repository)
 - Shahzaib Khan
 - Usama Asif
 

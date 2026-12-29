@@ -1,0 +1,10276 @@
+{
+ "label": "SIMULATION",
+ "warning": "SIMULATION RESULTS: made-up phones with errors that we assumed. They show how the rules behave if phones behave like this; they are not real-world results.",
+ "protocol": "development seeds (used to choose the rule, not a result)",
+ "date": "2026-12-28",
+ "startedAt": "2026-12-28T18:47:26.506Z",
+ "seconds": 46,
+ "gitCommit": "3f11fafc0cfa48be409967b30c3bdd31ea5c38ec+uncommitted-changes",
+ "seeds": {
+  "first": 20261231,
+  "last": 20261240,
+  "count": 10
+ },
+ "arrivals": 2000,
+ "phones": {
+  "RADIUS": {
+   "outside": {
+    "median": 15,
+    "sigma": 0.4
+   },
+   "inside": {
+    "median": 40,
+    "sigma": 0.5
+   },
+   "network": {
+    "median": 900,
+    "sigma": 0.5
+   }
+  },
+  "networkOnly": {
+   "outside": 0.02,
+   "inside": 0.08
+  },
+  "savedRadiusMax": 1000,
+  "home": {
+   "lat": 33.6844,
+   "lon": 73.0479
+  }
+ },
+ "worlds": {
+  "outside": {
+   "inside": 0,
+   "scale": 1,
+   "wild": false
+  },
+  "mixed": {
+   "inside": 0.6,
+   "scale": 1,
+   "wild": false
+  },
+  "inside": {
+   "inside": 1,
+   "scale": 1,
+   "wild": false
+  },
+  "too_sure": {
+   "inside": 0.6,
+   "scale": 1.5,
+   "wild": false
+  },
+  "wild": {
+   "inside": 0.6,
+   "scale": 1,
+   "wild": true
+  },
+  "worst": {
+   "inside": 1,
+   "scale": 2,
+   "wild": true
+  }
+ },
+ "limits": {
+  "WRONG_FAR_MAX": 0.005,
+  "WRONG_NEAR_MAX": 0.005,
+  "AS_GOOD": 0.02,
+  "H1_SHARE": 0.5,
+  "H2_MAX": 0.001,
+  "H3_MIN": 0.8,
+  "H4_MAX": 0.001
+ },
+ "files": {
+  "config/placeRule.js": "d96b4ab4bf534a2666fad520e2b9cc5405fb02772072de5a155439630e8e5f43",
+  "services/visits/place.js": "d77559f561465f294edd3376fb7b5180341b75118002f1ff95a175c3b2432eae",
+  "services/visits/code.js": "4b829cc2bceee0b1d6fe8fa92d33814999da3086a543471e7cb296bbd7a69ad9",
+  "config.js": "2849f6b965a49cbf343d4fffb81b092ea06843f332c96ec2735c2a85e57f378b",
+  "simulate.js": "7d43584c95fee98e4cd2d3e137c211c9d52a2d8a985fb4f27c58098ce46fc4fa",
+  "decide.js": "9153d5b9e73fa4881099329e992173482e84bb17b440b1ef96f8b9e87773b0f4",
+  "evaluate.js": "3f0a37e2a2d03071d91adc1c13be02eafca744042130442ad1a35c23d0a67139"
+ },
+ "choice": {
+  "rule": {
+   "method": "margin",
+   "R": 200,
+   "k": 1
+  },
+  "passed": [
+   "margin|100|1",
+   "margin|100|1.5",
+   "margin|150|1",
+   "margin|150|1.5",
+   "margin|200|1",
+   "margin|200|1.5",
+   "probability|100|0.001|0.8",
+   "probability|100|0.001|0.9",
+   "probability|150|0.001|0.8",
+   "probability|150|0.001|0.9",
+   "probability|200|0.001|0.9"
+  ],
+  "none": false
+ },
+ "rule": {
+  "method": "margin",
+  "R": 200,
+  "k": 1
+ },
+ "cells": {
+  "fixed|100": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.97005,
+      "low": 0.9675,
+      "high": 0.972888
+     },
+     "far": {
+      "mean": 0.02995,
+      "low": 0.027113,
+      "high": 0.0325
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0011,
+      "low": 0,
+      "high": 0.003
+     },
+     "far": {
+      "mean": 0.9989,
+      "low": 0.997,
+      "high": 1
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0001,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.9999,
+      "low": 0.9995,
+      "high": 1
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9232,
+      "low": 0.914513,
+      "high": 0.93055
+     },
+     "far": {
+      "mean": 0.0768,
+      "low": 0.06945,
+      "high": 0.085488
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.90375,
+      "low": 0.8979,
+      "high": 0.91
+     },
+     "far": {
+      "mean": 0.09625,
+      "low": 0.09,
+      "high": 0.1021
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00205,
+      "low": 0.000725,
+      "high": 0.003
+     },
+     "far": {
+      "mean": 0.99795,
+      "low": 0.997,
+      "high": 0.999275
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0005,
+      "low": 0,
+      "high": 0.001775
+     },
+     "far": {
+      "mean": 0.9995,
+      "low": 0.998225,
+      "high": 1
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8592,
+      "low": 0.846963,
+      "high": 0.872313
+     },
+     "far": {
+      "mean": 0.1408,
+      "low": 0.127688,
+      "high": 0.153038
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.86015,
+      "low": 0.852563,
+      "high": 0.866275
+     },
+     "far": {
+      "mean": 0.13985,
+      "low": 0.133725,
+      "high": 0.147438
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00345,
+      "low": 0.002613,
+      "high": 0.005163
+     },
+     "far": {
+      "mean": 0.99655,
+      "low": 0.994838,
+      "high": 0.997388
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00035,
+      "low": 0,
+      "high": 0.001388
+     },
+     "far": {
+      "mean": 0.99965,
+      "low": 0.998613,
+      "high": 1
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8119,
+      "low": 0.804175,
+      "high": 0.82265
+     },
+     "far": {
+      "mean": 0.1881,
+      "low": 0.17735,
+      "high": 0.195825
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.8605,
+      "low": 0.850738,
+      "high": 0.869488
+     },
+     "far": {
+      "mean": 0.1395,
+      "low": 0.130513,
+      "high": 0.149263
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0022,
+      "low": 0.000725,
+      "high": 0.003775
+     },
+     "far": {
+      "mean": 0.9978,
+      "low": 0.996225,
+      "high": 0.999275
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00045,
+      "low": 0,
+      "high": 0.001
+     },
+     "far": {
+      "mean": 0.99955,
+      "low": 0.999,
+      "high": 1
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.81545,
+      "low": 0.808838,
+      "high": 0.826488
+     },
+     "far": {
+      "mean": 0.18455,
+      "low": 0.173513,
+      "high": 0.191163
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.85495,
+      "low": 0.844175,
+      "high": 0.866488
+     },
+     "far": {
+      "mean": 0.14505,
+      "low": 0.133513,
+      "high": 0.155825
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00325,
+      "low": 0.001613,
+      "high": 0.005275
+     },
+     "far": {
+      "mean": 0.99675,
+      "low": 0.994725,
+      "high": 0.998388
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00045,
+      "low": 0,
+      "high": 0.001
+     },
+     "far": {
+      "mean": 0.99955,
+      "low": 0.999,
+      "high": 1
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.81565,
+      "low": 0.805225,
+      "high": 0.830825
+     },
+     "far": {
+      "mean": 0.18435,
+      "low": 0.169175,
+      "high": 0.194775
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.5619,
+      "low": 0.53895,
+      "high": 0.583888
+     },
+     "far": {
+      "mean": 0.4381,
+      "low": 0.416113,
+      "high": 0.46105
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0125,
+      "low": 0.009613,
+      "high": 0.016663
+     },
+     "far": {
+      "mean": 0.9875,
+      "low": 0.983338,
+      "high": 0.990388
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00105,
+      "low": 0,
+      "high": 0.002275
+     },
+     "far": {
+      "mean": 0.99895,
+      "low": 0.997725,
+      "high": 1
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.52675,
+      "low": 0.508338,
+      "high": 0.545313
+     },
+     "far": {
+      "mean": 0.47325,
+      "low": 0.454688,
+      "high": 0.491663
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   }
+  },
+  "fixed|150": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.9723,
+      "low": 0.969725,
+      "high": 0.974775
+     },
+     "far": {
+      "mean": 0.0277,
+      "low": 0.025225,
+      "high": 0.030275
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00265,
+      "low": 0.000725,
+      "high": 0.00505
+     },
+     "far": {
+      "mean": 0.99735,
+      "low": 0.99495,
+      "high": 0.999275
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0003,
+      "low": 0,
+      "high": 0.000888
+     },
+     "far": {
+      "mean": 0.9997,
+      "low": 0.999113,
+      "high": 1
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9254,
+      "low": 0.917675,
+      "high": 0.931388
+     },
+     "far": {
+      "mean": 0.0746,
+      "low": 0.068613,
+      "high": 0.082325
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.92285,
+      "low": 0.916175,
+      "high": 0.927888
+     },
+     "far": {
+      "mean": 0.07715,
+      "low": 0.072113,
+      "high": 0.083825
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.006,
+      "low": 0.003725,
+      "high": 0.007888
+     },
+     "far": {
+      "mean": 0.994,
+      "low": 0.992113,
+      "high": 0.996275
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00075,
+      "low": 0,
+      "high": 0.00255
+     },
+     "far": {
+      "mean": 0.99925,
+      "low": 0.99745,
+      "high": 1
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.87615,
+      "low": 0.86635,
+      "high": 0.886538
+     },
+     "far": {
+      "mean": 0.12385,
+      "low": 0.113463,
+      "high": 0.13365
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.88935,
+      "low": 0.881625,
+      "high": 0.894888
+     },
+     "far": {
+      "mean": 0.11065,
+      "low": 0.105113,
+      "high": 0.118375
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0101,
+      "low": 0.008113,
+      "high": 0.012663
+     },
+     "far": {
+      "mean": 0.9899,
+      "low": 0.987338,
+      "high": 0.991888
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00125,
+      "low": 0.000225,
+      "high": 0.002
+     },
+     "far": {
+      "mean": 0.99875,
+      "low": 0.998,
+      "high": 0.999775
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8418,
+      "low": 0.8273,
+      "high": 0.855038
+     },
+     "far": {
+      "mean": 0.1582,
+      "low": 0.144963,
+      "high": 0.1727
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.90665,
+      "low": 0.897512,
+      "high": 0.914888
+     },
+     "far": {
+      "mean": 0.09335,
+      "low": 0.085113,
+      "high": 0.102488
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0087,
+      "low": 0.006225,
+      "high": 0.011
+     },
+     "far": {
+      "mean": 0.9913,
+      "low": 0.989,
+      "high": 0.993775
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00075,
+      "low": 0.000113,
+      "high": 0.001388
+     },
+     "far": {
+      "mean": 0.99925,
+      "low": 0.998613,
+      "high": 0.999888
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8615,
+      "low": 0.852112,
+      "high": 0.87055
+     },
+     "far": {
+      "mean": 0.1385,
+      "low": 0.12945,
+      "high": 0.147888
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.9009,
+      "low": 0.89095,
+      "high": 0.910713
+     },
+     "far": {
+      "mean": 0.0991,
+      "low": 0.089287,
+      "high": 0.10905
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00995,
+      "low": 0.008225,
+      "high": 0.0115
+     },
+     "far": {
+      "mean": 0.99005,
+      "low": 0.9885,
+      "high": 0.991775
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00085,
+      "low": 0,
+      "high": 0.001775
+     },
+     "far": {
+      "mean": 0.99915,
+      "low": 0.998225,
+      "high": 1
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.85845,
+      "low": 0.845225,
+      "high": 0.875488
+     },
+     "far": {
+      "mean": 0.14155,
+      "low": 0.124513,
+      "high": 0.154775
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.7157,
+      "low": 0.6988,
+      "high": 0.727825
+     },
+     "far": {
+      "mean": 0.2843,
+      "low": 0.272175,
+      "high": 0.3012
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0365,
+      "low": 0.030113,
+      "high": 0.041938
+     },
+     "far": {
+      "mean": 0.9635,
+      "low": 0.958063,
+      "high": 0.969888
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00225,
+      "low": 0.001,
+      "high": 0.004275
+     },
+     "far": {
+      "mean": 0.99775,
+      "low": 0.995725,
+      "high": 0.999
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.67825,
+      "low": 0.661113,
+      "high": 0.699163
+     },
+     "far": {
+      "mean": 0.32175,
+      "low": 0.300838,
+      "high": 0.338888
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   }
+  },
+  "fixed|200": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.9747,
+      "low": 0.973,
+      "high": 0.97705
+     },
+     "far": {
+      "mean": 0.0253,
+      "low": 0.02295,
+      "high": 0.027
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0219,
+      "low": 0.016613,
+      "high": 0.027275
+     },
+     "far": {
+      "mean": 0.9781,
+      "low": 0.972725,
+      "high": 0.983388
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0006,
+      "low": 0,
+      "high": 0.001388
+     },
+     "far": {
+      "mean": 0.9994,
+      "low": 0.998613,
+      "high": 1
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9281,
+      "low": 0.919238,
+      "high": 0.935325
+     },
+     "far": {
+      "mean": 0.0719,
+      "low": 0.064675,
+      "high": 0.080763
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.9308,
+      "low": 0.923725,
+      "high": 0.935
+     },
+     "far": {
+      "mean": 0.0692,
+      "low": 0.065,
+      "high": 0.076275
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0441,
+      "low": 0.037288,
+      "high": 0.0521
+     },
+     "far": {
+      "mean": 0.9559,
+      "low": 0.9479,
+      "high": 0.962713
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0015,
+      "low": 0.000113,
+      "high": 0.002888
+     },
+     "far": {
+      "mean": 0.9985,
+      "low": 0.997113,
+      "high": 0.999888
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8845,
+      "low": 0.87535,
+      "high": 0.8967
+     },
+     "far": {
+      "mean": 0.1155,
+      "low": 0.1033,
+      "high": 0.12465
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.9016,
+      "low": 0.897338,
+      "high": 0.904388
+     },
+     "far": {
+      "mean": 0.0984,
+      "low": 0.095613,
+      "high": 0.102663
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.05755,
+      "low": 0.049613,
+      "high": 0.064488
+     },
+     "far": {
+      "mean": 0.94245,
+      "low": 0.935513,
+      "high": 0.950388
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.002,
+      "low": 0.001,
+      "high": 0.003388
+     },
+     "far": {
+      "mean": 0.998,
+      "low": 0.996613,
+      "high": 0.999
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.85435,
+      "low": 0.838413,
+      "high": 0.868925
+     },
+     "far": {
+      "mean": 0.14565,
+      "low": 0.131075,
+      "high": 0.161588
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.91955,
+      "low": 0.910675,
+      "high": 0.929275
+     },
+     "far": {
+      "mean": 0.08045,
+      "low": 0.070725,
+      "high": 0.089325
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.05615,
+      "low": 0.047125,
+      "high": 0.063275
+     },
+     "far": {
+      "mean": 0.94385,
+      "low": 0.936725,
+      "high": 0.952875
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00145,
+      "low": 0.000225,
+      "high": 0.002388
+     },
+     "far": {
+      "mean": 0.99855,
+      "low": 0.997613,
+      "high": 0.999775
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8714,
+      "low": 0.86185,
+      "high": 0.880813
+     },
+     "far": {
+      "mean": 0.1286,
+      "low": 0.119188,
+      "high": 0.13815
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.91975,
+      "low": 0.910563,
+      "high": 0.928163
+     },
+     "far": {
+      "mean": 0.08025,
+      "low": 0.071838,
+      "high": 0.089438
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.05485,
+      "low": 0.049175,
+      "high": 0.060163
+     },
+     "far": {
+      "mean": 0.94515,
+      "low": 0.939838,
+      "high": 0.950825
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00145,
+      "low": 0.000113,
+      "high": 0.0025
+     },
+     "far": {
+      "mean": 0.99855,
+      "low": 0.9975,
+      "high": 0.999888
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.87485,
+      "low": 0.86145,
+      "high": 0.892037
+     },
+     "far": {
+      "mean": 0.12515,
+      "low": 0.107963,
+      "high": 0.13855
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.79295,
+      "low": 0.784338,
+      "high": 0.800775
+     },
+     "far": {
+      "mean": 0.20705,
+      "low": 0.199225,
+      "high": 0.215663
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.1019,
+      "low": 0.094,
+      "high": 0.11105
+     },
+     "far": {
+      "mean": 0.8981,
+      "low": 0.88895,
+      "high": 0.906
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0047,
+      "low": 0.003,
+      "high": 0.006388
+     },
+     "far": {
+      "mean": 0.9953,
+      "low": 0.993613,
+      "high": 0.997
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.75305,
+      "low": 0.742838,
+      "high": 0.77105
+     },
+     "far": {
+      "mean": 0.24695,
+      "low": 0.22895,
+      "high": 0.257163
+     },
+     "unclear": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     }
+    }
+   }
+  },
+  "margin|100|0.7": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.9669,
+      "low": 0.964,
+      "high": 0.9695
+     },
+     "far": {
+      "mean": 0.00415,
+      "low": 0.002113,
+      "high": 0.006663
+     },
+     "unclear": {
+      "mean": 0.02895,
+      "low": 0.024063,
+      "high": 0.033163
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9778,
+      "low": 0.9725,
+      "high": 0.9846
+     },
+     "unclear": {
+      "mean": 0.0222,
+      "low": 0.0154,
+      "high": 0.0275
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9946,
+      "low": 0.993113,
+      "high": 0.996663
+     },
+     "unclear": {
+      "mean": 0.0054,
+      "low": 0.003338,
+      "high": 0.006888
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9204,
+      "low": 0.911463,
+      "high": 0.925775
+     },
+     "far": {
+      "mean": 0.0519,
+      "low": 0.046613,
+      "high": 0.058275
+     },
+     "unclear": {
+      "mean": 0.0277,
+      "low": 0.0224,
+      "high": 0.032275
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.76035,
+      "low": 0.752725,
+      "high": 0.77105
+     },
+     "far": {
+      "mean": 0.0124,
+      "low": 0.009112,
+      "high": 0.016163
+     },
+     "unclear": {
+      "mean": 0.22725,
+      "low": 0.215125,
+      "high": 0.237037
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.93175,
+      "low": 0.926225,
+      "high": 0.936325
+     },
+     "unclear": {
+      "mean": 0.06825,
+      "low": 0.063675,
+      "high": 0.073775
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9833,
+      "low": 0.980063,
+      "high": 0.986
+     },
+     "unclear": {
+      "mean": 0.0167,
+      "low": 0.014,
+      "high": 0.019938
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.7265,
+      "low": 0.71595,
+      "high": 0.741313
+     },
+     "far": {
+      "mean": 0.0606,
+      "low": 0.05295,
+      "high": 0.066388
+     },
+     "unclear": {
+      "mean": 0.2129,
+      "low": 0.19895,
+      "high": 0.222763
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.61445,
+      "low": 0.599188,
+      "high": 0.627875
+     },
+     "far": {
+      "mean": 0.0148,
+      "low": 0.011113,
+      "high": 0.018275
+     },
+     "unclear": {
+      "mean": 0.37075,
+      "low": 0.359113,
+      "high": 0.388425
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9054,
+      "low": 0.891025,
+      "high": 0.915375
+     },
+     "unclear": {
+      "mean": 0.0946,
+      "low": 0.084625,
+      "high": 0.108975
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.98005,
+      "low": 0.9749,
+      "high": 0.982888
+     },
+     "unclear": {
+      "mean": 0.01995,
+      "low": 0.017113,
+      "high": 0.0251
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.5812,
+      "low": 0.565812,
+      "high": 0.595638
+     },
+     "far": {
+      "mean": 0.0653,
+      "low": 0.0599,
+      "high": 0.071938
+     },
+     "unclear": {
+      "mean": 0.3535,
+      "low": 0.340675,
+      "high": 0.368525
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.68015,
+      "low": 0.661813,
+      "high": 0.691213
+     },
+     "far": {
+      "mean": 0.03955,
+      "low": 0.03195,
+      "high": 0.045163
+     },
+     "unclear": {
+      "mean": 0.2803,
+      "low": 0.270238,
+      "high": 0.29325
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9446,
+      "low": 0.938675,
+      "high": 0.950275
+     },
+     "unclear": {
+      "mean": 0.0554,
+      "low": 0.049725,
+      "high": 0.061325
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9861,
+      "low": 0.98045,
+      "high": 0.991713
+     },
+     "unclear": {
+      "mean": 0.0139,
+      "low": 0.008288,
+      "high": 0.01955
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.6455,
+      "low": 0.625863,
+      "high": 0.657163
+     },
+     "far": {
+      "mean": 0.0878,
+      "low": 0.077513,
+      "high": 0.094275
+     },
+     "unclear": {
+      "mean": 0.2667,
+      "low": 0.257838,
+      "high": 0.281413
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.7018,
+      "low": 0.6955,
+      "high": 0.713813
+     },
+     "far": {
+      "mean": 0.0447,
+      "low": 0.039338,
+      "high": 0.049888
+     },
+     "unclear": {
+      "mean": 0.2535,
+      "low": 0.245125,
+      "high": 0.261487
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00015,
+      "low": 0,
+      "high": 0.000888
+     },
+     "far": {
+      "mean": 0.94,
+      "low": 0.9325,
+      "high": 0.947888
+     },
+     "unclear": {
+      "mean": 0.05985,
+      "low": 0.052113,
+      "high": 0.067388
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.98545,
+      "low": 0.98095,
+      "high": 0.989888
+     },
+     "unclear": {
+      "mean": 0.01455,
+      "low": 0.010113,
+      "high": 0.01905
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.666,
+      "low": 0.647225,
+      "high": 0.686763
+     },
+     "far": {
+      "mean": 0.09025,
+      "low": 0.079338,
+      "high": 0.103713
+     },
+     "unclear": {
+      "mean": 0.24375,
+      "low": 0.22995,
+      "high": 0.262313
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.3125,
+      "low": 0.2883,
+      "high": 0.329388
+     },
+     "far": {
+      "mean": 0.23825,
+      "low": 0.223288,
+      "high": 0.256925
+     },
+     "unclear": {
+      "mean": 0.44925,
+      "low": 0.4289,
+      "high": 0.483788
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0011,
+      "low": 0,
+      "high": 0.001888
+     },
+     "far": {
+      "mean": 0.9236,
+      "low": 0.916563,
+      "high": 0.93425
+     },
+     "unclear": {
+      "mean": 0.0753,
+      "low": 0.065525,
+      "high": 0.08205
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0001,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.9858,
+      "low": 0.981838,
+      "high": 0.988888
+     },
+     "unclear": {
+      "mean": 0.0141,
+      "low": 0.011113,
+      "high": 0.018163
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.29705,
+      "low": 0.280138,
+      "high": 0.321138
+     },
+     "far": {
+      "mean": 0.27325,
+      "low": 0.256513,
+      "high": 0.292375
+     },
+     "unclear": {
+      "mean": 0.4297,
+      "low": 0.409912,
+      "high": 0.453475
+     }
+    }
+   }
+  },
+  "margin|100|1": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.96395,
+      "low": 0.960112,
+      "high": 0.967275
+     },
+     "far": {
+      "mean": 0.00045,
+      "low": 0,
+      "high": 0.001663
+     },
+     "unclear": {
+      "mean": 0.0356,
+      "low": 0.032113,
+      "high": 0.0395
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97155,
+      "low": 0.966725,
+      "high": 0.975775
+     },
+     "unclear": {
+      "mean": 0.02845,
+      "low": 0.024225,
+      "high": 0.033275
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99155,
+      "low": 0.989725,
+      "high": 0.993888
+     },
+     "unclear": {
+      "mean": 0.00845,
+      "low": 0.006113,
+      "high": 0.010275
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9178,
+      "low": 0.909513,
+      "high": 0.923663
+     },
+     "far": {
+      "mean": 0.04865,
+      "low": 0.043225,
+      "high": 0.056163
+     },
+     "unclear": {
+      "mean": 0.03355,
+      "low": 0.028725,
+      "high": 0.039325
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.6505,
+      "low": 0.638575,
+      "high": 0.661988
+     },
+     "far": {
+      "mean": 0.00155,
+      "low": 0,
+      "high": 0.003
+     },
+     "unclear": {
+      "mean": 0.34795,
+      "low": 0.3379,
+      "high": 0.360313
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.90955,
+      "low": 0.9034,
+      "high": 0.914663
+     },
+     "unclear": {
+      "mean": 0.09045,
+      "low": 0.085338,
+      "high": 0.0966
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9749,
+      "low": 0.969625,
+      "high": 0.980325
+     },
+     "unclear": {
+      "mean": 0.0251,
+      "low": 0.019675,
+      "high": 0.030375
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.6201,
+      "low": 0.604463,
+      "high": 0.637575
+     },
+     "far": {
+      "mean": 0.0502,
+      "low": 0.043725,
+      "high": 0.058375
+     },
+     "unclear": {
+      "mean": 0.3297,
+      "low": 0.312225,
+      "high": 0.341988
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.4423,
+      "low": 0.429363,
+      "high": 0.44905
+     },
+     "far": {
+      "mean": 0.0024,
+      "low": 0.001113,
+      "high": 0.0035
+     },
+     "unclear": {
+      "mean": 0.5553,
+      "low": 0.548225,
+      "high": 0.568913
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.86595,
+      "low": 0.8512,
+      "high": 0.879037
+     },
+     "unclear": {
+      "mean": 0.13405,
+      "low": 0.120963,
+      "high": 0.1488
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.96785,
+      "low": 0.963338,
+      "high": 0.971275
+     },
+     "unclear": {
+      "mean": 0.03215,
+      "low": 0.028725,
+      "high": 0.036663
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.41775,
+      "low": 0.397025,
+      "high": 0.43665
+     },
+     "far": {
+      "mean": 0.05205,
+      "low": 0.045613,
+      "high": 0.058713
+     },
+     "unclear": {
+      "mean": 0.5302,
+      "low": 0.516225,
+      "high": 0.549975
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.5735,
+      "low": 0.556863,
+      "high": 0.587763
+     },
+     "far": {
+      "mean": 0.0174,
+      "low": 0.013175,
+      "high": 0.0195
+     },
+     "unclear": {
+      "mean": 0.4091,
+      "low": 0.393513,
+      "high": 0.423975
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.91355,
+      "low": 0.90645,
+      "high": 0.921888
+     },
+     "unclear": {
+      "mean": 0.08645,
+      "low": 0.078113,
+      "high": 0.09355
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9782,
+      "low": 0.96885,
+      "high": 0.9845
+     },
+     "unclear": {
+      "mean": 0.0218,
+      "low": 0.0155,
+      "high": 0.03115
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.5441,
+      "low": 0.527738,
+      "high": 0.554275
+     },
+     "far": {
+      "mean": 0.06675,
+      "low": 0.059,
+      "high": 0.076163
+     },
+     "unclear": {
+      "mean": 0.38915,
+      "low": 0.381063,
+      "high": 0.397938
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.59885,
+      "low": 0.588725,
+      "high": 0.610438
+     },
+     "far": {
+      "mean": 0.02715,
+      "low": 0.023225,
+      "high": 0.031
+     },
+     "unclear": {
+      "mean": 0.374,
+      "low": 0.363613,
+      "high": 0.386825
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.91425,
+      "low": 0.9055,
+      "high": 0.924713
+     },
+     "unclear": {
+      "mean": 0.08575,
+      "low": 0.075288,
+      "high": 0.0945
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9772,
+      "low": 0.97095,
+      "high": 0.983388
+     },
+     "unclear": {
+      "mean": 0.0228,
+      "low": 0.016613,
+      "high": 0.02905
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.5665,
+      "low": 0.545788,
+      "high": 0.590188
+     },
+     "far": {
+      "mean": 0.0737,
+      "low": 0.064613,
+      "high": 0.086088
+     },
+     "unclear": {
+      "mean": 0.3598,
+      "low": 0.34245,
+      "high": 0.381388
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.21245,
+      "low": 0.195563,
+      "high": 0.228888
+     },
+     "far": {
+      "mean": 0.17655,
+      "low": 0.16895,
+      "high": 0.190813
+     },
+     "unclear": {
+      "mean": 0.611,
+      "low": 0.5979,
+      "high": 0.622763
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0003,
+      "low": 0,
+      "high": 0.000888
+     },
+     "far": {
+      "mean": 0.882,
+      "low": 0.872288,
+      "high": 0.89635
+     },
+     "unclear": {
+      "mean": 0.1177,
+      "low": 0.103538,
+      "high": 0.127325
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97775,
+      "low": 0.972725,
+      "high": 0.982388
+     },
+     "unclear": {
+      "mean": 0.02225,
+      "low": 0.017613,
+      "high": 0.027275
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.19855,
+      "low": 0.1795,
+      "high": 0.218125
+     },
+     "far": {
+      "mean": 0.21665,
+      "low": 0.203612,
+      "high": 0.229375
+     },
+     "unclear": {
+      "mean": 0.5848,
+      "low": 0.5694,
+      "high": 0.604263
+     }
+    }
+   }
+  },
+  "margin|100|1.5": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.94465,
+      "low": 0.938788,
+      "high": 0.95155
+     },
+     "far": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "unclear": {
+      "mean": 0.05535,
+      "low": 0.04845,
+      "high": 0.061213
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9688,
+      "low": 0.96395,
+      "high": 0.972275
+     },
+     "unclear": {
+      "mean": 0.0312,
+      "low": 0.027725,
+      "high": 0.03605
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.98775,
+      "low": 0.986,
+      "high": 0.989663
+     },
+     "unclear": {
+      "mean": 0.01225,
+      "low": 0.010338,
+      "high": 0.014
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8972,
+      "low": 0.889675,
+      "high": 0.904213
+     },
+     "far": {
+      "mean": 0.04785,
+      "low": 0.0415,
+      "high": 0.055388
+     },
+     "unclear": {
+      "mean": 0.05495,
+      "low": 0.045563,
+      "high": 0.062775
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.4638,
+      "low": 0.459338,
+      "high": 0.468438
+     },
+     "far": {
+      "mean": 0.00005,
+      "low": 0,
+      "high": 0.000388
+     },
+     "unclear": {
+      "mean": 0.53615,
+      "low": 0.531563,
+      "high": 0.540663
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.8726,
+      "low": 0.859575,
+      "high": 0.88055
+     },
+     "unclear": {
+      "mean": 0.1274,
+      "low": 0.11945,
+      "high": 0.140425
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9628,
+      "low": 0.95485,
+      "high": 0.970263
+     },
+     "unclear": {
+      "mean": 0.0372,
+      "low": 0.029738,
+      "high": 0.04515
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.4414,
+      "low": 0.422412,
+      "high": 0.4592
+     },
+     "far": {
+      "mean": 0.0477,
+      "low": 0.041725,
+      "high": 0.05615
+     },
+     "unclear": {
+      "mean": 0.5109,
+      "low": 0.485888,
+      "high": 0.527888
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.20065,
+      "low": 0.193675,
+      "high": 0.20855
+     },
+     "far": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "unclear": {
+      "mean": 0.79935,
+      "low": 0.79145,
+      "high": 0.806325
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.7975,
+      "low": 0.779813,
+      "high": 0.81695
+     },
+     "unclear": {
+      "mean": 0.2025,
+      "low": 0.18305,
+      "high": 0.220188
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9507,
+      "low": 0.9413,
+      "high": 0.957875
+     },
+     "unclear": {
+      "mean": 0.0493,
+      "low": 0.042125,
+      "high": 0.0587
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.1881,
+      "low": 0.175787,
+      "high": 0.20315
+     },
+     "far": {
+      "mean": 0.0489,
+      "low": 0.042,
+      "high": 0.055163
+     },
+     "unclear": {
+      "mean": 0.763,
+      "low": 0.751563,
+      "high": 0.775275
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.405,
+      "low": 0.389463,
+      "high": 0.417038
+     },
+     "far": {
+      "mean": 0.00275,
+      "low": 0.001113,
+      "high": 0.004388
+     },
+     "unclear": {
+      "mean": 0.59225,
+      "low": 0.57935,
+      "high": 0.60765
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.8656,
+      "low": 0.860113,
+      "high": 0.870275
+     },
+     "unclear": {
+      "mean": 0.1344,
+      "low": 0.129725,
+      "high": 0.139888
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.96515,
+      "low": 0.954625,
+      "high": 0.973388
+     },
+     "unclear": {
+      "mean": 0.03485,
+      "low": 0.026613,
+      "high": 0.045375
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.38965,
+      "low": 0.378288,
+      "high": 0.403025
+     },
+     "far": {
+      "mean": 0.0524,
+      "low": 0.044563,
+      "high": 0.060888
+     },
+     "unclear": {
+      "mean": 0.55795,
+      "low": 0.549013,
+      "high": 0.566775
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.42145,
+      "low": 0.40935,
+      "high": 0.427888
+     },
+     "far": {
+      "mean": 0.0127,
+      "low": 0.010613,
+      "high": 0.015275
+     },
+     "unclear": {
+      "mean": 0.56585,
+      "low": 0.558175,
+      "high": 0.578537
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.8705,
+      "low": 0.85825,
+      "high": 0.883025
+     },
+     "unclear": {
+      "mean": 0.1295,
+      "low": 0.116975,
+      "high": 0.14175
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.96515,
+      "low": 0.958225,
+      "high": 0.972713
+     },
+     "unclear": {
+      "mean": 0.03485,
+      "low": 0.027288,
+      "high": 0.041775
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.4037,
+      "low": 0.383788,
+      "high": 0.42305
+     },
+     "far": {
+      "mean": 0.06045,
+      "low": 0.050175,
+      "high": 0.068438
+     },
+     "unclear": {
+      "mean": 0.53585,
+      "low": 0.5179,
+      "high": 0.556713
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.096,
+      "low": 0.084725,
+      "high": 0.112025
+     },
+     "far": {
+      "mean": 0.1067,
+      "low": 0.101113,
+      "high": 0.115325
+     },
+     "unclear": {
+      "mean": 0.7973,
+      "low": 0.78015,
+      "high": 0.808763
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.8032,
+      "low": 0.7908,
+      "high": 0.814713
+     },
+     "unclear": {
+      "mean": 0.1968,
+      "low": 0.185288,
+      "high": 0.2092
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9616,
+      "low": 0.954675,
+      "high": 0.968938
+     },
+     "unclear": {
+      "mean": 0.0384,
+      "low": 0.031063,
+      "high": 0.045325
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.0881,
+      "low": 0.07535,
+      "high": 0.097825
+     },
+     "far": {
+      "mean": 0.15165,
+      "low": 0.14145,
+      "high": 0.160775
+     },
+     "unclear": {
+      "mean": 0.76025,
+      "low": 0.754612,
+      "high": 0.768325
+     }
+    }
+   }
+  },
+  "margin|150|0.7": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.968,
+      "low": 0.964613,
+      "high": 0.9705
+     },
+     "far": {
+      "mean": 0.00305,
+      "low": 0.001613,
+      "high": 0.005388
+     },
+     "unclear": {
+      "mean": 0.02895,
+      "low": 0.024113,
+      "high": 0.033275
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97555,
+      "low": 0.970175,
+      "high": 0.980775
+     },
+     "unclear": {
+      "mean": 0.02445,
+      "low": 0.019225,
+      "high": 0.029825
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9939,
+      "low": 0.993,
+      "high": 0.995275
+     },
+     "unclear": {
+      "mean": 0.0061,
+      "low": 0.004725,
+      "high": 0.007
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9213,
+      "low": 0.912075,
+      "high": 0.927388
+     },
+     "far": {
+      "mean": 0.05085,
+      "low": 0.045225,
+      "high": 0.056888
+     },
+     "unclear": {
+      "mean": 0.02785,
+      "low": 0.02295,
+      "high": 0.033388
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.88005,
+      "low": 0.874113,
+      "high": 0.886937
+     },
+     "far": {
+      "mean": 0.00865,
+      "low": 0.00495,
+      "high": 0.011388
+     },
+     "unclear": {
+      "mean": 0.1113,
+      "low": 0.104725,
+      "high": 0.117275
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9042,
+      "low": 0.9,
+      "high": 0.908
+     },
+     "unclear": {
+      "mean": 0.0958,
+      "low": 0.092,
+      "high": 0.1
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9815,
+      "low": 0.97845,
+      "high": 0.984888
+     },
+     "unclear": {
+      "mean": 0.0185,
+      "low": 0.015113,
+      "high": 0.02155
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8379,
+      "low": 0.822238,
+      "high": 0.8527
+     },
+     "far": {
+      "mean": 0.05675,
+      "low": 0.050613,
+      "high": 0.062775
+     },
+     "unclear": {
+      "mean": 0.10535,
+      "low": 0.0959,
+      "high": 0.11555
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.81925,
+      "low": 0.815613,
+      "high": 0.829375
+     },
+     "far": {
+      "mean": 0.01055,
+      "low": 0.007612,
+      "high": 0.014275
+     },
+     "unclear": {
+      "mean": 0.1702,
+      "low": 0.160063,
+      "high": 0.176663
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.85745,
+      "low": 0.846738,
+      "high": 0.87125
+     },
+     "unclear": {
+      "mean": 0.14255,
+      "low": 0.12875,
+      "high": 0.153263
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9775,
+      "low": 0.971675,
+      "high": 0.981275
+     },
+     "unclear": {
+      "mean": 0.0225,
+      "low": 0.018725,
+      "high": 0.028325
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.77355,
+      "low": 0.76345,
+      "high": 0.786088
+     },
+     "far": {
+      "mean": 0.0611,
+      "low": 0.054788,
+      "high": 0.067988
+     },
+     "unclear": {
+      "mean": 0.16535,
+      "low": 0.158788,
+      "high": 0.173988
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.84335,
+      "low": 0.832963,
+      "high": 0.85505
+     },
+     "far": {
+      "mean": 0.0297,
+      "low": 0.021788,
+      "high": 0.036163
+     },
+     "unclear": {
+      "mean": 0.12695,
+      "low": 0.121062,
+      "high": 0.1336
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00035,
+      "low": 0,
+      "high": 0.000888
+     },
+     "far": {
+      "mean": 0.90815,
+      "low": 0.902838,
+      "high": 0.91405
+     },
+     "unclear": {
+      "mean": 0.0915,
+      "low": 0.08595,
+      "high": 0.09705
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9843,
+      "low": 0.9774,
+      "high": 0.990438
+     },
+     "unclear": {
+      "mean": 0.0157,
+      "low": 0.009563,
+      "high": 0.0226
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.79905,
+      "low": 0.785863,
+      "high": 0.808663
+     },
+     "far": {
+      "mean": 0.0807,
+      "low": 0.071738,
+      "high": 0.087388
+     },
+     "unclear": {
+      "mean": 0.12025,
+      "low": 0.112675,
+      "high": 0.131913
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.84335,
+      "low": 0.8304,
+      "high": 0.85305
+     },
+     "far": {
+      "mean": 0.03095,
+      "low": 0.0275,
+      "high": 0.035213
+     },
+     "unclear": {
+      "mean": 0.1257,
+      "low": 0.11645,
+      "high": 0.137213
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00105,
+      "low": 0.000113,
+      "high": 0.001888
+     },
+     "far": {
+      "mean": 0.90535,
+      "low": 0.894188,
+      "high": 0.9136
+     },
+     "unclear": {
+      "mean": 0.0936,
+      "low": 0.085013,
+      "high": 0.104925
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9836,
+      "low": 0.97795,
+      "high": 0.988388
+     },
+     "unclear": {
+      "mean": 0.0164,
+      "low": 0.011613,
+      "high": 0.02205
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.79965,
+      "low": 0.786175,
+      "high": 0.81605
+     },
+     "far": {
+      "mean": 0.07815,
+      "low": 0.067838,
+      "high": 0.09065
+     },
+     "unclear": {
+      "mean": 0.1222,
+      "low": 0.114063,
+      "high": 0.132988
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.56215,
+      "low": 0.539025,
+      "high": 0.584075
+     },
+     "far": {
+      "mean": 0.158,
+      "low": 0.149612,
+      "high": 0.171037
+     },
+     "unclear": {
+      "mean": 0.27985,
+      "low": 0.260075,
+      "high": 0.29565
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0096,
+      "low": 0.006063,
+      "high": 0.01255
+     },
+     "far": {
+      "mean": 0.86145,
+      "low": 0.851112,
+      "high": 0.871713
+     },
+     "unclear": {
+      "mean": 0.12895,
+      "low": 0.120225,
+      "high": 0.138888
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0004,
+      "low": 0,
+      "high": 0.001
+     },
+     "far": {
+      "mean": 0.98285,
+      "low": 0.978613,
+      "high": 0.985888
+     },
+     "unclear": {
+      "mean": 0.01675,
+      "low": 0.013725,
+      "high": 0.020888
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.53075,
+      "low": 0.512175,
+      "high": 0.549038
+     },
+     "far": {
+      "mean": 0.19775,
+      "low": 0.1855,
+      "high": 0.209713
+     },
+     "unclear": {
+      "mean": 0.2715,
+      "low": 0.258563,
+      "high": 0.280163
+     }
+    }
+   }
+  },
+  "margin|150|1": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.96795,
+      "low": 0.9645,
+      "high": 0.9705
+     },
+     "far": {
+      "mean": 0.00035,
+      "low": 0,
+      "high": 0.001275
+     },
+     "unclear": {
+      "mean": 0.0317,
+      "low": 0.028225,
+      "high": 0.0355
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9688,
+      "low": 0.965063,
+      "high": 0.97305
+     },
+     "unclear": {
+      "mean": 0.0312,
+      "low": 0.02695,
+      "high": 0.034937
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99095,
+      "low": 0.9895,
+      "high": 0.992888
+     },
+     "unclear": {
+      "mean": 0.00905,
+      "low": 0.007113,
+      "high": 0.0105
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.92125,
+      "low": 0.911963,
+      "high": 0.927388
+     },
+     "far": {
+      "mean": 0.0484,
+      "low": 0.042838,
+      "high": 0.055775
+     },
+     "unclear": {
+      "mean": 0.03035,
+      "low": 0.025725,
+      "high": 0.03605
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.83915,
+      "low": 0.831125,
+      "high": 0.84705
+     },
+     "far": {
+      "mean": 0.001,
+      "low": 0,
+      "high": 0.002388
+     },
+     "unclear": {
+      "mean": 0.15985,
+      "low": 0.1525,
+      "high": 0.1681
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.8615,
+      "low": 0.851513,
+      "high": 0.870438
+     },
+     "unclear": {
+      "mean": 0.1385,
+      "low": 0.129563,
+      "high": 0.148488
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.973,
+      "low": 0.96735,
+      "high": 0.978438
+     },
+     "unclear": {
+      "mean": 0.027,
+      "low": 0.021563,
+      "high": 0.03265
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.79815,
+      "low": 0.784025,
+      "high": 0.808888
+     },
+     "far": {
+      "mean": 0.04935,
+      "low": 0.042838,
+      "high": 0.057763
+     },
+     "unclear": {
+      "mean": 0.1525,
+      "low": 0.139963,
+      "high": 0.162925
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.74255,
+      "low": 0.730338,
+      "high": 0.755813
+     },
+     "far": {
+      "mean": 0.0018,
+      "low": 0.001,
+      "high": 0.003
+     },
+     "unclear": {
+      "mean": 0.25565,
+      "low": 0.243075,
+      "high": 0.268663
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.783,
+      "low": 0.762488,
+      "high": 0.801838
+     },
+     "unclear": {
+      "mean": 0.217,
+      "low": 0.198163,
+      "high": 0.237513
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.965,
+      "low": 0.960225,
+      "high": 0.968888
+     },
+     "unclear": {
+      "mean": 0.035,
+      "low": 0.031113,
+      "high": 0.039775
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.7068,
+      "low": 0.697563,
+      "high": 0.722863
+     },
+     "far": {
+      "mean": 0.05105,
+      "low": 0.044113,
+      "high": 0.057938
+     },
+     "unclear": {
+      "mean": 0.24215,
+      "low": 0.23095,
+      "high": 0.252888
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.7924,
+      "low": 0.778788,
+      "high": 0.805263
+     },
+     "far": {
+      "mean": 0.0136,
+      "low": 0.008788,
+      "high": 0.015887
+     },
+     "unclear": {
+      "mean": 0.194,
+      "low": 0.182738,
+      "high": 0.205438
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.86075,
+      "low": 0.85135,
+      "high": 0.866388
+     },
+     "unclear": {
+      "mean": 0.13925,
+      "low": 0.133613,
+      "high": 0.14865
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9764,
+      "low": 0.965688,
+      "high": 0.9835
+     },
+     "unclear": {
+      "mean": 0.0236,
+      "low": 0.0165,
+      "high": 0.034313
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.75105,
+      "low": 0.736188,
+      "high": 0.76305
+     },
+     "far": {
+      "mean": 0.0628,
+      "low": 0.055838,
+      "high": 0.07155
+     },
+     "unclear": {
+      "mean": 0.18615,
+      "low": 0.174525,
+      "high": 0.202463
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.79735,
+      "low": 0.784238,
+      "high": 0.810763
+     },
+     "far": {
+      "mean": 0.0188,
+      "low": 0.014063,
+      "high": 0.023388
+     },
+     "unclear": {
+      "mean": 0.18385,
+      "low": 0.169963,
+      "high": 0.196375
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00055,
+      "low": 0,
+      "high": 0.001388
+     },
+     "far": {
+      "mean": 0.8609,
+      "low": 0.84925,
+      "high": 0.872088
+     },
+     "unclear": {
+      "mean": 0.13855,
+      "low": 0.127688,
+      "high": 0.150363
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97465,
+      "low": 0.968063,
+      "high": 0.980775
+     },
+     "unclear": {
+      "mean": 0.02535,
+      "low": 0.019225,
+      "high": 0.031938
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.75695,
+      "low": 0.740675,
+      "high": 0.778538
+     },
+     "far": {
+      "mean": 0.06485,
+      "low": 0.054675,
+      "high": 0.0746
+     },
+     "unclear": {
+      "mean": 0.1782,
+      "low": 0.163113,
+      "high": 0.19305
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.47575,
+      "low": 0.453913,
+      "high": 0.501738
+     },
+     "far": {
+      "mean": 0.1189,
+      "low": 0.113225,
+      "high": 0.128088
+     },
+     "unclear": {
+      "mean": 0.40535,
+      "low": 0.381813,
+      "high": 0.418887
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0043,
+      "low": 0.001613,
+      "high": 0.006888
+     },
+     "far": {
+      "mean": 0.80175,
+      "low": 0.793338,
+      "high": 0.809775
+     },
+     "unclear": {
+      "mean": 0.19395,
+      "low": 0.185613,
+      "high": 0.20405
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0002,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.9734,
+      "low": 0.969112,
+      "high": 0.978275
+     },
+     "unclear": {
+      "mean": 0.0264,
+      "low": 0.021613,
+      "high": 0.030888
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.44685,
+      "low": 0.431013,
+      "high": 0.466513
+     },
+     "far": {
+      "mean": 0.15925,
+      "low": 0.149612,
+      "high": 0.169938
+     },
+     "unclear": {
+      "mean": 0.3939,
+      "low": 0.379638,
+      "high": 0.402163
+     }
+    }
+   }
+  },
+  "margin|150|1.5": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.96725,
+      "low": 0.964112,
+      "high": 0.9695
+     },
+     "far": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "unclear": {
+      "mean": 0.03275,
+      "low": 0.0305,
+      "high": 0.035887
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.96075,
+      "low": 0.95485,
+      "high": 0.9645
+     },
+     "unclear": {
+      "mean": 0.03925,
+      "low": 0.0355,
+      "high": 0.04515
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9874,
+      "low": 0.9855,
+      "high": 0.989663
+     },
+     "unclear": {
+      "mean": 0.0126,
+      "low": 0.010338,
+      "high": 0.0145
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.921,
+      "low": 0.911963,
+      "high": 0.926888
+     },
+     "far": {
+      "mean": 0.04785,
+      "low": 0.0415,
+      "high": 0.055388
+     },
+     "unclear": {
+      "mean": 0.03115,
+      "low": 0.02595,
+      "high": 0.03655
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.7328,
+      "low": 0.724238,
+      "high": 0.743975
+     },
+     "far": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "unclear": {
+      "mean": 0.2672,
+      "low": 0.256025,
+      "high": 0.275763
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.77605,
+      "low": 0.766113,
+      "high": 0.788813
+     },
+     "unclear": {
+      "mean": 0.22395,
+      "low": 0.211188,
+      "high": 0.233888
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.95915,
+      "low": 0.950025,
+      "high": 0.966263
+     },
+     "unclear": {
+      "mean": 0.04085,
+      "low": 0.033738,
+      "high": 0.049975
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.69935,
+      "low": 0.684125,
+      "high": 0.7136
+     },
+     "far": {
+      "mean": 0.04765,
+      "low": 0.041725,
+      "high": 0.05615
+     },
+     "unclear": {
+      "mean": 0.253,
+      "low": 0.234025,
+      "high": 0.264713
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.56095,
+      "low": 0.549613,
+      "high": 0.57865
+     },
+     "far": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "unclear": {
+      "mean": 0.43905,
+      "low": 0.42135,
+      "high": 0.450388
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.6514,
+      "low": 0.628488,
+      "high": 0.673713
+     },
+     "unclear": {
+      "mean": 0.3486,
+      "low": 0.326288,
+      "high": 0.371513
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.94605,
+      "low": 0.938463,
+      "high": 0.952825
+     },
+     "unclear": {
+      "mean": 0.05395,
+      "low": 0.047175,
+      "high": 0.061538
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.53005,
+      "low": 0.524612,
+      "high": 0.547575
+     },
+     "far": {
+      "mean": 0.04865,
+      "low": 0.0415,
+      "high": 0.05505
+     },
+     "unclear": {
+      "mean": 0.4213,
+      "low": 0.4089,
+      "high": 0.432263
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.6758,
+      "low": 0.652988,
+      "high": 0.687663
+     },
+     "far": {
+      "mean": 0.00205,
+      "low": 0.000613,
+      "high": 0.003775
+     },
+     "unclear": {
+      "mean": 0.32215,
+      "low": 0.311063,
+      "high": 0.344463
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.77565,
+      "low": 0.764512,
+      "high": 0.788813
+     },
+     "unclear": {
+      "mean": 0.22435,
+      "low": 0.211188,
+      "high": 0.235488
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9621,
+      "low": 0.950525,
+      "high": 0.969888
+     },
+     "unclear": {
+      "mean": 0.0379,
+      "low": 0.030113,
+      "high": 0.049475
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.6441,
+      "low": 0.6274,
+      "high": 0.658938
+     },
+     "far": {
+      "mean": 0.05145,
+      "low": 0.04395,
+      "high": 0.059825
+     },
+     "unclear": {
+      "mean": 0.30445,
+      "low": 0.289188,
+      "high": 0.320375
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.69135,
+      "low": 0.685838,
+      "high": 0.69905
+     },
+     "far": {
+      "mean": 0.0089,
+      "low": 0.006225,
+      "high": 0.011
+     },
+     "unclear": {
+      "mean": 0.29975,
+      "low": 0.292175,
+      "high": 0.306713
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0001,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.77815,
+      "low": 0.76115,
+      "high": 0.789163
+     },
+     "unclear": {
+      "mean": 0.22175,
+      "low": 0.21045,
+      "high": 0.23885
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.96195,
+      "low": 0.954338,
+      "high": 0.970713
+     },
+     "unclear": {
+      "mean": 0.03805,
+      "low": 0.029288,
+      "high": 0.045663
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.6574,
+      "low": 0.637288,
+      "high": 0.680138
+     },
+     "far": {
+      "mean": 0.0566,
+      "low": 0.047,
+      "high": 0.064213
+     },
+     "unclear": {
+      "mean": 0.286,
+      "low": 0.27095,
+      "high": 0.30205
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.3235,
+      "low": 0.301,
+      "high": 0.34355
+     },
+     "far": {
+      "mean": 0.0729,
+      "low": 0.067725,
+      "high": 0.082213
+     },
+     "unclear": {
+      "mean": 0.6036,
+      "low": 0.585338,
+      "high": 0.625688
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0014,
+      "low": 0.000113,
+      "high": 0.002775
+     },
+     "far": {
+      "mean": 0.69195,
+      "low": 0.67995,
+      "high": 0.705263
+     },
+     "unclear": {
+      "mean": 0.30665,
+      "low": 0.293513,
+      "high": 0.318775
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.95425,
+      "low": 0.94585,
+      "high": 0.9621
+     },
+     "unclear": {
+      "mean": 0.04575,
+      "low": 0.0379,
+      "high": 0.05415
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.3064,
+      "low": 0.290188,
+      "high": 0.334338
+     },
+     "far": {
+      "mean": 0.11685,
+      "low": 0.108125,
+      "high": 0.125888
+     },
+     "unclear": {
+      "mean": 0.57675,
+      "low": 0.5563,
+      "high": 0.592988
+     }
+    }
+   }
+  },
+  "margin|200|0.7": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.96805,
+      "low": 0.964613,
+      "high": 0.970888
+     },
+     "far": {
+      "mean": 0.0022,
+      "low": 0.000613,
+      "high": 0.0045
+     },
+     "unclear": {
+      "mean": 0.02975,
+      "low": 0.025,
+      "high": 0.033775
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00095,
+      "low": 0,
+      "high": 0.0015
+     },
+     "far": {
+      "mean": 0.88995,
+      "low": 0.881338,
+      "high": 0.896388
+     },
+     "unclear": {
+      "mean": 0.1091,
+      "low": 0.102225,
+      "high": 0.117275
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99295,
+      "low": 0.991113,
+      "high": 0.9945
+     },
+     "unclear": {
+      "mean": 0.00705,
+      "low": 0.0055,
+      "high": 0.008888
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9213,
+      "low": 0.912075,
+      "high": 0.927388
+     },
+     "far": {
+      "mean": 0.0498,
+      "low": 0.044613,
+      "high": 0.0565
+     },
+     "unclear": {
+      "mean": 0.0289,
+      "low": 0.023288,
+      "high": 0.034775
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.90425,
+      "low": 0.897013,
+      "high": 0.91205
+     },
+     "far": {
+      "mean": 0.0064,
+      "low": 0.004338,
+      "high": 0.008
+     },
+     "unclear": {
+      "mean": 0.08935,
+      "low": 0.082113,
+      "high": 0.097825
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00185,
+      "low": 0.000725,
+      "high": 0.003388
+     },
+     "far": {
+      "mean": 0.76905,
+      "low": 0.760512,
+      "high": 0.777037
+     },
+     "unclear": {
+      "mean": 0.2291,
+      "low": 0.220738,
+      "high": 0.237988
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9788,
+      "low": 0.974675,
+      "high": 0.982275
+     },
+     "unclear": {
+      "mean": 0.0212,
+      "low": 0.017725,
+      "high": 0.025325
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.86215,
+      "low": 0.8472,
+      "high": 0.875588
+     },
+     "far": {
+      "mean": 0.0543,
+      "low": 0.049,
+      "high": 0.060388
+     },
+     "unclear": {
+      "mean": 0.08355,
+      "low": 0.073725,
+      "high": 0.0946
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.86375,
+      "low": 0.856113,
+      "high": 0.871488
+     },
+     "far": {
+      "mean": 0.00785,
+      "low": 0.0055,
+      "high": 0.011275
+     },
+     "unclear": {
+      "mean": 0.1284,
+      "low": 0.121725,
+      "high": 0.134775
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0019,
+      "low": 0.000613,
+      "high": 0.003388
+     },
+     "far": {
+      "mean": 0.6906,
+      "low": 0.669738,
+      "high": 0.708438
+     },
+     "unclear": {
+      "mean": 0.3075,
+      "low": 0.289725,
+      "high": 0.328375
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97345,
+      "low": 0.968563,
+      "high": 0.975888
+     },
+     "unclear": {
+      "mean": 0.02655,
+      "low": 0.024113,
+      "high": 0.031438
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8165,
+      "low": 0.80225,
+      "high": 0.828088
+     },
+     "far": {
+      "mean": 0.0584,
+      "low": 0.051675,
+      "high": 0.064825
+     },
+     "unclear": {
+      "mean": 0.1251,
+      "low": 0.119113,
+      "high": 0.13405
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.89165,
+      "low": 0.87985,
+      "high": 0.90205
+     },
+     "far": {
+      "mean": 0.02465,
+      "low": 0.0174,
+      "high": 0.029275
+     },
+     "unclear": {
+      "mean": 0.0837,
+      "low": 0.075125,
+      "high": 0.092325
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0073,
+      "low": 0.004612,
+      "high": 0.009275
+     },
+     "far": {
+      "mean": 0.78055,
+      "low": 0.77095,
+      "high": 0.7905
+     },
+     "unclear": {
+      "mean": 0.21215,
+      "low": 0.202113,
+      "high": 0.222163
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9816,
+      "low": 0.971688,
+      "high": 0.989713
+     },
+     "unclear": {
+      "mean": 0.0184,
+      "low": 0.010288,
+      "high": 0.028313
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.84605,
+      "low": 0.835563,
+      "high": 0.8546
+     },
+     "far": {
+      "mean": 0.07585,
+      "low": 0.067675,
+      "high": 0.0841
+     },
+     "unclear": {
+      "mean": 0.0781,
+      "low": 0.069125,
+      "high": 0.08815
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.88515,
+      "low": 0.8745,
+      "high": 0.894388
+     },
+     "far": {
+      "mean": 0.025,
+      "low": 0.020225,
+      "high": 0.028438
+     },
+     "unclear": {
+      "mean": 0.08985,
+      "low": 0.080175,
+      "high": 0.099775
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00755,
+      "low": 0.00545,
+      "high": 0.008775
+     },
+     "far": {
+      "mean": 0.77445,
+      "low": 0.75975,
+      "high": 0.786825
+     },
+     "unclear": {
+      "mean": 0.218,
+      "low": 0.206238,
+      "high": 0.233025
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00005,
+      "low": 0,
+      "high": 0.000388
+     },
+     "far": {
+      "mean": 0.9808,
+      "low": 0.973838,
+      "high": 0.986775
+     },
+     "unclear": {
+      "mean": 0.01915,
+      "low": 0.013225,
+      "high": 0.026163
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.842,
+      "low": 0.827188,
+      "high": 0.858938
+     },
+     "far": {
+      "mean": 0.0716,
+      "low": 0.061613,
+      "high": 0.08215
+     },
+     "unclear": {
+      "mean": 0.0864,
+      "low": 0.075513,
+      "high": 0.096775
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.6996,
+      "low": 0.686238,
+      "high": 0.71005
+     },
+     "far": {
+      "mean": 0.11735,
+      "low": 0.110788,
+      "high": 0.126975
+     },
+     "unclear": {
+      "mean": 0.18305,
+      "low": 0.172963,
+      "high": 0.189275
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.03475,
+      "low": 0.030338,
+      "high": 0.039825
+     },
+     "far": {
+      "mean": 0.7393,
+      "low": 0.73,
+      "high": 0.755075
+     },
+     "unclear": {
+      "mean": 0.22595,
+      "low": 0.209938,
+      "high": 0.232163
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0012,
+      "low": 0.000113,
+      "high": 0.002
+     },
+     "far": {
+      "mean": 0.97695,
+      "low": 0.972,
+      "high": 0.979888
+     },
+     "unclear": {
+      "mean": 0.02185,
+      "low": 0.019,
+      "high": 0.027163
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.6641,
+      "low": 0.647113,
+      "high": 0.68055
+     },
+     "far": {
+      "mean": 0.15825,
+      "low": 0.14685,
+      "high": 0.175037
+     },
+     "unclear": {
+      "mean": 0.17765,
+      "low": 0.1664,
+      "high": 0.1912
+     }
+    }
+   }
+  },
+  "margin|200|1": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.968,
+      "low": 0.964613,
+      "high": 0.9705
+     },
+     "far": {
+      "mean": 0.00025,
+      "low": 0,
+      "high": 0.0005
+     },
+     "unclear": {
+      "mean": 0.03175,
+      "low": 0.029,
+      "high": 0.035387
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0001,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.85075,
+      "low": 0.842,
+      "high": 0.857938
+     },
+     "unclear": {
+      "mean": 0.14915,
+      "low": 0.142062,
+      "high": 0.158
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99035,
+      "low": 0.988613,
+      "high": 0.992388
+     },
+     "unclear": {
+      "mean": 0.00965,
+      "low": 0.007612,
+      "high": 0.011388
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9213,
+      "low": 0.912075,
+      "high": 0.927388
+     },
+     "far": {
+      "mean": 0.0482,
+      "low": 0.0425,
+      "high": 0.055775
+     },
+     "unclear": {
+      "mean": 0.0305,
+      "low": 0.025725,
+      "high": 0.035663
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.89155,
+      "low": 0.885725,
+      "high": 0.899213
+     },
+     "far": {
+      "mean": 0.00065,
+      "low": 0,
+      "high": 0.001888
+     },
+     "unclear": {
+      "mean": 0.1078,
+      "low": 0.100338,
+      "high": 0.113888
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00025,
+      "low": 0,
+      "high": 0.001
+     },
+     "far": {
+      "mean": 0.6872,
+      "low": 0.679513,
+      "high": 0.692
+     },
+     "unclear": {
+      "mean": 0.31255,
+      "low": 0.308,
+      "high": 0.320488
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.96895,
+      "low": 0.961688,
+      "high": 0.974663
+     },
+     "unclear": {
+      "mean": 0.03105,
+      "low": 0.025338,
+      "high": 0.038313
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8493,
+      "low": 0.8343,
+      "high": 0.863863
+     },
+     "far": {
+      "mean": 0.04895,
+      "low": 0.042613,
+      "high": 0.057375
+     },
+     "unclear": {
+      "mean": 0.10175,
+      "low": 0.091,
+      "high": 0.112988
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.84155,
+      "low": 0.836725,
+      "high": 0.84855
+     },
+     "far": {
+      "mean": 0.0012,
+      "low": 0.0005,
+      "high": 0.002
+     },
+     "unclear": {
+      "mean": 0.15725,
+      "low": 0.150225,
+      "high": 0.162163
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0003,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.5901,
+      "low": 0.5719,
+      "high": 0.6101
+     },
+     "unclear": {
+      "mean": 0.4096,
+      "low": 0.3899,
+      "high": 0.4276
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9591,
+      "low": 0.95445,
+      "high": 0.96355
+     },
+     "unclear": {
+      "mean": 0.0409,
+      "low": 0.03645,
+      "high": 0.04555
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.7954,
+      "low": 0.784513,
+      "high": 0.806988
+     },
+     "far": {
+      "mean": 0.0503,
+      "low": 0.043225,
+      "high": 0.056275
+     },
+     "unclear": {
+      "mean": 0.1543,
+      "low": 0.1459,
+      "high": 0.159888
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.8716,
+      "low": 0.8599,
+      "high": 0.882388
+     },
+     "far": {
+      "mean": 0.0113,
+      "low": 0.007175,
+      "high": 0.01405
+     },
+     "unclear": {
+      "mean": 0.1171,
+      "low": 0.109063,
+      "high": 0.1281
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0023,
+      "low": 0.000725,
+      "high": 0.003888
+     },
+     "far": {
+      "mean": 0.7039,
+      "low": 0.69195,
+      "high": 0.723413
+     },
+     "unclear": {
+      "mean": 0.2938,
+      "low": 0.274138,
+      "high": 0.304888
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9715,
+      "low": 0.960138,
+      "high": 0.97855
+     },
+     "unclear": {
+      "mean": 0.0285,
+      "low": 0.02145,
+      "high": 0.039863
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8268,
+      "low": 0.816238,
+      "high": 0.836325
+     },
+     "far": {
+      "mean": 0.0604,
+      "low": 0.053613,
+      "high": 0.068
+     },
+     "unclear": {
+      "mean": 0.1128,
+      "low": 0.103113,
+      "high": 0.126587
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.86795,
+      "low": 0.8559,
+      "high": 0.877275
+     },
+     "far": {
+      "mean": 0.01465,
+      "low": 0.011613,
+      "high": 0.018387
+     },
+     "unclear": {
+      "mean": 0.1174,
+      "low": 0.108225,
+      "high": 0.128388
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0039,
+      "low": 0.002338,
+      "high": 0.004888
+     },
+     "far": {
+      "mean": 0.69945,
+      "low": 0.686413,
+      "high": 0.711325
+     },
+     "unclear": {
+      "mean": 0.29665,
+      "low": 0.284788,
+      "high": 0.310088
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97055,
+      "low": 0.96345,
+      "high": 0.977888
+     },
+     "unclear": {
+      "mean": 0.02945,
+      "low": 0.022113,
+      "high": 0.03655
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8251,
+      "low": 0.814225,
+      "high": 0.842888
+     },
+     "far": {
+      "mean": 0.06125,
+      "low": 0.051288,
+      "high": 0.07065
+     },
+     "unclear": {
+      "mean": 0.11365,
+      "low": 0.099513,
+      "high": 0.12205
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.64575,
+      "low": 0.627625,
+      "high": 0.6575
+     },
+     "far": {
+      "mean": 0.0891,
+      "low": 0.082113,
+      "high": 0.097488
+     },
+     "unclear": {
+      "mean": 0.26515,
+      "low": 0.251838,
+      "high": 0.2781
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.02115,
+      "low": 0.01645,
+      "high": 0.024775
+     },
+     "far": {
+      "mean": 0.6588,
+      "low": 0.650338,
+      "high": 0.6696
+     },
+     "unclear": {
+      "mean": 0.32005,
+      "low": 0.309175,
+      "high": 0.331263
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00065,
+      "low": 0,
+      "high": 0.001388
+     },
+     "far": {
+      "mean": 0.96525,
+      "low": 0.958725,
+      "high": 0.970275
+     },
+     "unclear": {
+      "mean": 0.0341,
+      "low": 0.029113,
+      "high": 0.040888
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.61075,
+      "low": 0.5904,
+      "high": 0.629988
+     },
+     "far": {
+      "mean": 0.1295,
+      "low": 0.121113,
+      "high": 0.142213
+     },
+     "unclear": {
+      "mean": 0.25975,
+      "low": 0.248,
+      "high": 0.27775
+     }
+    }
+   }
+  },
+  "margin|200|1.5": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.968,
+      "low": 0.964613,
+      "high": 0.9705
+     },
+     "far": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "unclear": {
+      "mean": 0.032,
+      "low": 0.0295,
+      "high": 0.035387
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.7906,
+      "low": 0.7814,
+      "high": 0.801488
+     },
+     "unclear": {
+      "mean": 0.2094,
+      "low": 0.198513,
+      "high": 0.2186
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.98715,
+      "low": 0.985113,
+      "high": 0.989275
+     },
+     "unclear": {
+      "mean": 0.01285,
+      "low": 0.010725,
+      "high": 0.014888
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.92125,
+      "low": 0.911963,
+      "high": 0.927388
+     },
+     "far": {
+      "mean": 0.04785,
+      "low": 0.0415,
+      "high": 0.055388
+     },
+     "unclear": {
+      "mean": 0.0309,
+      "low": 0.025838,
+      "high": 0.03655
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.84765,
+      "low": 0.840012,
+      "high": 0.854163
+     },
+     "far": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "unclear": {
+      "mean": 0.15235,
+      "low": 0.145837,
+      "high": 0.159988
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.569,
+      "low": 0.55985,
+      "high": 0.580375
+     },
+     "unclear": {
+      "mean": 0.431,
+      "low": 0.419625,
+      "high": 0.44015
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.95255,
+      "low": 0.943688,
+      "high": 0.96115
+     },
+     "unclear": {
+      "mean": 0.04745,
+      "low": 0.03885,
+      "high": 0.056313
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.80525,
+      "low": 0.7934,
+      "high": 0.8171
+     },
+     "far": {
+      "mean": 0.0473,
+      "low": 0.041613,
+      "high": 0.05565
+     },
+     "unclear": {
+      "mean": 0.14745,
+      "low": 0.136675,
+      "high": 0.15605
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.75525,
+      "low": 0.74595,
+      "high": 0.76815
+     },
+     "far": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "unclear": {
+      "mean": 0.24475,
+      "low": 0.23185,
+      "high": 0.25405
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.4439,
+      "low": 0.432838,
+      "high": 0.465875
+     },
+     "unclear": {
+      "mean": 0.5561,
+      "low": 0.534125,
+      "high": 0.567163
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.93565,
+      "low": 0.928238,
+      "high": 0.944425
+     },
+     "unclear": {
+      "mean": 0.06435,
+      "low": 0.055575,
+      "high": 0.071763
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.7175,
+      "low": 0.712225,
+      "high": 0.728875
+     },
+     "far": {
+      "mean": 0.04835,
+      "low": 0.041113,
+      "high": 0.05455
+     },
+     "unclear": {
+      "mean": 0.23415,
+      "low": 0.225838,
+      "high": 0.241825
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.8141,
+      "low": 0.802563,
+      "high": 0.825713
+     },
+     "far": {
+      "mean": 0.00185,
+      "low": 0.000613,
+      "high": 0.003775
+     },
+     "unclear": {
+      "mean": 0.18405,
+      "low": 0.172625,
+      "high": 0.194775
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0001,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.581,
+      "low": 0.5684,
+      "high": 0.5961
+     },
+     "unclear": {
+      "mean": 0.4189,
+      "low": 0.4039,
+      "high": 0.431213
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9556,
+      "low": 0.9448,
+      "high": 0.962888
+     },
+     "unclear": {
+      "mean": 0.0444,
+      "low": 0.037113,
+      "high": 0.0552
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.7704,
+      "low": 0.756075,
+      "high": 0.783438
+     },
+     "far": {
+      "mean": 0.05075,
+      "low": 0.043613,
+      "high": 0.058988
+     },
+     "unclear": {
+      "mean": 0.17885,
+      "low": 0.167738,
+      "high": 0.194363
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.8164,
+      "low": 0.803513,
+      "high": 0.828875
+     },
+     "far": {
+      "mean": 0.0072,
+      "low": 0.006,
+      "high": 0.0085
+     },
+     "unclear": {
+      "mean": 0.1764,
+      "low": 0.163625,
+      "high": 0.19015
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00125,
+      "low": 0.0005,
+      "high": 0.002
+     },
+     "far": {
+      "mean": 0.5819,
+      "low": 0.558838,
+      "high": 0.595663
+     },
+     "unclear": {
+      "mean": 0.41685,
+      "low": 0.403613,
+      "high": 0.439938
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9544,
+      "low": 0.948,
+      "high": 0.962438
+     },
+     "unclear": {
+      "mean": 0.0456,
+      "low": 0.037563,
+      "high": 0.052
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.77345,
+      "low": 0.75985,
+      "high": 0.791663
+     },
+     "far": {
+      "mean": 0.05425,
+      "low": 0.04445,
+      "high": 0.060775
+     },
+     "unclear": {
+      "mean": 0.1723,
+      "low": 0.157288,
+      "high": 0.184163
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.5356,
+      "low": 0.514338,
+      "high": 0.558563
+     },
+     "far": {
+      "mean": 0.05515,
+      "low": 0.050613,
+      "high": 0.05955
+     },
+     "unclear": {
+      "mean": 0.40925,
+      "low": 0.38545,
+      "high": 0.43
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0089,
+      "low": 0.006225,
+      "high": 0.0105
+     },
+     "far": {
+      "mean": 0.5265,
+      "low": 0.503362,
+      "high": 0.546275
+     },
+     "unclear": {
+      "mean": 0.4646,
+      "low": 0.443613,
+      "high": 0.4877
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0004,
+      "low": 0,
+      "high": 0.001
+     },
+     "far": {
+      "mean": 0.94255,
+      "low": 0.9308,
+      "high": 0.948775
+     },
+     "unclear": {
+      "mean": 0.05705,
+      "low": 0.051,
+      "high": 0.069088
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.5044,
+      "low": 0.486,
+      "high": 0.522525
+     },
+     "far": {
+      "mean": 0.09915,
+      "low": 0.090725,
+      "high": 0.109163
+     },
+     "unclear": {
+      "mean": 0.39645,
+      "low": 0.383725,
+      "high": 0.409488
+     }
+    }
+   }
+  },
+  "probability|100|0.001|0.8": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.9677,
+      "low": 0.9645,
+      "high": 0.970388
+     },
+     "far": {
+      "mean": 0.00065,
+      "low": 0,
+      "high": 0.001775
+     },
+     "unclear": {
+      "mean": 0.03165,
+      "low": 0.028113,
+      "high": 0.035275
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9713,
+      "low": 0.96595,
+      "high": 0.97555
+     },
+     "unclear": {
+      "mean": 0.0287,
+      "low": 0.02445,
+      "high": 0.03405
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99175,
+      "low": 0.989725,
+      "high": 0.993775
+     },
+     "unclear": {
+      "mean": 0.00825,
+      "low": 0.006225,
+      "high": 0.010275
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9211,
+      "low": 0.911963,
+      "high": 0.926888
+     },
+     "far": {
+      "mean": 0.04865,
+      "low": 0.042838,
+      "high": 0.055775
+     },
+     "unclear": {
+      "mean": 0.03025,
+      "low": 0.02495,
+      "high": 0.035663
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.83215,
+      "low": 0.826225,
+      "high": 0.840825
+     },
+     "far": {
+      "mean": 0.0029,
+      "low": 0.001613,
+      "high": 0.004388
+     },
+     "unclear": {
+      "mean": 0.16495,
+      "low": 0.156288,
+      "high": 0.170775
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.89965,
+      "low": 0.890025,
+      "high": 0.904275
+     },
+     "unclear": {
+      "mean": 0.10035,
+      "low": 0.095725,
+      "high": 0.109975
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9756,
+      "low": 0.9704,
+      "high": 0.980275
+     },
+     "unclear": {
+      "mean": 0.0244,
+      "low": 0.019725,
+      "high": 0.0296
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.79315,
+      "low": 0.777863,
+      "high": 0.805938
+     },
+     "far": {
+      "mean": 0.05075,
+      "low": 0.044725,
+      "high": 0.0591
+     },
+     "unclear": {
+      "mean": 0.1561,
+      "low": 0.145562,
+      "high": 0.166813
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.73485,
+      "low": 0.723963,
+      "high": 0.743438
+     },
+     "far": {
+      "mean": 0.00365,
+      "low": 0.001338,
+      "high": 0.005775
+     },
+     "unclear": {
+      "mean": 0.2615,
+      "low": 0.252788,
+      "high": 0.273875
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.847,
+      "low": 0.831163,
+      "high": 0.860125
+     },
+     "unclear": {
+      "mean": 0.153,
+      "low": 0.139875,
+      "high": 0.168838
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.96875,
+      "low": 0.963338,
+      "high": 0.973
+     },
+     "unclear": {
+      "mean": 0.03125,
+      "low": 0.027,
+      "high": 0.036663
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.6988,
+      "low": 0.685463,
+      "high": 0.71475
+     },
+     "far": {
+      "mean": 0.0536,
+      "low": 0.047,
+      "high": 0.060488
+     },
+     "unclear": {
+      "mean": 0.2476,
+      "low": 0.236787,
+      "high": 0.259388
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.7665,
+      "low": 0.748963,
+      "high": 0.780813
+     },
+     "far": {
+      "mean": 0.0172,
+      "low": 0.011125,
+      "high": 0.02
+     },
+     "unclear": {
+      "mean": 0.2163,
+      "low": 0.201575,
+      "high": 0.231375
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.90355,
+      "low": 0.899225,
+      "high": 0.906
+     },
+     "unclear": {
+      "mean": 0.09645,
+      "low": 0.094,
+      "high": 0.100775
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.979,
+      "low": 0.9704,
+      "high": 0.985775
+     },
+     "unclear": {
+      "mean": 0.021,
+      "low": 0.014225,
+      "high": 0.0296
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.72745,
+      "low": 0.7118,
+      "high": 0.741888
+     },
+     "far": {
+      "mean": 0.06675,
+      "low": 0.058175,
+      "high": 0.074938
+     },
+     "unclear": {
+      "mean": 0.2058,
+      "low": 0.193238,
+      "high": 0.222463
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.77795,
+      "low": 0.766838,
+      "high": 0.789263
+     },
+     "far": {
+      "mean": 0.025,
+      "low": 0.021613,
+      "high": 0.028388
+     },
+     "unclear": {
+      "mean": 0.19705,
+      "low": 0.184013,
+      "high": 0.206325
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00035,
+      "low": 0,
+      "high": 0.001
+     },
+     "far": {
+      "mean": 0.90335,
+      "low": 0.894125,
+      "high": 0.910275
+     },
+     "unclear": {
+      "mean": 0.0963,
+      "low": 0.089613,
+      "high": 0.105488
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9776,
+      "low": 0.97045,
+      "high": 0.983388
+     },
+     "unclear": {
+      "mean": 0.0224,
+      "low": 0.016613,
+      "high": 0.02955
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.73735,
+      "low": 0.721838,
+      "high": 0.7582
+     },
+     "far": {
+      "mean": 0.0721,
+      "low": 0.062063,
+      "high": 0.084863
+     },
+     "unclear": {
+      "mean": 0.19055,
+      "low": 0.175612,
+      "high": 0.207875
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.4157,
+      "low": 0.39135,
+      "high": 0.434713
+     },
+     "far": {
+      "mean": 0.1567,
+      "low": 0.150675,
+      "high": 0.167975
+     },
+     "unclear": {
+      "mean": 0.4276,
+      "low": 0.408787,
+      "high": 0.452688
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00265,
+      "low": 0.000613,
+      "high": 0.005
+     },
+     "far": {
+      "mean": 0.86405,
+      "low": 0.856613,
+      "high": 0.880525
+     },
+     "unclear": {
+      "mean": 0.1333,
+      "low": 0.118638,
+      "high": 0.140163
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0002,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.9774,
+      "low": 0.973225,
+      "high": 0.980888
+     },
+     "unclear": {
+      "mean": 0.0224,
+      "low": 0.018725,
+      "high": 0.026387
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.3908,
+      "low": 0.3789,
+      "high": 0.416238
+     },
+     "far": {
+      "mean": 0.1947,
+      "low": 0.1804,
+      "high": 0.206663
+     },
+     "unclear": {
+      "mean": 0.4145,
+      "low": 0.3955,
+      "high": 0.4332
+     }
+    }
+   }
+  },
+  "probability|100|0.001|0.9": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.9673,
+      "low": 0.964112,
+      "high": 0.969888
+     },
+     "far": {
+      "mean": 0.00065,
+      "low": 0,
+      "high": 0.001775
+     },
+     "unclear": {
+      "mean": 0.03205,
+      "low": 0.028613,
+      "high": 0.035387
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9713,
+      "low": 0.96595,
+      "high": 0.97555
+     },
+     "unclear": {
+      "mean": 0.0287,
+      "low": 0.02445,
+      "high": 0.03405
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99175,
+      "low": 0.989725,
+      "high": 0.993775
+     },
+     "unclear": {
+      "mean": 0.00825,
+      "low": 0.006225,
+      "high": 0.010275
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9209,
+      "low": 0.911963,
+      "high": 0.926388
+     },
+     "far": {
+      "mean": 0.04865,
+      "low": 0.042838,
+      "high": 0.055775
+     },
+     "unclear": {
+      "mean": 0.03045,
+      "low": 0.02495,
+      "high": 0.035663
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.78365,
+      "low": 0.775013,
+      "high": 0.792888
+     },
+     "far": {
+      "mean": 0.0029,
+      "low": 0.001613,
+      "high": 0.004388
+     },
+     "unclear": {
+      "mean": 0.21345,
+      "low": 0.204612,
+      "high": 0.221875
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.89965,
+      "low": 0.890025,
+      "high": 0.904275
+     },
+     "unclear": {
+      "mean": 0.10035,
+      "low": 0.095725,
+      "high": 0.109975
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9756,
+      "low": 0.9704,
+      "high": 0.980275
+     },
+     "unclear": {
+      "mean": 0.0244,
+      "low": 0.019725,
+      "high": 0.0296
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.7487,
+      "low": 0.739175,
+      "high": 0.761213
+     },
+     "far": {
+      "mean": 0.05075,
+      "low": 0.044725,
+      "high": 0.0591
+     },
+     "unclear": {
+      "mean": 0.20055,
+      "low": 0.187563,
+      "high": 0.20955
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.6524,
+      "low": 0.63625,
+      "high": 0.66715
+     },
+     "far": {
+      "mean": 0.00365,
+      "low": 0.001338,
+      "high": 0.005775
+     },
+     "unclear": {
+      "mean": 0.34395,
+      "low": 0.330125,
+      "high": 0.362412
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.847,
+      "low": 0.831163,
+      "high": 0.860125
+     },
+     "unclear": {
+      "mean": 0.153,
+      "low": 0.139875,
+      "high": 0.168838
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.96875,
+      "low": 0.963338,
+      "high": 0.973
+     },
+     "unclear": {
+      "mean": 0.03125,
+      "low": 0.027,
+      "high": 0.036663
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.61615,
+      "low": 0.600488,
+      "high": 0.633538
+     },
+     "far": {
+      "mean": 0.0536,
+      "low": 0.047,
+      "high": 0.060488
+     },
+     "unclear": {
+      "mean": 0.33025,
+      "low": 0.316838,
+      "high": 0.344763
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.70905,
+      "low": 0.69365,
+      "high": 0.720663
+     },
+     "far": {
+      "mean": 0.0172,
+      "low": 0.011125,
+      "high": 0.02
+     },
+     "unclear": {
+      "mean": 0.27375,
+      "low": 0.263413,
+      "high": 0.286688
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.90355,
+      "low": 0.899225,
+      "high": 0.906
+     },
+     "unclear": {
+      "mean": 0.09645,
+      "low": 0.094,
+      "high": 0.100775
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.979,
+      "low": 0.9704,
+      "high": 0.985775
+     },
+     "unclear": {
+      "mean": 0.021,
+      "low": 0.014225,
+      "high": 0.0296
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.6746,
+      "low": 0.656625,
+      "high": 0.693938
+     },
+     "far": {
+      "mean": 0.06675,
+      "low": 0.058175,
+      "high": 0.074938
+     },
+     "unclear": {
+      "mean": 0.25865,
+      "low": 0.242288,
+      "high": 0.271888
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.7285,
+      "low": 0.722112,
+      "high": 0.737275
+     },
+     "far": {
+      "mean": 0.025,
+      "low": 0.021613,
+      "high": 0.028388
+     },
+     "unclear": {
+      "mean": 0.2465,
+      "low": 0.23745,
+      "high": 0.253163
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00025,
+      "low": 0,
+      "high": 0.000888
+     },
+     "far": {
+      "mean": 0.90335,
+      "low": 0.894125,
+      "high": 0.910275
+     },
+     "unclear": {
+      "mean": 0.0964,
+      "low": 0.089613,
+      "high": 0.105875
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9776,
+      "low": 0.97045,
+      "high": 0.983388
+     },
+     "unclear": {
+      "mean": 0.0224,
+      "low": 0.016613,
+      "high": 0.02955
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.69085,
+      "low": 0.673613,
+      "high": 0.711038
+     },
+     "far": {
+      "mean": 0.0721,
+      "low": 0.062063,
+      "high": 0.084863
+     },
+     "unclear": {
+      "mean": 0.23705,
+      "low": 0.224063,
+      "high": 0.253163
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.3478,
+      "low": 0.3213,
+      "high": 0.3655
+     },
+     "far": {
+      "mean": 0.1567,
+      "low": 0.150675,
+      "high": 0.167975
+     },
+     "unclear": {
+      "mean": 0.4955,
+      "low": 0.47485,
+      "high": 0.522737
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00135,
+      "low": 0.000113,
+      "high": 0.002775
+     },
+     "far": {
+      "mean": 0.86405,
+      "low": 0.856613,
+      "high": 0.880525
+     },
+     "unclear": {
+      "mean": 0.1346,
+      "low": 0.119138,
+      "high": 0.14155
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0001,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.9774,
+      "low": 0.973225,
+      "high": 0.980888
+     },
+     "unclear": {
+      "mean": 0.0225,
+      "low": 0.019113,
+      "high": 0.026775
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.32985,
+      "low": 0.316225,
+      "high": 0.356288
+     },
+     "far": {
+      "mean": 0.1947,
+      "low": 0.1804,
+      "high": 0.206663
+     },
+     "unclear": {
+      "mean": 0.47545,
+      "low": 0.45545,
+      "high": 0.495738
+     }
+    }
+   }
+  },
+  "probability|100|0.01|0.8": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.9677,
+      "low": 0.9645,
+      "high": 0.970388
+     },
+     "far": {
+      "mean": 0.0102,
+      "low": 0.007725,
+      "high": 0.012888
+     },
+     "unclear": {
+      "mean": 0.0221,
+      "low": 0.01745,
+      "high": 0.026163
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.98265,
+      "low": 0.979225,
+      "high": 0.98655
+     },
+     "unclear": {
+      "mean": 0.01735,
+      "low": 0.01345,
+      "high": 0.020775
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99645,
+      "low": 0.9955,
+      "high": 0.9975
+     },
+     "unclear": {
+      "mean": 0.00355,
+      "low": 0.0025,
+      "high": 0.0045
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9211,
+      "low": 0.911963,
+      "high": 0.926888
+     },
+     "far": {
+      "mean": 0.05685,
+      "low": 0.052,
+      "high": 0.06415
+     },
+     "unclear": {
+      "mean": 0.02205,
+      "low": 0.019613,
+      "high": 0.02555
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.83215,
+      "low": 0.826225,
+      "high": 0.840825
+     },
+     "far": {
+      "mean": 0.0288,
+      "low": 0.025113,
+      "high": 0.034488
+     },
+     "unclear": {
+      "mean": 0.13905,
+      "low": 0.128963,
+      "high": 0.146275
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.94305,
+      "low": 0.939063,
+      "high": 0.947437
+     },
+     "unclear": {
+      "mean": 0.05695,
+      "low": 0.052563,
+      "high": 0.060938
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99015,
+      "low": 0.98695,
+      "high": 0.993
+     },
+     "unclear": {
+      "mean": 0.00985,
+      "low": 0.007,
+      "high": 0.01305
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.79315,
+      "low": 0.777863,
+      "high": 0.805938
+     },
+     "far": {
+      "mean": 0.07505,
+      "low": 0.066675,
+      "high": 0.081388
+     },
+     "unclear": {
+      "mean": 0.1318,
+      "low": 0.124113,
+      "high": 0.1421
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.73485,
+      "low": 0.723963,
+      "high": 0.743438
+     },
+     "far": {
+      "mean": 0.03635,
+      "low": 0.032225,
+      "high": 0.041388
+     },
+     "unclear": {
+      "mean": 0.2288,
+      "low": 0.220063,
+      "high": 0.243587
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.91705,
+      "low": 0.905525,
+      "high": 0.923275
+     },
+     "unclear": {
+      "mean": 0.08295,
+      "low": 0.076725,
+      "high": 0.094475
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.98785,
+      "low": 0.982675,
+      "high": 0.993325
+     },
+     "unclear": {
+      "mean": 0.01215,
+      "low": 0.006675,
+      "high": 0.017325
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.6988,
+      "low": 0.685463,
+      "high": 0.71475
+     },
+     "far": {
+      "mean": 0.08575,
+      "low": 0.078125,
+      "high": 0.09465
+     },
+     "unclear": {
+      "mean": 0.21545,
+      "low": 0.205225,
+      "high": 0.227275
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.7665,
+      "low": 0.748963,
+      "high": 0.780813
+     },
+     "far": {
+      "mean": 0.04895,
+      "low": 0.040563,
+      "high": 0.056388
+     },
+     "unclear": {
+      "mean": 0.18455,
+      "low": 0.174787,
+      "high": 0.195325
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9499,
+      "low": 0.946225,
+      "high": 0.954775
+     },
+     "unclear": {
+      "mean": 0.0501,
+      "low": 0.045225,
+      "high": 0.053775
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.991,
+      "low": 0.988,
+      "high": 0.994825
+     },
+     "unclear": {
+      "mean": 0.009,
+      "low": 0.005175,
+      "high": 0.012
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.72745,
+      "low": 0.7118,
+      "high": 0.741888
+     },
+     "far": {
+      "mean": 0.0987,
+      "low": 0.090188,
+      "high": 0.106163
+     },
+     "unclear": {
+      "mean": 0.17385,
+      "low": 0.162,
+      "high": 0.18915
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.77795,
+      "low": 0.766838,
+      "high": 0.789263
+     },
+     "far": {
+      "mean": 0.0527,
+      "low": 0.047725,
+      "high": 0.056888
+     },
+     "unclear": {
+      "mean": 0.16935,
+      "low": 0.156638,
+      "high": 0.180163
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00035,
+      "low": 0,
+      "high": 0.001
+     },
+     "far": {
+      "mean": 0.94645,
+      "low": 0.938125,
+      "high": 0.953938
+     },
+     "unclear": {
+      "mean": 0.0532,
+      "low": 0.045675,
+      "high": 0.061875
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99185,
+      "low": 0.987613,
+      "high": 0.994888
+     },
+     "unclear": {
+      "mean": 0.00815,
+      "low": 0.005113,
+      "high": 0.012388
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.73735,
+      "low": 0.721838,
+      "high": 0.7582
+     },
+     "far": {
+      "mean": 0.09805,
+      "low": 0.0875,
+      "high": 0.110775
+     },
+     "unclear": {
+      "mean": 0.1646,
+      "low": 0.151612,
+      "high": 0.18055
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.4157,
+      "low": 0.39135,
+      "high": 0.434713
+     },
+     "far": {
+      "mean": 0.2193,
+      "low": 0.208013,
+      "high": 0.233213
+     },
+     "unclear": {
+      "mean": 0.365,
+      "low": 0.341988,
+      "high": 0.389788
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00265,
+      "low": 0.000613,
+      "high": 0.005
+     },
+     "far": {
+      "mean": 0.92195,
+      "low": 0.913238,
+      "high": 0.931863
+     },
+     "unclear": {
+      "mean": 0.0754,
+      "low": 0.06685,
+      "high": 0.08255
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0002,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.9905,
+      "low": 0.989,
+      "high": 0.993275
+     },
+     "unclear": {
+      "mean": 0.0093,
+      "low": 0.006725,
+      "high": 0.011
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.3908,
+      "low": 0.3789,
+      "high": 0.416238
+     },
+     "far": {
+      "mean": 0.2581,
+      "low": 0.238725,
+      "high": 0.270775
+     },
+     "unclear": {
+      "mean": 0.3511,
+      "low": 0.329763,
+      "high": 0.369975
+     }
+    }
+   }
+  },
+  "probability|100|0.01|0.9": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.9673,
+      "low": 0.964112,
+      "high": 0.969888
+     },
+     "far": {
+      "mean": 0.0102,
+      "low": 0.007725,
+      "high": 0.012888
+     },
+     "unclear": {
+      "mean": 0.0225,
+      "low": 0.01795,
+      "high": 0.026663
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.98265,
+      "low": 0.979225,
+      "high": 0.98655
+     },
+     "unclear": {
+      "mean": 0.01735,
+      "low": 0.01345,
+      "high": 0.020775
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99645,
+      "low": 0.9955,
+      "high": 0.9975
+     },
+     "unclear": {
+      "mean": 0.00355,
+      "low": 0.0025,
+      "high": 0.0045
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9209,
+      "low": 0.911963,
+      "high": 0.926388
+     },
+     "far": {
+      "mean": 0.05685,
+      "low": 0.052,
+      "high": 0.06415
+     },
+     "unclear": {
+      "mean": 0.02225,
+      "low": 0.019613,
+      "high": 0.02555
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.78365,
+      "low": 0.775013,
+      "high": 0.792888
+     },
+     "far": {
+      "mean": 0.0288,
+      "low": 0.025113,
+      "high": 0.034488
+     },
+     "unclear": {
+      "mean": 0.18755,
+      "low": 0.177062,
+      "high": 0.198813
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.94305,
+      "low": 0.939063,
+      "high": 0.947437
+     },
+     "unclear": {
+      "mean": 0.05695,
+      "low": 0.052563,
+      "high": 0.060938
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99015,
+      "low": 0.98695,
+      "high": 0.993
+     },
+     "unclear": {
+      "mean": 0.00985,
+      "low": 0.007,
+      "high": 0.01305
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.7487,
+      "low": 0.739175,
+      "high": 0.761213
+     },
+     "far": {
+      "mean": 0.07505,
+      "low": 0.066675,
+      "high": 0.081388
+     },
+     "unclear": {
+      "mean": 0.17625,
+      "low": 0.166113,
+      "high": 0.187813
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.6524,
+      "low": 0.63625,
+      "high": 0.66715
+     },
+     "far": {
+      "mean": 0.03635,
+      "low": 0.032225,
+      "high": 0.041388
+     },
+     "unclear": {
+      "mean": 0.31125,
+      "low": 0.295338,
+      "high": 0.3302
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.91705,
+      "low": 0.905525,
+      "high": 0.923275
+     },
+     "unclear": {
+      "mean": 0.08295,
+      "low": 0.076725,
+      "high": 0.094475
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.98785,
+      "low": 0.982675,
+      "high": 0.993325
+     },
+     "unclear": {
+      "mean": 0.01215,
+      "low": 0.006675,
+      "high": 0.017325
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.61615,
+      "low": 0.600488,
+      "high": 0.633538
+     },
+     "far": {
+      "mean": 0.08575,
+      "low": 0.078125,
+      "high": 0.09465
+     },
+     "unclear": {
+      "mean": 0.2981,
+      "low": 0.288337,
+      "high": 0.312138
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.70905,
+      "low": 0.69365,
+      "high": 0.720663
+     },
+     "far": {
+      "mean": 0.04895,
+      "low": 0.040563,
+      "high": 0.056388
+     },
+     "unclear": {
+      "mean": 0.242,
+      "low": 0.236287,
+      "high": 0.251313
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9499,
+      "low": 0.946225,
+      "high": 0.954775
+     },
+     "unclear": {
+      "mean": 0.0501,
+      "low": 0.045225,
+      "high": 0.053775
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.991,
+      "low": 0.988,
+      "high": 0.994825
+     },
+     "unclear": {
+      "mean": 0.009,
+      "low": 0.005175,
+      "high": 0.012
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.6746,
+      "low": 0.656625,
+      "high": 0.693938
+     },
+     "far": {
+      "mean": 0.0987,
+      "low": 0.090188,
+      "high": 0.106163
+     },
+     "unclear": {
+      "mean": 0.2267,
+      "low": 0.20995,
+      "high": 0.245025
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.7285,
+      "low": 0.722112,
+      "high": 0.737275
+     },
+     "far": {
+      "mean": 0.0527,
+      "low": 0.047725,
+      "high": 0.056888
+     },
+     "unclear": {
+      "mean": 0.2188,
+      "low": 0.209738,
+      "high": 0.224888
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00025,
+      "low": 0,
+      "high": 0.000888
+     },
+     "far": {
+      "mean": 0.94645,
+      "low": 0.938125,
+      "high": 0.953938
+     },
+     "unclear": {
+      "mean": 0.0533,
+      "low": 0.045675,
+      "high": 0.061875
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99185,
+      "low": 0.987613,
+      "high": 0.994888
+     },
+     "unclear": {
+      "mean": 0.00815,
+      "low": 0.005113,
+      "high": 0.012388
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.69085,
+      "low": 0.673613,
+      "high": 0.711038
+     },
+     "far": {
+      "mean": 0.09805,
+      "low": 0.0875,
+      "high": 0.110775
+     },
+     "unclear": {
+      "mean": 0.2111,
+      "low": 0.198838,
+      "high": 0.2296
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.3478,
+      "low": 0.3213,
+      "high": 0.3655
+     },
+     "far": {
+      "mean": 0.2193,
+      "low": 0.208013,
+      "high": 0.233213
+     },
+     "unclear": {
+      "mean": 0.4329,
+      "low": 0.4076,
+      "high": 0.459838
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00135,
+      "low": 0.000113,
+      "high": 0.002775
+     },
+     "far": {
+      "mean": 0.92195,
+      "low": 0.913238,
+      "high": 0.931863
+     },
+     "unclear": {
+      "mean": 0.0767,
+      "low": 0.067688,
+      "high": 0.085375
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0001,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.9905,
+      "low": 0.989,
+      "high": 0.993275
+     },
+     "unclear": {
+      "mean": 0.0094,
+      "low": 0.006725,
+      "high": 0.011
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.32985,
+      "low": 0.316225,
+      "high": 0.356288
+     },
+     "far": {
+      "mean": 0.2581,
+      "low": 0.238725,
+      "high": 0.270775
+     },
+     "unclear": {
+      "mean": 0.41205,
+      "low": 0.390813,
+      "high": 0.429163
+     }
+    }
+   }
+  },
+  "probability|150|0.001|0.8": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.968,
+      "low": 0.964613,
+      "high": 0.9705
+     },
+     "far": {
+      "mean": 0.0004,
+      "low": 0,
+      "high": 0.001
+     },
+     "unclear": {
+      "mean": 0.0316,
+      "low": 0.028613,
+      "high": 0.035275
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.96615,
+      "low": 0.963112,
+      "high": 0.969888
+     },
+     "unclear": {
+      "mean": 0.03385,
+      "low": 0.030113,
+      "high": 0.036888
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99055,
+      "low": 0.989,
+      "high": 0.992
+     },
+     "unclear": {
+      "mean": 0.00945,
+      "low": 0.008,
+      "high": 0.011
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9213,
+      "low": 0.912075,
+      "high": 0.927388
+     },
+     "far": {
+      "mean": 0.0482,
+      "low": 0.0425,
+      "high": 0.055775
+     },
+     "unclear": {
+      "mean": 0.0305,
+      "low": 0.025725,
+      "high": 0.035663
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.89835,
+      "low": 0.8924,
+      "high": 0.905438
+     },
+     "far": {
+      "mean": 0.00105,
+      "low": 0.0005,
+      "high": 0.002
+     },
+     "unclear": {
+      "mean": 0.1006,
+      "low": 0.093725,
+      "high": 0.106988
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0001,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.8259,
+      "low": 0.815125,
+      "high": 0.834775
+     },
+     "unclear": {
+      "mean": 0.174,
+      "low": 0.165113,
+      "high": 0.184875
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9702,
+      "low": 0.963463,
+      "high": 0.975825
+     },
+     "unclear": {
+      "mean": 0.0298,
+      "low": 0.024175,
+      "high": 0.036538
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.85645,
+      "low": 0.841363,
+      "high": 0.8702
+     },
+     "far": {
+      "mean": 0.04925,
+      "low": 0.042838,
+      "high": 0.0576
+     },
+     "unclear": {
+      "mean": 0.0943,
+      "low": 0.081563,
+      "high": 0.105825
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.85415,
+      "low": 0.846613,
+      "high": 0.860988
+     },
+     "far": {
+      "mean": 0.00135,
+      "low": 0.0005,
+      "high": 0.002388
+     },
+     "unclear": {
+      "mean": 0.1445,
+      "low": 0.138288,
+      "high": 0.151888
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00025,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.72635,
+      "low": 0.70415,
+      "high": 0.7493
+     },
+     "unclear": {
+      "mean": 0.2734,
+      "low": 0.250588,
+      "high": 0.295462
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9618,
+      "low": 0.95745,
+      "high": 0.965663
+     },
+     "unclear": {
+      "mean": 0.0382,
+      "low": 0.034338,
+      "high": 0.04255
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.80765,
+      "low": 0.79585,
+      "high": 0.820313
+     },
+     "far": {
+      "mean": 0.05085,
+      "low": 0.044113,
+      "high": 0.05755
+     },
+     "unclear": {
+      "mean": 0.1415,
+      "low": 0.134,
+      "high": 0.147388
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.8767,
+      "low": 0.866838,
+      "high": 0.886875
+     },
+     "far": {
+      "mean": 0.0117,
+      "low": 0.007175,
+      "high": 0.014388
+     },
+     "unclear": {
+      "mean": 0.1116,
+      "low": 0.103625,
+      "high": 0.120388
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00125,
+      "low": 0.0005,
+      "high": 0.002388
+     },
+     "far": {
+      "mean": 0.8261,
+      "low": 0.8164,
+      "high": 0.836488
+     },
+     "unclear": {
+      "mean": 0.17265,
+      "low": 0.162625,
+      "high": 0.182213
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97405,
+      "low": 0.964463,
+      "high": 0.98155
+     },
+     "unclear": {
+      "mean": 0.02595,
+      "low": 0.01845,
+      "high": 0.035538
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8317,
+      "low": 0.822288,
+      "high": 0.840775
+     },
+     "far": {
+      "mean": 0.0611,
+      "low": 0.054,
+      "high": 0.069663
+     },
+     "unclear": {
+      "mean": 0.1072,
+      "low": 0.097013,
+      "high": 0.120313
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.86975,
+      "low": 0.858838,
+      "high": 0.878488
+     },
+     "far": {
+      "mean": 0.0164,
+      "low": 0.012613,
+      "high": 0.020438
+     },
+     "unclear": {
+      "mean": 0.11385,
+      "low": 0.106063,
+      "high": 0.123163
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0022,
+      "low": 0.001113,
+      "high": 0.003388
+     },
+     "far": {
+      "mean": 0.82855,
+      "low": 0.812313,
+      "high": 0.8391
+     },
+     "unclear": {
+      "mean": 0.16925,
+      "low": 0.15785,
+      "high": 0.185075
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00005,
+      "low": 0,
+      "high": 0.000388
+     },
+     "far": {
+      "mean": 0.973,
+      "low": 0.967112,
+      "high": 0.97955
+     },
+     "unclear": {
+      "mean": 0.02695,
+      "low": 0.02045,
+      "high": 0.032888
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8277,
+      "low": 0.815063,
+      "high": 0.843825
+     },
+     "far": {
+      "mean": 0.0633,
+      "low": 0.054063,
+      "high": 0.07365
+     },
+     "unclear": {
+      "mean": 0.109,
+      "low": 0.09795,
+      "high": 0.117275
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.6369,
+      "low": 0.619025,
+      "high": 0.654425
+     },
+     "far": {
+      "mean": 0.10365,
+      "low": 0.096175,
+      "high": 0.113038
+     },
+     "unclear": {
+      "mean": 0.25945,
+      "low": 0.243688,
+      "high": 0.267938
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.01695,
+      "low": 0.012725,
+      "high": 0.019775
+     },
+     "far": {
+      "mean": 0.76285,
+      "low": 0.75495,
+      "high": 0.770938
+     },
+     "unclear": {
+      "mean": 0.2202,
+      "low": 0.212175,
+      "high": 0.2255
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0007,
+      "low": 0,
+      "high": 0.001775
+     },
+     "far": {
+      "mean": 0.97005,
+      "low": 0.965613,
+      "high": 0.975163
+     },
+     "unclear": {
+      "mean": 0.02925,
+      "low": 0.02395,
+      "high": 0.033888
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.60215,
+      "low": 0.582112,
+      "high": 0.618
+     },
+     "far": {
+      "mean": 0.1447,
+      "low": 0.13645,
+      "high": 0.1571
+     },
+     "unclear": {
+      "mean": 0.25315,
+      "low": 0.238188,
+      "high": 0.273963
+     }
+    }
+   }
+  },
+  "probability|150|0.001|0.9": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.968,
+      "low": 0.964613,
+      "high": 0.9705
+     },
+     "far": {
+      "mean": 0.0004,
+      "low": 0,
+      "high": 0.001
+     },
+     "unclear": {
+      "mean": 0.0316,
+      "low": 0.028613,
+      "high": 0.035275
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.96615,
+      "low": 0.963112,
+      "high": 0.969888
+     },
+     "unclear": {
+      "mean": 0.03385,
+      "low": 0.030113,
+      "high": 0.036888
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99055,
+      "low": 0.989,
+      "high": 0.992
+     },
+     "unclear": {
+      "mean": 0.00945,
+      "low": 0.008,
+      "high": 0.011
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9213,
+      "low": 0.912075,
+      "high": 0.927388
+     },
+     "far": {
+      "mean": 0.0482,
+      "low": 0.0425,
+      "high": 0.055775
+     },
+     "unclear": {
+      "mean": 0.0305,
+      "low": 0.025725,
+      "high": 0.035663
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.8874,
+      "low": 0.880225,
+      "high": 0.895375
+     },
+     "far": {
+      "mean": 0.00105,
+      "low": 0.0005,
+      "high": 0.002
+     },
+     "unclear": {
+      "mean": 0.11155,
+      "low": 0.103787,
+      "high": 0.119275
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.8259,
+      "low": 0.815125,
+      "high": 0.834775
+     },
+     "unclear": {
+      "mean": 0.1741,
+      "low": 0.165225,
+      "high": 0.184875
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9702,
+      "low": 0.963463,
+      "high": 0.975825
+     },
+     "unclear": {
+      "mean": 0.0298,
+      "low": 0.024175,
+      "high": 0.036538
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.84465,
+      "low": 0.827975,
+      "high": 0.8608
+     },
+     "far": {
+      "mean": 0.04925,
+      "low": 0.042838,
+      "high": 0.0576
+     },
+     "unclear": {
+      "mean": 0.1061,
+      "low": 0.093125,
+      "high": 0.1182
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.8323,
+      "low": 0.826725,
+      "high": 0.84
+     },
+     "far": {
+      "mean": 0.00135,
+      "low": 0.0005,
+      "high": 0.002388
+     },
+     "unclear": {
+      "mean": 0.16635,
+      "low": 0.158338,
+      "high": 0.171775
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0001,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.72635,
+      "low": 0.70415,
+      "high": 0.7493
+     },
+     "unclear": {
+      "mean": 0.27355,
+      "low": 0.2507,
+      "high": 0.29585
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9618,
+      "low": 0.95745,
+      "high": 0.965663
+     },
+     "unclear": {
+      "mean": 0.0382,
+      "low": 0.034338,
+      "high": 0.04255
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.78785,
+      "low": 0.7789,
+      "high": 0.797325
+     },
+     "far": {
+      "mean": 0.05085,
+      "low": 0.044113,
+      "high": 0.05755
+     },
+     "unclear": {
+      "mean": 0.1613,
+      "low": 0.154513,
+      "high": 0.165
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.8566,
+      "low": 0.845075,
+      "high": 0.866163
+     },
+     "far": {
+      "mean": 0.0117,
+      "low": 0.007175,
+      "high": 0.014388
+     },
+     "unclear": {
+      "mean": 0.1317,
+      "low": 0.124338,
+      "high": 0.14215
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00045,
+      "low": 0,
+      "high": 0.001388
+     },
+     "far": {
+      "mean": 0.8261,
+      "low": 0.8164,
+      "high": 0.836488
+     },
+     "unclear": {
+      "mean": 0.17345,
+      "low": 0.163125,
+      "high": 0.183213
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97405,
+      "low": 0.964463,
+      "high": 0.98155
+     },
+     "unclear": {
+      "mean": 0.02595,
+      "low": 0.01845,
+      "high": 0.035538
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.814,
+      "low": 0.802963,
+      "high": 0.823888
+     },
+     "far": {
+      "mean": 0.0611,
+      "low": 0.054,
+      "high": 0.069663
+     },
+     "unclear": {
+      "mean": 0.1249,
+      "low": 0.113675,
+      "high": 0.140088
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.85445,
+      "low": 0.841838,
+      "high": 0.864663
+     },
+     "far": {
+      "mean": 0.0164,
+      "low": 0.012613,
+      "high": 0.020438
+     },
+     "unclear": {
+      "mean": 0.12915,
+      "low": 0.119613,
+      "high": 0.140163
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0013,
+      "low": 0.0005,
+      "high": 0.002388
+     },
+     "far": {
+      "mean": 0.82855,
+      "low": 0.812313,
+      "high": 0.8391
+     },
+     "unclear": {
+      "mean": 0.17015,
+      "low": 0.159125,
+      "high": 0.18635
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.973,
+      "low": 0.967112,
+      "high": 0.97955
+     },
+     "unclear": {
+      "mean": 0.027,
+      "low": 0.02045,
+      "high": 0.032888
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8111,
+      "low": 0.796788,
+      "high": 0.828263
+     },
+     "far": {
+      "mean": 0.0633,
+      "low": 0.054063,
+      "high": 0.07365
+     },
+     "unclear": {
+      "mean": 0.1256,
+      "low": 0.114613,
+      "high": 0.135663
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.59425,
+      "low": 0.57415,
+      "high": 0.610913
+     },
+     "far": {
+      "mean": 0.10365,
+      "low": 0.096175,
+      "high": 0.113038
+     },
+     "unclear": {
+      "mean": 0.3021,
+      "low": 0.286525,
+      "high": 0.31315
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.01215,
+      "low": 0.008613,
+      "high": 0.015388
+     },
+     "far": {
+      "mean": 0.76285,
+      "low": 0.75495,
+      "high": 0.770938
+     },
+     "unclear": {
+      "mean": 0.225,
+      "low": 0.217613,
+      "high": 0.230388
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00055,
+      "low": 0,
+      "high": 0.001388
+     },
+     "far": {
+      "mean": 0.97005,
+      "low": 0.965613,
+      "high": 0.975163
+     },
+     "unclear": {
+      "mean": 0.0294,
+      "low": 0.02395,
+      "high": 0.034388
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.56005,
+      "low": 0.539225,
+      "high": 0.5776
+     },
+     "far": {
+      "mean": 0.1447,
+      "low": 0.13645,
+      "high": 0.1571
+     },
+     "unclear": {
+      "mean": 0.29525,
+      "low": 0.281238,
+      "high": 0.312975
+     }
+    }
+   }
+  },
+  "probability|150|0.01|0.8": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.968,
+      "low": 0.964613,
+      "high": 0.9705
+     },
+     "far": {
+      "mean": 0.0046,
+      "low": 0.002225,
+      "high": 0.0065
+     },
+     "unclear": {
+      "mean": 0.0274,
+      "low": 0.023338,
+      "high": 0.030938
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97515,
+      "low": 0.968738,
+      "high": 0.979388
+     },
+     "unclear": {
+      "mean": 0.02485,
+      "low": 0.020613,
+      "high": 0.031263
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99445,
+      "low": 0.9935,
+      "high": 0.9955
+     },
+     "unclear": {
+      "mean": 0.00555,
+      "low": 0.0045,
+      "high": 0.0065
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9213,
+      "low": 0.912075,
+      "high": 0.927388
+     },
+     "far": {
+      "mean": 0.0525,
+      "low": 0.046725,
+      "high": 0.05955
+     },
+     "unclear": {
+      "mean": 0.0262,
+      "low": 0.022838,
+      "high": 0.030387
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.89835,
+      "low": 0.8924,
+      "high": 0.905438
+     },
+     "far": {
+      "mean": 0.0135,
+      "low": 0.012,
+      "high": 0.016438
+     },
+     "unclear": {
+      "mean": 0.08815,
+      "low": 0.081225,
+      "high": 0.094213
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0001,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.88645,
+      "low": 0.880338,
+      "high": 0.892388
+     },
+     "unclear": {
+      "mean": 0.11345,
+      "low": 0.1075,
+      "high": 0.119662
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.98255,
+      "low": 0.97895,
+      "high": 0.987438
+     },
+     "unclear": {
+      "mean": 0.01745,
+      "low": 0.012563,
+      "high": 0.02105
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.85645,
+      "low": 0.841363,
+      "high": 0.8702
+     },
+     "far": {
+      "mean": 0.0612,
+      "low": 0.054838,
+      "high": 0.067325
+     },
+     "unclear": {
+      "mean": 0.08235,
+      "low": 0.071613,
+      "high": 0.094988
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.85415,
+      "low": 0.846613,
+      "high": 0.860988
+     },
+     "far": {
+      "mean": 0.0167,
+      "low": 0.0145,
+      "high": 0.020438
+     },
+     "unclear": {
+      "mean": 0.12915,
+      "low": 0.122175,
+      "high": 0.137713
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00025,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.82575,
+      "low": 0.81285,
+      "high": 0.83615
+     },
+     "unclear": {
+      "mean": 0.174,
+      "low": 0.163738,
+      "high": 0.18665
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97965,
+      "low": 0.974725,
+      "high": 0.983663
+     },
+     "unclear": {
+      "mean": 0.02035,
+      "low": 0.016338,
+      "high": 0.025275
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.80765,
+      "low": 0.79585,
+      "high": 0.820313
+     },
+     "far": {
+      "mean": 0.06705,
+      "low": 0.05945,
+      "high": 0.078363
+     },
+     "unclear": {
+      "mean": 0.1253,
+      "low": 0.119562,
+      "high": 0.132163
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.8767,
+      "low": 0.866838,
+      "high": 0.886875
+     },
+     "far": {
+      "mean": 0.0317,
+      "low": 0.023738,
+      "high": 0.03805
+     },
+     "unclear": {
+      "mean": 0.0916,
+      "low": 0.083225,
+      "high": 0.09955
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00125,
+      "low": 0.0005,
+      "high": 0.002388
+     },
+     "far": {
+      "mean": 0.8894,
+      "low": 0.883563,
+      "high": 0.898425
+     },
+     "unclear": {
+      "mean": 0.10935,
+      "low": 0.100688,
+      "high": 0.11505
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.98595,
+      "low": 0.9789,
+      "high": 0.992213
+     },
+     "unclear": {
+      "mean": 0.01405,
+      "low": 0.007788,
+      "high": 0.0211
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8317,
+      "low": 0.822288,
+      "high": 0.840775
+     },
+     "far": {
+      "mean": 0.08305,
+      "low": 0.0744,
+      "high": 0.092875
+     },
+     "unclear": {
+      "mean": 0.08525,
+      "low": 0.080113,
+      "high": 0.09365
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.86975,
+      "low": 0.858838,
+      "high": 0.878488
+     },
+     "far": {
+      "mean": 0.03275,
+      "low": 0.026838,
+      "high": 0.037825
+     },
+     "unclear": {
+      "mean": 0.0975,
+      "low": 0.088725,
+      "high": 0.107663
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0022,
+      "low": 0.001113,
+      "high": 0.003388
+     },
+     "far": {
+      "mean": 0.88775,
+      "low": 0.876413,
+      "high": 0.896825
+     },
+     "unclear": {
+      "mean": 0.11005,
+      "low": 0.0999,
+      "high": 0.121425
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00005,
+      "low": 0,
+      "high": 0.000388
+     },
+     "far": {
+      "mean": 0.9852,
+      "low": 0.979225,
+      "high": 0.990775
+     },
+     "unclear": {
+      "mean": 0.01475,
+      "low": 0.009225,
+      "high": 0.020775
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8277,
+      "low": 0.815063,
+      "high": 0.843825
+     },
+     "far": {
+      "mean": 0.07835,
+      "low": 0.068113,
+      "high": 0.0886
+     },
+     "unclear": {
+      "mean": 0.09395,
+      "low": 0.084013,
+      "high": 0.103325
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.6369,
+      "low": 0.619025,
+      "high": 0.654425
+     },
+     "far": {
+      "mean": 0.1449,
+      "low": 0.137175,
+      "high": 0.15625
+     },
+     "unclear": {
+      "mean": 0.2182,
+      "low": 0.203913,
+      "high": 0.2281
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.01695,
+      "low": 0.012725,
+      "high": 0.019775
+     },
+     "far": {
+      "mean": 0.83585,
+      "low": 0.827,
+      "high": 0.848875
+     },
+     "unclear": {
+      "mean": 0.1472,
+      "low": 0.134125,
+      "high": 0.155163
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0007,
+      "low": 0,
+      "high": 0.001775
+     },
+     "far": {
+      "mean": 0.9829,
+      "low": 0.979613,
+      "high": 0.985
+     },
+     "unclear": {
+      "mean": 0.0164,
+      "low": 0.014113,
+      "high": 0.020163
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.60215,
+      "low": 0.582112,
+      "high": 0.618
+     },
+     "far": {
+      "mean": 0.18595,
+      "low": 0.1714,
+      "high": 0.2012
+     },
+     "unclear": {
+      "mean": 0.2119,
+      "low": 0.196975,
+      "high": 0.227538
+     }
+    }
+   }
+  },
+  "probability|150|0.01|0.9": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.968,
+      "low": 0.964613,
+      "high": 0.9705
+     },
+     "far": {
+      "mean": 0.0046,
+      "low": 0.002225,
+      "high": 0.0065
+     },
+     "unclear": {
+      "mean": 0.0274,
+      "low": 0.023338,
+      "high": 0.030938
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97515,
+      "low": 0.968738,
+      "high": 0.979388
+     },
+     "unclear": {
+      "mean": 0.02485,
+      "low": 0.020613,
+      "high": 0.031263
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99445,
+      "low": 0.9935,
+      "high": 0.9955
+     },
+     "unclear": {
+      "mean": 0.00555,
+      "low": 0.0045,
+      "high": 0.0065
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9213,
+      "low": 0.912075,
+      "high": 0.927388
+     },
+     "far": {
+      "mean": 0.0525,
+      "low": 0.046725,
+      "high": 0.05955
+     },
+     "unclear": {
+      "mean": 0.0262,
+      "low": 0.022838,
+      "high": 0.030387
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.8874,
+      "low": 0.880225,
+      "high": 0.895375
+     },
+     "far": {
+      "mean": 0.0135,
+      "low": 0.012,
+      "high": 0.016438
+     },
+     "unclear": {
+      "mean": 0.0991,
+      "low": 0.091288,
+      "high": 0.1065
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.88645,
+      "low": 0.880338,
+      "high": 0.892388
+     },
+     "unclear": {
+      "mean": 0.11355,
+      "low": 0.107613,
+      "high": 0.119662
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.98255,
+      "low": 0.97895,
+      "high": 0.987438
+     },
+     "unclear": {
+      "mean": 0.01745,
+      "low": 0.012563,
+      "high": 0.02105
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.84465,
+      "low": 0.827975,
+      "high": 0.8608
+     },
+     "far": {
+      "mean": 0.0612,
+      "low": 0.054838,
+      "high": 0.067325
+     },
+     "unclear": {
+      "mean": 0.09415,
+      "low": 0.082075,
+      "high": 0.107363
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.8323,
+      "low": 0.826725,
+      "high": 0.84
+     },
+     "far": {
+      "mean": 0.0167,
+      "low": 0.0145,
+      "high": 0.020438
+     },
+     "unclear": {
+      "mean": 0.151,
+      "low": 0.14195,
+      "high": 0.1575
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0001,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.82575,
+      "low": 0.81285,
+      "high": 0.83615
+     },
+     "unclear": {
+      "mean": 0.17415,
+      "low": 0.163738,
+      "high": 0.18715
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97965,
+      "low": 0.974725,
+      "high": 0.983663
+     },
+     "unclear": {
+      "mean": 0.02035,
+      "low": 0.016338,
+      "high": 0.025275
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.78785,
+      "low": 0.7789,
+      "high": 0.797325
+     },
+     "far": {
+      "mean": 0.06705,
+      "low": 0.05945,
+      "high": 0.078363
+     },
+     "unclear": {
+      "mean": 0.1451,
+      "low": 0.141112,
+      "high": 0.15205
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.8566,
+      "low": 0.845075,
+      "high": 0.866163
+     },
+     "far": {
+      "mean": 0.0317,
+      "low": 0.023738,
+      "high": 0.03805
+     },
+     "unclear": {
+      "mean": 0.1117,
+      "low": 0.103725,
+      "high": 0.121538
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00045,
+      "low": 0,
+      "high": 0.001388
+     },
+     "far": {
+      "mean": 0.8894,
+      "low": 0.883563,
+      "high": 0.898425
+     },
+     "unclear": {
+      "mean": 0.11015,
+      "low": 0.101188,
+      "high": 0.115938
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.98595,
+      "low": 0.9789,
+      "high": 0.992213
+     },
+     "unclear": {
+      "mean": 0.01405,
+      "low": 0.007788,
+      "high": 0.0211
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.814,
+      "low": 0.802963,
+      "high": 0.823888
+     },
+     "far": {
+      "mean": 0.08305,
+      "low": 0.0744,
+      "high": 0.092875
+     },
+     "unclear": {
+      "mean": 0.10295,
+      "low": 0.096063,
+      "high": 0.113425
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.85445,
+      "low": 0.841838,
+      "high": 0.864663
+     },
+     "far": {
+      "mean": 0.03275,
+      "low": 0.026838,
+      "high": 0.037825
+     },
+     "unclear": {
+      "mean": 0.1128,
+      "low": 0.10145,
+      "high": 0.124663
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0013,
+      "low": 0.0005,
+      "high": 0.002388
+     },
+     "far": {
+      "mean": 0.88775,
+      "low": 0.876413,
+      "high": 0.896825
+     },
+     "unclear": {
+      "mean": 0.11095,
+      "low": 0.101288,
+      "high": 0.1227
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9852,
+      "low": 0.979225,
+      "high": 0.990775
+     },
+     "unclear": {
+      "mean": 0.0148,
+      "low": 0.009225,
+      "high": 0.020775
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8111,
+      "low": 0.796788,
+      "high": 0.828263
+     },
+     "far": {
+      "mean": 0.07835,
+      "low": 0.068113,
+      "high": 0.0886
+     },
+     "unclear": {
+      "mean": 0.11055,
+      "low": 0.10095,
+      "high": 0.121213
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.59425,
+      "low": 0.57415,
+      "high": 0.610913
+     },
+     "far": {
+      "mean": 0.1449,
+      "low": 0.137175,
+      "high": 0.15625
+     },
+     "unclear": {
+      "mean": 0.26085,
+      "low": 0.24675,
+      "high": 0.270388
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.01215,
+      "low": 0.008613,
+      "high": 0.015388
+     },
+     "far": {
+      "mean": 0.83585,
+      "low": 0.827,
+      "high": 0.848875
+     },
+     "unclear": {
+      "mean": 0.152,
+      "low": 0.139563,
+      "high": 0.160825
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00055,
+      "low": 0,
+      "high": 0.001388
+     },
+     "far": {
+      "mean": 0.9829,
+      "low": 0.979613,
+      "high": 0.985
+     },
+     "unclear": {
+      "mean": 0.01655,
+      "low": 0.0145,
+      "high": 0.020388
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.56005,
+      "low": 0.539225,
+      "high": 0.5776
+     },
+     "far": {
+      "mean": 0.18595,
+      "low": 0.1714,
+      "high": 0.2012
+     },
+     "unclear": {
+      "mean": 0.254,
+      "low": 0.239463,
+      "high": 0.26655
+     }
+    }
+   }
+  },
+  "probability|200|0.001|0.8": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.9681,
+      "low": 0.964613,
+      "high": 0.971275
+     },
+     "far": {
+      "mean": 0.00015,
+      "low": 0,
+      "high": 0.0005
+     },
+     "unclear": {
+      "mean": 0.03175,
+      "low": 0.028613,
+      "high": 0.035387
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0052,
+      "low": 0.002613,
+      "high": 0.007
+     },
+     "far": {
+      "mean": 0.81865,
+      "low": 0.81095,
+      "high": 0.828263
+     },
+     "unclear": {
+      "mean": 0.17615,
+      "low": 0.166013,
+      "high": 0.183938
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99,
+      "low": 0.988613,
+      "high": 0.992
+     },
+     "unclear": {
+      "mean": 0.01,
+      "low": 0.008,
+      "high": 0.011388
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9214,
+      "low": 0.912075,
+      "high": 0.927388
+     },
+     "far": {
+      "mean": 0.048,
+      "low": 0.042,
+      "high": 0.055388
+     },
+     "unclear": {
+      "mean": 0.0306,
+      "low": 0.025838,
+      "high": 0.035663
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.90895,
+      "low": 0.901125,
+      "high": 0.916775
+     },
+     "far": {
+      "mean": 0.00045,
+      "low": 0,
+      "high": 0.001
+     },
+     "unclear": {
+      "mean": 0.0906,
+      "low": 0.083,
+      "high": 0.098488
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0082,
+      "low": 0.005612,
+      "high": 0.009888
+     },
+     "far": {
+      "mean": 0.6301,
+      "low": 0.623675,
+      "high": 0.636988
+     },
+     "unclear": {
+      "mean": 0.3617,
+      "low": 0.3544,
+      "high": 0.368388
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.96385,
+      "low": 0.956688,
+      "high": 0.970813
+     },
+     "unclear": {
+      "mean": 0.03615,
+      "low": 0.029188,
+      "high": 0.043313
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.86655,
+      "low": 0.8533,
+      "high": 0.879588
+     },
+     "far": {
+      "mean": 0.0485,
+      "low": 0.042613,
+      "high": 0.05715
+     },
+     "unclear": {
+      "mean": 0.08495,
+      "low": 0.07395,
+      "high": 0.095938
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.8721,
+      "low": 0.865113,
+      "high": 0.878888
+     },
+     "far": {
+      "mean": 0.0006,
+      "low": 0,
+      "high": 0.0015
+     },
+     "unclear": {
+      "mean": 0.1273,
+      "low": 0.121113,
+      "high": 0.134775
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0107,
+      "low": 0.007113,
+      "high": 0.015388
+     },
+     "far": {
+      "mean": 0.5189,
+      "low": 0.500375,
+      "high": 0.54105
+     },
+     "unclear": {
+      "mean": 0.4704,
+      "low": 0.449225,
+      "high": 0.489525
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9534,
+      "low": 0.9459,
+      "high": 0.9596
+     },
+     "unclear": {
+      "mean": 0.0466,
+      "low": 0.0404,
+      "high": 0.0541
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.82425,
+      "low": 0.809638,
+      "high": 0.835875
+     },
+     "far": {
+      "mean": 0.04975,
+      "low": 0.042338,
+      "high": 0.055388
+     },
+     "unclear": {
+      "mean": 0.126,
+      "low": 0.118562,
+      "high": 0.135538
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.90275,
+      "low": 0.894013,
+      "high": 0.910663
+     },
+     "far": {
+      "mean": 0.0085,
+      "low": 0.005225,
+      "high": 0.010888
+     },
+     "unclear": {
+      "mean": 0.08875,
+      "low": 0.082288,
+      "high": 0.095938
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0195,
+      "low": 0.017725,
+      "high": 0.022
+     },
+     "far": {
+      "mean": 0.64465,
+      "low": 0.631175,
+      "high": 0.6621
+     },
+     "unclear": {
+      "mean": 0.33585,
+      "low": 0.319175,
+      "high": 0.349375
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00005,
+      "low": 0,
+      "high": 0.000388
+     },
+     "far": {
+      "mean": 0.96735,
+      "low": 0.955913,
+      "high": 0.97455
+     },
+     "unclear": {
+      "mean": 0.0326,
+      "low": 0.02545,
+      "high": 0.044088
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8571,
+      "low": 0.845788,
+      "high": 0.865438
+     },
+     "far": {
+      "mean": 0.05785,
+      "low": 0.051337,
+      "high": 0.066163
+     },
+     "unclear": {
+      "mean": 0.08505,
+      "low": 0.078,
+      "high": 0.098975
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.8957,
+      "low": 0.885838,
+      "high": 0.904825
+     },
+     "far": {
+      "mean": 0.01205,
+      "low": 0.009225,
+      "high": 0.015663
+     },
+     "unclear": {
+      "mean": 0.09225,
+      "low": 0.084613,
+      "high": 0.101887
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0174,
+      "low": 0.01445,
+      "high": 0.019775
+     },
+     "far": {
+      "mean": 0.6442,
+      "low": 0.628312,
+      "high": 0.653888
+     },
+     "unclear": {
+      "mean": 0.3384,
+      "low": 0.327738,
+      "high": 0.353188
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0001,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.96605,
+      "low": 0.95995,
+      "high": 0.973888
+     },
+     "unclear": {
+      "mean": 0.03385,
+      "low": 0.026113,
+      "high": 0.039938
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.85305,
+      "low": 0.837188,
+      "high": 0.869163
+     },
+     "far": {
+      "mean": 0.0594,
+      "low": 0.049338,
+      "high": 0.067488
+     },
+     "unclear": {
+      "mean": 0.08755,
+      "low": 0.075125,
+      "high": 0.0996
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.74595,
+      "low": 0.734788,
+      "high": 0.758375
+     },
+     "far": {
+      "mean": 0.0776,
+      "low": 0.07195,
+      "high": 0.082275
+     },
+     "unclear": {
+      "mean": 0.17645,
+      "low": 0.164338,
+      "high": 0.187375
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.05635,
+      "low": 0.04595,
+      "high": 0.065488
+     },
+     "far": {
+      "mean": 0.602,
+      "low": 0.587225,
+      "high": 0.621538
+     },
+     "unclear": {
+      "mean": 0.34165,
+      "low": 0.321063,
+      "high": 0.363013
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0018,
+      "low": 0.000113,
+      "high": 0.002888
+     },
+     "far": {
+      "mean": 0.959,
+      "low": 0.9509,
+      "high": 0.964275
+     },
+     "unclear": {
+      "mean": 0.0392,
+      "low": 0.033563,
+      "high": 0.046988
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.706,
+      "low": 0.690337,
+      "high": 0.72155
+     },
+     "far": {
+      "mean": 0.119,
+      "low": 0.11,
+      "high": 0.130763
+     },
+     "unclear": {
+      "mean": 0.175,
+      "low": 0.164963,
+      "high": 0.188588
+     }
+    }
+   }
+  },
+  "probability|200|0.001|0.9": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.968,
+      "low": 0.964613,
+      "high": 0.9705
+     },
+     "far": {
+      "mean": 0.00015,
+      "low": 0,
+      "high": 0.0005
+     },
+     "unclear": {
+      "mean": 0.03185,
+      "low": 0.029113,
+      "high": 0.035387
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0024,
+      "low": 0.001113,
+      "high": 0.003388
+     },
+     "far": {
+      "mean": 0.81865,
+      "low": 0.81095,
+      "high": 0.828263
+     },
+     "unclear": {
+      "mean": 0.17895,
+      "low": 0.168625,
+      "high": 0.186938
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99,
+      "low": 0.988613,
+      "high": 0.992
+     },
+     "unclear": {
+      "mean": 0.01,
+      "low": 0.008,
+      "high": 0.011388
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9213,
+      "low": 0.912075,
+      "high": 0.927388
+     },
+     "far": {
+      "mean": 0.048,
+      "low": 0.042,
+      "high": 0.055388
+     },
+     "unclear": {
+      "mean": 0.0307,
+      "low": 0.025838,
+      "high": 0.03605
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.9062,
+      "low": 0.899013,
+      "high": 0.914713
+     },
+     "far": {
+      "mean": 0.00045,
+      "low": 0,
+      "high": 0.001
+     },
+     "unclear": {
+      "mean": 0.09335,
+      "low": 0.085063,
+      "high": 0.100375
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00325,
+      "low": 0.002113,
+      "high": 0.005275
+     },
+     "far": {
+      "mean": 0.6301,
+      "low": 0.623675,
+      "high": 0.636988
+     },
+     "unclear": {
+      "mean": 0.36665,
+      "low": 0.35945,
+      "high": 0.373438
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.96385,
+      "low": 0.956688,
+      "high": 0.970813
+     },
+     "unclear": {
+      "mean": 0.03615,
+      "low": 0.029188,
+      "high": 0.043313
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8637,
+      "low": 0.849587,
+      "high": 0.876313
+     },
+     "far": {
+      "mean": 0.0485,
+      "low": 0.042613,
+      "high": 0.05715
+     },
+     "unclear": {
+      "mean": 0.0878,
+      "low": 0.076288,
+      "high": 0.099988
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.86745,
+      "low": 0.861613,
+      "high": 0.874213
+     },
+     "far": {
+      "mean": 0.0006,
+      "low": 0,
+      "high": 0.0015
+     },
+     "unclear": {
+      "mean": 0.13195,
+      "low": 0.12545,
+      "high": 0.138275
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0042,
+      "low": 0.001838,
+      "high": 0.006888
+     },
+     "far": {
+      "mean": 0.5189,
+      "low": 0.500375,
+      "high": 0.54105
+     },
+     "unclear": {
+      "mean": 0.4769,
+      "low": 0.454675,
+      "high": 0.495463
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.9534,
+      "low": 0.9459,
+      "high": 0.9596
+     },
+     "unclear": {
+      "mean": 0.0466,
+      "low": 0.0404,
+      "high": 0.0541
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8203,
+      "low": 0.806188,
+      "high": 0.83165
+     },
+     "far": {
+      "mean": 0.04975,
+      "low": 0.042338,
+      "high": 0.055388
+     },
+     "unclear": {
+      "mean": 0.12995,
+      "low": 0.123225,
+      "high": 0.1391
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.8964,
+      "low": 0.88535,
+      "high": 0.906713
+     },
+     "far": {
+      "mean": 0.0085,
+      "low": 0.005225,
+      "high": 0.010888
+     },
+     "unclear": {
+      "mean": 0.0951,
+      "low": 0.086125,
+      "high": 0.104263
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.01145,
+      "low": 0.008613,
+      "high": 0.014388
+     },
+     "far": {
+      "mean": 0.64465,
+      "low": 0.631175,
+      "high": 0.6621
+     },
+     "unclear": {
+      "mean": 0.3439,
+      "low": 0.327113,
+      "high": 0.356325
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00005,
+      "low": 0,
+      "high": 0.000388
+     },
+     "far": {
+      "mean": 0.96735,
+      "low": 0.955913,
+      "high": 0.97455
+     },
+     "unclear": {
+      "mean": 0.0326,
+      "low": 0.02545,
+      "high": 0.044088
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8512,
+      "low": 0.84195,
+      "high": 0.860213
+     },
+     "far": {
+      "mean": 0.05785,
+      "low": 0.051337,
+      "high": 0.066163
+     },
+     "unclear": {
+      "mean": 0.09095,
+      "low": 0.084113,
+      "high": 0.10315
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.88975,
+      "low": 0.878288,
+      "high": 0.899713
+     },
+     "far": {
+      "mean": 0.01205,
+      "low": 0.009225,
+      "high": 0.015663
+     },
+     "unclear": {
+      "mean": 0.0982,
+      "low": 0.089725,
+      "high": 0.109163
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.01145,
+      "low": 0.00795,
+      "high": 0.014388
+     },
+     "far": {
+      "mean": 0.6442,
+      "low": 0.628312,
+      "high": 0.653888
+     },
+     "unclear": {
+      "mean": 0.34435,
+      "low": 0.333013,
+      "high": 0.360075
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00005,
+      "low": 0,
+      "high": 0.000388
+     },
+     "far": {
+      "mean": 0.96605,
+      "low": 0.95995,
+      "high": 0.973888
+     },
+     "unclear": {
+      "mean": 0.0339,
+      "low": 0.026113,
+      "high": 0.04005
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.84695,
+      "low": 0.832075,
+      "high": 0.861888
+     },
+     "far": {
+      "mean": 0.0594,
+      "low": 0.049338,
+      "high": 0.067488
+     },
+     "unclear": {
+      "mean": 0.09365,
+      "low": 0.082563,
+      "high": 0.104375
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.7199,
+      "low": 0.70945,
+      "high": 0.732538
+     },
+     "far": {
+      "mean": 0.0776,
+      "low": 0.07195,
+      "high": 0.082275
+     },
+     "unclear": {
+      "mean": 0.2025,
+      "low": 0.190513,
+      "high": 0.209888
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.04335,
+      "low": 0.036113,
+      "high": 0.048938
+     },
+     "far": {
+      "mean": 0.602,
+      "low": 0.587225,
+      "high": 0.621538
+     },
+     "unclear": {
+      "mean": 0.35465,
+      "low": 0.334013,
+      "high": 0.373363
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0015,
+      "low": 0.000113,
+      "high": 0.0025
+     },
+     "far": {
+      "mean": 0.959,
+      "low": 0.9509,
+      "high": 0.964275
+     },
+     "unclear": {
+      "mean": 0.0395,
+      "low": 0.033563,
+      "high": 0.047763
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.6825,
+      "low": 0.66395,
+      "high": 0.69905
+     },
+     "far": {
+      "mean": 0.119,
+      "low": 0.11,
+      "high": 0.130763
+     },
+     "unclear": {
+      "mean": 0.1985,
+      "low": 0.188113,
+      "high": 0.214975
+     }
+    }
+   }
+  },
+  "probability|200|0.01|0.8": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.9681,
+      "low": 0.964613,
+      "high": 0.971275
+     },
+     "far": {
+      "mean": 0.0024,
+      "low": 0.000613,
+      "high": 0.004163
+     },
+     "unclear": {
+      "mean": 0.0295,
+      "low": 0.025338,
+      "high": 0.033
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0052,
+      "low": 0.002613,
+      "high": 0.007
+     },
+     "far": {
+      "mean": 0.8621,
+      "low": 0.853,
+      "high": 0.868888
+     },
+     "unclear": {
+      "mean": 0.1327,
+      "low": 0.125612,
+      "high": 0.143938
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99285,
+      "low": 0.9915,
+      "high": 0.9945
+     },
+     "unclear": {
+      "mean": 0.00715,
+      "low": 0.0055,
+      "high": 0.0085
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9214,
+      "low": 0.912075,
+      "high": 0.927388
+     },
+     "far": {
+      "mean": 0.0501,
+      "low": 0.044613,
+      "high": 0.057
+     },
+     "unclear": {
+      "mean": 0.0285,
+      "low": 0.023175,
+      "high": 0.033663
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.90895,
+      "low": 0.901125,
+      "high": 0.916775
+     },
+     "far": {
+      "mean": 0.0078,
+      "low": 0.005838,
+      "high": 0.009888
+     },
+     "unclear": {
+      "mean": 0.08325,
+      "low": 0.07545,
+      "high": 0.091375
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0082,
+      "low": 0.005612,
+      "high": 0.009888
+     },
+     "far": {
+      "mean": 0.71325,
+      "low": 0.700975,
+      "high": 0.722263
+     },
+     "unclear": {
+      "mean": 0.27855,
+      "low": 0.271225,
+      "high": 0.290638
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97775,
+      "low": 0.972675,
+      "high": 0.980888
+     },
+     "unclear": {
+      "mean": 0.02225,
+      "low": 0.019113,
+      "high": 0.027325
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.86655,
+      "low": 0.8533,
+      "high": 0.879588
+     },
+     "far": {
+      "mean": 0.05475,
+      "low": 0.049113,
+      "high": 0.0616
+     },
+     "unclear": {
+      "mean": 0.0787,
+      "low": 0.069113,
+      "high": 0.089825
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.8721,
+      "low": 0.865113,
+      "high": 0.878888
+     },
+     "far": {
+      "mean": 0.0086,
+      "low": 0.005225,
+      "high": 0.011163
+     },
+     "unclear": {
+      "mean": 0.1193,
+      "low": 0.112063,
+      "high": 0.125775
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0107,
+      "low": 0.007113,
+      "high": 0.015388
+     },
+     "far": {
+      "mean": 0.62565,
+      "low": 0.610125,
+      "high": 0.641425
+     },
+     "unclear": {
+      "mean": 0.36365,
+      "low": 0.349288,
+      "high": 0.3791
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97135,
+      "low": 0.967838,
+      "high": 0.9756
+     },
+     "unclear": {
+      "mean": 0.02865,
+      "low": 0.0244,
+      "high": 0.032163
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.82425,
+      "low": 0.809638,
+      "high": 0.835875
+     },
+     "far": {
+      "mean": 0.0594,
+      "low": 0.051563,
+      "high": 0.069425
+     },
+     "unclear": {
+      "mean": 0.11635,
+      "low": 0.108513,
+      "high": 0.12305
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.90275,
+      "low": 0.894013,
+      "high": 0.910663
+     },
+     "far": {
+      "mean": 0.02335,
+      "low": 0.01635,
+      "high": 0.027888
+     },
+     "unclear": {
+      "mean": 0.0739,
+      "low": 0.065788,
+      "high": 0.079388
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0195,
+      "low": 0.017725,
+      "high": 0.022
+     },
+     "far": {
+      "mean": 0.73285,
+      "low": 0.720788,
+      "high": 0.750913
+     },
+     "unclear": {
+      "mean": 0.24765,
+      "low": 0.230138,
+      "high": 0.258
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00005,
+      "low": 0,
+      "high": 0.000388
+     },
+     "far": {
+      "mean": 0.98,
+      "low": 0.971188,
+      "high": 0.987263
+     },
+     "unclear": {
+      "mean": 0.01995,
+      "low": 0.012738,
+      "high": 0.028813
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8571,
+      "low": 0.845788,
+      "high": 0.865438
+     },
+     "far": {
+      "mean": 0.074,
+      "low": 0.066725,
+      "high": 0.083875
+     },
+     "unclear": {
+      "mean": 0.0689,
+      "low": 0.061175,
+      "high": 0.082263
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.8957,
+      "low": 0.885838,
+      "high": 0.904825
+     },
+     "far": {
+      "mean": 0.0237,
+      "low": 0.020113,
+      "high": 0.027388
+     },
+     "unclear": {
+      "mean": 0.0806,
+      "low": 0.072563,
+      "high": 0.09005
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0174,
+      "low": 0.01445,
+      "high": 0.019775
+     },
+     "far": {
+      "mean": 0.7256,
+      "low": 0.714012,
+      "high": 0.736488
+     },
+     "unclear": {
+      "mean": 0.257,
+      "low": 0.247063,
+      "high": 0.26805
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0001,
+      "low": 0,
+      "high": 0.0005
+     },
+     "far": {
+      "mean": 0.9788,
+      "low": 0.971563,
+      "high": 0.985388
+     },
+     "unclear": {
+      "mean": 0.0211,
+      "low": 0.014613,
+      "high": 0.028325
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.85305,
+      "low": 0.837188,
+      "high": 0.869163
+     },
+     "far": {
+      "mean": 0.07025,
+      "low": 0.059837,
+      "high": 0.079875
+     },
+     "unclear": {
+      "mean": 0.0767,
+      "low": 0.065187,
+      "high": 0.087938
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.74595,
+      "low": 0.734788,
+      "high": 0.758375
+     },
+     "far": {
+      "mean": 0.1083,
+      "low": 0.103613,
+      "high": 0.117588
+     },
+     "unclear": {
+      "mean": 0.14575,
+      "low": 0.133913,
+      "high": 0.156538
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.05635,
+      "low": 0.04595,
+      "high": 0.065488
+     },
+     "far": {
+      "mean": 0.6917,
+      "low": 0.684,
+      "high": 0.700275
+     },
+     "unclear": {
+      "mean": 0.25195,
+      "low": 0.243225,
+      "high": 0.266688
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0018,
+      "low": 0.000113,
+      "high": 0.002888
+     },
+     "far": {
+      "mean": 0.97355,
+      "low": 0.967563,
+      "high": 0.9765
+     },
+     "unclear": {
+      "mean": 0.02465,
+      "low": 0.021225,
+      "high": 0.030325
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.706,
+      "low": 0.690337,
+      "high": 0.72155
+     },
+     "far": {
+      "mean": 0.1478,
+      "low": 0.136238,
+      "high": 0.163588
+     },
+     "unclear": {
+      "mean": 0.1462,
+      "low": 0.136063,
+      "high": 0.15925
+     }
+    }
+   }
+  },
+  "probability|200|0.01|0.9": {
+   "outside": {
+    "honest": {
+     "near": {
+      "mean": 0.968,
+      "low": 0.964613,
+      "high": 0.9705
+     },
+     "far": {
+      "mean": 0.0024,
+      "low": 0.000613,
+      "high": 0.004163
+     },
+     "unclear": {
+      "mean": 0.0296,
+      "low": 0.025338,
+      "high": 0.033
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0024,
+      "low": 0.001113,
+      "high": 0.003388
+     },
+     "far": {
+      "mean": 0.8621,
+      "low": 0.853,
+      "high": 0.868888
+     },
+     "unclear": {
+      "mean": 0.1355,
+      "low": 0.1285,
+      "high": 0.145388
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.99285,
+      "low": 0.9915,
+      "high": 0.9945
+     },
+     "unclear": {
+      "mean": 0.00715,
+      "low": 0.0055,
+      "high": 0.0085
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.9213,
+      "low": 0.912075,
+      "high": 0.927388
+     },
+     "far": {
+      "mean": 0.0501,
+      "low": 0.044613,
+      "high": 0.057
+     },
+     "unclear": {
+      "mean": 0.0286,
+      "low": 0.023175,
+      "high": 0.03405
+     }
+    }
+   },
+   "mixed": {
+    "honest": {
+     "near": {
+      "mean": 0.9062,
+      "low": 0.899013,
+      "high": 0.914713
+     },
+     "far": {
+      "mean": 0.0078,
+      "low": 0.005838,
+      "high": 0.009888
+     },
+     "unclear": {
+      "mean": 0.086,
+      "low": 0.077063,
+      "high": 0.093488
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.00325,
+      "low": 0.002113,
+      "high": 0.005275
+     },
+     "far": {
+      "mean": 0.71325,
+      "low": 0.700975,
+      "high": 0.722263
+     },
+     "unclear": {
+      "mean": 0.2835,
+      "low": 0.2744,
+      "high": 0.295912
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97775,
+      "low": 0.972675,
+      "high": 0.980888
+     },
+     "unclear": {
+      "mean": 0.02225,
+      "low": 0.019113,
+      "high": 0.027325
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8637,
+      "low": 0.849587,
+      "high": 0.876313
+     },
+     "far": {
+      "mean": 0.05475,
+      "low": 0.049113,
+      "high": 0.0616
+     },
+     "unclear": {
+      "mean": 0.08155,
+      "low": 0.071725,
+      "high": 0.093875
+     }
+    }
+   },
+   "inside": {
+    "honest": {
+     "near": {
+      "mean": 0.86745,
+      "low": 0.861613,
+      "high": 0.874213
+     },
+     "far": {
+      "mean": 0.0086,
+      "low": 0.005225,
+      "high": 0.011163
+     },
+     "unclear": {
+      "mean": 0.12395,
+      "low": 0.1164,
+      "high": 0.13105
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.0042,
+      "low": 0.001838,
+      "high": 0.006888
+     },
+     "far": {
+      "mean": 0.62565,
+      "low": 0.610125,
+      "high": 0.641425
+     },
+     "unclear": {
+      "mean": 0.37015,
+      "low": 0.3543,
+      "high": 0.385713
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0,
+      "low": 0,
+      "high": 0
+     },
+     "far": {
+      "mean": 0.97135,
+      "low": 0.967838,
+      "high": 0.9756
+     },
+     "unclear": {
+      "mean": 0.02865,
+      "low": 0.0244,
+      "high": 0.032163
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8203,
+      "low": 0.806188,
+      "high": 0.83165
+     },
+     "far": {
+      "mean": 0.0594,
+      "low": 0.051563,
+      "high": 0.069425
+     },
+     "unclear": {
+      "mean": 0.1203,
+      "low": 0.113288,
+      "high": 0.128325
+     }
+    }
+   },
+   "too_sure": {
+    "honest": {
+     "near": {
+      "mean": 0.8964,
+      "low": 0.88535,
+      "high": 0.906713
+     },
+     "far": {
+      "mean": 0.02335,
+      "low": 0.01635,
+      "high": 0.027888
+     },
+     "unclear": {
+      "mean": 0.08025,
+      "low": 0.069738,
+      "high": 0.08805
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.01145,
+      "low": 0.008613,
+      "high": 0.014388
+     },
+     "far": {
+      "mean": 0.73285,
+      "low": 0.720788,
+      "high": 0.750913
+     },
+     "unclear": {
+      "mean": 0.2557,
+      "low": 0.238638,
+      "high": 0.266275
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00005,
+      "low": 0,
+      "high": 0.000388
+     },
+     "far": {
+      "mean": 0.98,
+      "low": 0.971188,
+      "high": 0.987263
+     },
+     "unclear": {
+      "mean": 0.01995,
+      "low": 0.012738,
+      "high": 0.028813
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.8512,
+      "low": 0.84195,
+      "high": 0.860213
+     },
+     "far": {
+      "mean": 0.074,
+      "low": 0.066725,
+      "high": 0.083875
+     },
+     "unclear": {
+      "mean": 0.0748,
+      "low": 0.067175,
+      "high": 0.086438
+     }
+    }
+   },
+   "wild": {
+    "honest": {
+     "near": {
+      "mean": 0.88975,
+      "low": 0.878288,
+      "high": 0.899713
+     },
+     "far": {
+      "mean": 0.0237,
+      "low": 0.020113,
+      "high": 0.027388
+     },
+     "unclear": {
+      "mean": 0.08655,
+      "low": 0.077563,
+      "high": 0.0976
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.01145,
+      "low": 0.00795,
+      "high": 0.014388
+     },
+     "far": {
+      "mean": 0.7256,
+      "low": 0.714012,
+      "high": 0.736488
+     },
+     "unclear": {
+      "mean": 0.26295,
+      "low": 0.251013,
+      "high": 0.274938
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.00005,
+      "low": 0,
+      "high": 0.000388
+     },
+     "far": {
+      "mean": 0.9788,
+      "low": 0.971563,
+      "high": 0.985388
+     },
+     "unclear": {
+      "mean": 0.02115,
+      "low": 0.014613,
+      "high": 0.028438
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.84695,
+      "low": 0.832075,
+      "high": 0.861888
+     },
+     "far": {
+      "mean": 0.07025,
+      "low": 0.059837,
+      "high": 0.079875
+     },
+     "unclear": {
+      "mean": 0.0828,
+      "low": 0.072738,
+      "high": 0.092713
+     }
+    }
+   },
+   "worst": {
+    "honest": {
+     "near": {
+      "mean": 0.7199,
+      "low": 0.70945,
+      "high": 0.732538
+     },
+     "far": {
+      "mean": 0.1083,
+      "low": 0.103613,
+      "high": 0.117588
+     },
+     "unclear": {
+      "mean": 0.1718,
+      "low": 0.159638,
+      "high": 0.179163
+     }
+    },
+    "next_street": {
+     "near": {
+      "mean": 0.04335,
+      "low": 0.036113,
+      "high": 0.048938
+     },
+     "far": {
+      "mean": 0.6917,
+      "low": 0.684,
+      "high": 0.700275
+     },
+     "unclear": {
+      "mean": 0.26495,
+      "low": 0.256063,
+      "high": 0.276588
+     }
+    },
+    "elsewhere": {
+     "near": {
+      "mean": 0.0015,
+      "low": 0.000113,
+      "high": 0.0025
+     },
+     "far": {
+      "mean": 0.97355,
+      "low": 0.967563,
+      "high": 0.9765
+     },
+     "unclear": {
+      "mean": 0.02495,
+      "low": 0.021338,
+      "high": 0.0311
+     }
+    },
+    "wrong_place": {
+     "near": {
+      "mean": 0.6825,
+      "low": 0.66395,
+      "high": 0.69905
+     },
+     "far": {
+      "mean": 0.1478,
+      "low": 0.136238,
+      "high": 0.163588
+     },
+     "unclear": {
+      "mean": 0.1697,
+      "low": 0.16,
+      "high": 0.185638
+     }
+    }
+   }
+  }
+ },
+ "guess": {
+  "workers": 1000000,
+  "inside": 483
+ },
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "in every world honest workers are wrongly called far at most half as often as with the fixed rule of the same R",
+   "met": true,
+   "value": "outside: 0.03% instead of 2.53%; mixed: 0.07% instead of 6.92%; inside: 0.12% instead of 9.84%; too_sure: 1.13% instead of 8.04%; wild: 1.47% instead of 8.03%; worst: 8.91% instead of 20.71%"
+  },
+  {
+   "id": "H2",
+   "text": "in the world mixed at most 0.1% of the arrivals from elsewhere are called near",
+   "met": true,
+   "value": "0.00%"
+  },
+  {
+   "id": "H3",
+   "text": "in the world mixed at least 80% of the honest arrivals are called near",
+   "met": true,
+   "value": "89.16%"
+  },
+  {
+   "id": "H4",
+   "text": "at most 0.1% of the workers who guess five different codes get in",
+   "met": true,
+   "value": "483 of 1000000 (0.048%)"
+  }
+ ]
+}

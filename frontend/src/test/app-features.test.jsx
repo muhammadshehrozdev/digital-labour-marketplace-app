@@ -368,10 +368,10 @@ describe("What's new and help centre", () => {
   const LANGS = ['en', 'ur', 'ur-Latn'];
   const strings = (v) => (typeof v === 'string' ? [v] : Array.isArray(v) ? v.flatMap(strings) : v && typeof v === 'object' ? Object.values(v).flatMap(strings) : []);
 
-  test('the timeline: Modules 6 to 1, newest first, the change log\'s dates, two or three points in every language', () => {
-    for (const lang of LANGS) expect(timelineIn(lang).map((m) => m.module), lang).toEqual([6, 5, 4, 3, 2, 1]);
+  test('the timeline: Modules 10 to 1, newest first, the change log\'s dates, two or three points in every language', () => {
+    for (const lang of LANGS) expect(timelineIn(lang).map((m) => m.module), lang).toEqual([10, 9, 8, 7, 6, 5, 4, 3, 2, 1]);
     const dates = Object.fromEntries(MODULE_TIMELINE.map((m) => [m.module, m.update ? `${m.date} / ${m.update.date}` : m.date]));
-    expect(dates).toEqual({ 6: '2026-11-24 / 2026-12-03', 5: '2026-11-23', 4: '2026-11-17', 3: '2026-11-09', 2: '2026-11-09', 1: '2026-11-09' });
+    expect(dates).toEqual({ 10: '2026-12-29', 9: '2026-12-27', 8: '2026-12-26', 7: '2026-12-26', 6: '2026-11-24 / 2026-12-03', 5: '2026-11-23', 4: '2026-11-17', 3: '2026-11-09', 2: '2026-11-09', 1: '2026-11-09' });
     for (const m of MODULE_TIMELINE) {
       const counts = LANGS.map((lang) => m.points[lang].length);
       expect(new Set(counts).size, `module ${m.module}`).toBe(1);
@@ -379,8 +379,12 @@ describe("What's new and help centre", () => {
       expect(counts[0]).toBeLessThanOrEqual(3);
       for (const lang of LANGS) expect(m.title[lang], `module ${m.module} ${lang}`).toBeTruthy();
     }
-    expect(timelineIn('en')[0]).toMatchObject({ title: 'Describe a job', update: { date: '2026-12-03', label: 'updated' } });
-    expect(timelineIn('en')[0].points[0]).toBe('Customers can describe the work they need in their own words, by typing or speaking, in Urdu, Roman Urdu or English.');
+    expect(timelineIn('en')[0]).toMatchObject({ title: 'Arrival and safety', update: null });
+    expect(timelineIn('en')[1]).toMatchObject({ title: 'Report a problem', update: null });
+    expect(timelineIn('en')[2]).toMatchObject({ title: 'Work record and photos', update: null });
+    expect(timelineIn('en')[3]).toMatchObject({ title: 'Explainable Matching', update: null });
+    expect(timelineIn('en')[4]).toMatchObject({ title: 'Describe a job', update: { date: '2026-12-03', label: 'updated' } });
+    expect(timelineIn('en')[4].points[0]).toBe('Customers can describe the work they need in their own words, by typing or speaking, in Urdu, Roman Urdu or English.');
   });
 
   test('every string of the timeline: plain words, one sentence per point, no test, number or technical word', () => {
@@ -391,7 +395,7 @@ describe("What's new and help centre", () => {
     // "Help centre" as everywhere else on the site (the header link, the page title)
     for (const text of all) expect(text, text).not.toMatch(/Help Centre/);
     expect(MODULE_TIMELINE.find((m) => m.module === 5).points.en[2]).toBe('Workers can see their earnings, and the Help centre has tips for fair pay and safe work.');
-    expect(all.length).toBe(6 * 3 + 16 * 3 + 3);
+    expect(all.length).toBe(10 * 3 + 28 * 3 + 3);
     for (const text of all) {
       expect(text, text).not.toMatch(/batch|benchmark|model|algorithm|test|%|\bD-|\b[\w-]+\.(?:js|jsx|mjs|json|md|css|html)\b|\d/i);
     }
@@ -410,7 +414,7 @@ describe("What's new and help centre", () => {
     const dialog = await screen.findByRole('dialog', { name: "What's new" });
     expect(dialog).toHaveTextContent('The parts of this website and when they were added.');
     const titles = within(dialog).getAllByRole('heading', { level: 3 }).map((h) => h.textContent);
-    expect(titles).toEqual(['Module 6 — Describe a job', 'Module 5 — Fair pay and safe work', 'Module 4 — Bookings, reviews and reputation', 'Module 3 — Proof of skills', 'Module 2 — Skills from your own words', 'Module 1 — Accounts and worker profiles']);
+    expect(titles).toEqual(['Module 10 — Arrival and safety', 'Module 9 — Report a problem', 'Module 8 — Work record and photos', 'Module 7 — Explainable Matching', 'Module 6 — Describe a job', 'Module 5 — Fair pay and safe work', 'Module 4 — Bookings, reviews and reputation', 'Module 3 — Proof of skills', 'Module 2 — Skills from your own words', 'Module 1 — Accounts and worker profiles']);
     expect(within(dialog).getByText('24 November 2026, updated 3 December 2026')).toBeInTheDocument();
     expect(within(dialog).getByText('17 November 2026')).toBeInTheDocument();
     expect(within(dialog).getAllByText('9 November 2026')).toHaveLength(3);
@@ -428,7 +432,7 @@ describe("What's new and help centre", () => {
     await user.type(within(palette).getByRole('combobox'), "what's new");
     await user.keyboard('{Enter}');
     const dialog = await screen.findByRole('dialog', { name: "What's new" });
-    expect(within(dialog).getAllByRole('heading', { level: 3 })[0]).toHaveTextContent('Module 6 — Describe a job');
+    expect(within(dialog).getAllByRole('heading', { level: 3 })[0]).toHaveTextContent('Module 10 — Arrival and safety');
   });
 
   test("What's new in Urdu, right to left, and in Roman Urdu", async () => {
@@ -438,7 +442,9 @@ describe("What's new and help centre", () => {
     await waitFor(() => expect(document.documentElement).toHaveAttribute('dir', 'rtl'));
     await user.click(within(await screen.findByRole('contentinfo')).getByRole('button', { name: 'نیا کیا ہے' }));
     let dialog = await screen.findByRole('dialog', { name: 'نیا کیا ہے' });
-    expect(within(dialog).getAllByRole('heading', { level: 3 })[0]).toHaveTextContent('ماڈیول 6 — کام بتائیں');
+    expect(within(dialog).getAllByRole('heading', { level: 3 })[0]).toHaveTextContent('ماڈیول 10 — آمد اور حفاظت');
+    expect(within(dialog).getAllByRole('heading', { level: 3 })[2]).toHaveTextContent('ماڈیول 8 — کام کا ریکارڈ اور تصویریں');
+    expect(within(dialog).getAllByRole('heading', { level: 3 })[4]).toHaveTextContent('ماڈیول 6 — کام بتائیں');
     expect(dialog).toHaveTextContent('24 نومبر، 2026؛ اپ ڈیٹ: 3 دسمبر، 2026');
     expect(dialog).toHaveTextContent('اس ویب سائٹ کے حصے اور یہ کب شامل کیے گئے۔');
     expect(dialog.querySelector('[lang="en"], [dir="ltr"]')).toBeNull(); // no longer an English block inside
@@ -446,7 +452,8 @@ describe("What's new and help centre", () => {
     renderAt('/login', { language: 'ur-Latn' });
     await user.click(within(await screen.findByRole('contentinfo')).getByRole('button', { name: 'Naya kya hai' }));
     dialog = await screen.findByRole('dialog', { name: 'Naya kya hai' });
-    expect(within(dialog).getAllByRole('heading', { level: 3 })[0]).toHaveTextContent('Module 6 — Kaam batayein');
+    expect(within(dialog).getAllByRole('heading', { level: 3 })[0]).toHaveTextContent('Module 10 — Aamad aur hifazat');
+    expect(within(dialog).getAllByRole('heading', { level: 3 })[4]).toHaveTextContent('Module 6 — Kaam batayein');
     expect(dialog).toHaveTextContent('24 November 2026, update 3 December 2026');
   });
 

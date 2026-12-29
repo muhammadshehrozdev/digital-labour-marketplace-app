@@ -1,4 +1,4 @@
-// Module 5 demo data (scripts/seedModule5Demo.js, run by preview.sh demo / reset-demo after the Module 4 seed):
+// Module 5 demo data (scripts/seedModule5Demo.js, part of `npm run demo:setup`, after the Module 4 seed):
 // only a local "_demo" database; afterwards a platform price range for Islamabad wiring, a skill with too few
 // jobs and a "[Demo]" price guide entry, a waiting price change, an offer below the minimum wage reference, and
 // payment records in every state (with an over-payment). Everything synthetic; a second run adds nothing.

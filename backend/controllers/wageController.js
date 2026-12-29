@@ -9,6 +9,7 @@ import WorkerProfile from '../models/WorkerProfile.js';
 import { httpError } from '../utils/httpError.js';
 import { notify } from '../services/notifications.js';
 import { writeAudit } from '../services/audit.js';
+import { sealStep } from '../services/record/record.js';
 import { bookingParams } from '../services/booking/notify.js';
 import { loadOwn, otherSide, respond, roleOf } from './bookingsController.js';
 import { regionOf } from '../config/regions.js';
@@ -60,6 +61,7 @@ export const proposeTerms = async (req, res) => {
     { returnDocument: 'after', runValidators: true }
   ).lean();
   if (!updated) throw await lostRace(b, 'BOOKING_CHANGED');
+  await sealStep(updated, [`offer:${version}`], now); // Module 8
   await writeAudit({
     actor: req.user._id, actorRole: role, action: 'terms.proposed', targetType: 'Booking', targetId: updated._id, toState: 'proposed',
     reason: `Price terms version ${version} proposed on ${updated.code}`, details: { code: updated.code, version, amount: fields.amount, unit: fields.unit, total: fields.total },
@@ -87,6 +89,7 @@ export const agreeTerms = async (req, res) => {
     { returnDocument: 'after', runValidators: true }
   ).lean();
   if (!updated) throw await lostRace(b, 'BOOKING_CHANGED');
+  await sealStep(updated, [`agreement:${agreed.version}`], now); // Module 8
   await writeAudit({
     actor: req.user._id, actorRole: role, action: 'terms.agreed', targetType: 'Booking', targetId: updated._id, fromState: 'proposed', toState: 'agreed',
     reason: `Price terms version ${agreed.version} agreed on ${updated.code}`, details: { code: updated.code, version: agreed.version },
@@ -151,6 +154,7 @@ async function answerPayment(req, res, action) {
     const still = fresh?.payments?.find((p) => String(p._id) === paymentId);
     throw httpError(409, still?.status === 'awaiting_confirmation' ? 'BOOKING_CHANGED' : 'PAYMENT_CHANGED');
   }
+  await sealStep(updated, [`payment:${paymentId}:${answer.status}`], now); // Module 8
   await writeAudit({
     actor: req.user._id, actorRole: role, action: dispute ? 'payment.disputed' : 'payment.confirmed', targetType: 'Booking', targetId: updated._id,
     fromState: 'awaiting_confirmation', toState: answer.status,
@@ -207,7 +211,7 @@ export const myEarnings = async (req, res) => {
   const bookings = await Booking.find({
     workerUser: req.user._id,
     $or: [{ status: 'completed' }, { 'payments.0': trusted({ $exists: true }) }],
-  }).select('code skillId skillName status completedAt terms.agreed payments.kind payments.amount payments.status payments.paidOn').sort({ completedAt: -1 }).limit(1000).lean();
+  }).select('code skillId skillName status completedAt terms.agreed payments.kind payments.amount payments.status payments.paidOn payments.decision').sort({ completedAt: -1 }).limit(1000).lean();
   res.set('Cache-Control', 'no-store');
   res.json(earningsByMonth(bookings, { now, year }));
 };

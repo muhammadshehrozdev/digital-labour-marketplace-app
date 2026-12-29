@@ -4,6 +4,7 @@ import { AxiosError } from 'axios';
 import API from '../api';
 import { resetTaxonomyCache } from '../hooks/useTaxonomy';
 import { resetJobOptionsCache } from '../features/jobs/useJobOptions';
+import { resetCaseOptionsCache } from '../features/cases/useCaseOptions';
 
 export const TAXONOMY = {
   version: 'test',
@@ -61,6 +62,7 @@ export function mockApi(routes) {
   const calls = [];
   resetTaxonomyCache();
   resetJobOptionsCache();
+  resetCaseOptionsCache();
   API.defaults.adapter = async (config) => {
     const key = `${config.method.toUpperCase()} ${config.url}`;
     let body;

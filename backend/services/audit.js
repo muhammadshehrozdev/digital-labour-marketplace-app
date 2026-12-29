@@ -2,35 +2,11 @@
 // hash = SHA-256( prevHash + canonical JSON of this entry's content )
 // The first entry's prevHash is 64 zeros. Changing, inserting or deleting any entry
 // breaks the chain from that point, and verifyAuditChain() reports where.
-import { createHash } from 'node:crypto';
+// The hashing and the check of a chain are pure and live in auditChain.js.
 import AuditLog from '../models/AuditLog.js';
+import { GENESIS_HASH, computeHash, createChainCheck } from './auditChain.js';
 
-export const GENESIS_HASH = '0'.repeat(64);
-
-// JSON with object keys sorted, so the same content always gives the same text.
-function canonical(value) {
-  if (value === null || value === undefined) return 'null';
-  if (value instanceof Date) return JSON.stringify(value.toISOString());
-  if (Array.isArray(value)) return `[${value.map(canonical).join(',')}]`;
-  if (typeof value === 'object') {
-    if (typeof value.toHexString === 'function') return JSON.stringify(value.toHexString()); // ObjectId
-    const keys = Object.keys(value).sort();
-    return `{${keys.map((k) => `${JSON.stringify(k)}:${canonical(value[k])}`).join(',')}}`;
-  }
-  return JSON.stringify(value);
-}
-
-const CONTENT_FIELDS = [
-  'seq', 'actor', 'actorRole', 'action', 'targetType', 'targetId',
-  'fromState', 'toState', 'reason', 'details', 'createdAt',
-];
-
-export function computeHash(entry) {
-  const content = {};
-  for (const field of CONTENT_FIELDS) content[field] = entry[field] ?? null;
-  if (content.actor) content.actor = String(content.actor);
-  return createHash('sha256').update(entry.prevHash).update(canonical(content)).digest('hex');
-}
+export { GENESIS_HASH, computeHash };
 
 // Appends one entry.
 // - Inside one server process, writes wait in a queue, one after another.
@@ -79,22 +55,10 @@ async function appendEntry({
 
 // Reads the whole chain in order and checks every link.
 export async function verifyAuditChain() {
-  let prevHash = GENESIS_HASH;
-  let expectedSeq = 1;
-  let count = 0;
+  const check = createChainCheck();
   for await (const entry of AuditLog.find().sort({ seq: 1 }).lean().cursor()) {
-    if (entry.seq !== expectedSeq) {
-      return { ok: false, count, badSeq: entry.seq, problemCode: 'entry_missing', problem: `expected entry ${expectedSeq}, found ${entry.seq} (missing entry?)` };
-    }
-    if (entry.prevHash !== prevHash) {
-      return { ok: false, count, badSeq: entry.seq, problemCode: 'link_broken', problem: 'prevHash does not match the previous entry' };
-    }
-    if (computeHash(entry) !== entry.hash) {
-      return { ok: false, count, badSeq: entry.seq, problemCode: 'content_changed', problem: 'content was changed after it was written' };
-    }
-    prevHash = entry.hash;
-    expectedSeq += 1;
-    count += 1;
+    const wrong = check.next(entry);
+    if (wrong) return { ok: false, count: check.count, ...wrong };
   }
-  return { ok: true, count };
+  return { ok: true, count: check.count };
 }

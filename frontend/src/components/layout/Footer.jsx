@@ -22,6 +22,9 @@ export default function Footer() {
           <p className={styles.description}>{t('footer.description')}</p>
           <p className={styles.links}>
             <Link to="/help">{t('nav.help')}</Link>
+            <Link to="/emergency">{t('safety.emergency.title')}</Link>
+            <Link to="/safety">{t('safety.page.title')}</Link>
+            <Link to="/check">{t('record.check.title')}</Link>
             <button type="button" className={styles.linkButton} onClick={() => window.dispatchEvent(new Event(OPEN_WHATS_NEW))}>{t('appx.whatsNew.title')}</button>
           </p>
           {/* On every page, for everyone (hidden only inside the installed app) */}

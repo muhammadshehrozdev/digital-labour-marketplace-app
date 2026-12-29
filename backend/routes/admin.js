@@ -22,9 +22,17 @@ import {
   reviewModerationSchema, flagsQuerySchema, flagIdParams, flagDecisionSchema, adminWorkerIdParams, statsQuerySchema,
 } from '../validators/bookings.js';
 import { listPriceGuides, createPriceGuide, updatePriceGuide, listPayments } from '../controllers/adminWageController.js';
-import { listJobsForAdmin, jobStatsForAdmin, getJobForAdmin } from '../controllers/adminJobRequestsController.js';
-import { adminJobsQuerySchema, jobIdParams } from '../validators/jobRequests.js';
+import { listJobsForAdmin, jobStatsForAdmin, getJobForAdmin, getJobMatchingForAdmin } from '../controllers/adminJobRequestsController.js';
+import { adminJobsQuerySchema, adminMatchingQuerySchema, jobIdParams } from '../validators/jobRequests.js';
 import { priceGuideQuerySchema, priceGuideCreateSchema, priceGuideUpdateSchema, priceGuideIdParams, adminPaymentsQuerySchema } from '../validators/wage.js';
+import { listReportedPhotos, decidePhotoReport } from '../controllers/workPhotosController.js';
+import { getRecordsOverview, checkRecords, getCheckpoint, compareCheckpoint } from '../controllers/adminRecordsController.js';
+import { adminPhotosQuerySchema, adminPhotoIdParams, adminRecordsQuerySchema, checkpointCheckSchema, photoDecisionSchema } from '../validators/workRecord.js';
+import { applyAgain, askPerson, correct, decide, getCaseForAdmin, listCases } from '../controllers/adminCasesController.js';
+import { adminCasesQuerySchema, caseDecisionSchema, caseIdParams, correctClaimsSchema, questionSchema } from '../validators/cases.js';
+import { allowEmptyBody, emptySchema } from '../validators/bookings.js';
+import { listReports, updateReport } from '../controllers/adminSafetyController.js';
+import { adminReportsQuerySchema, reportAnswerSchema, reportIdParams } from '../validators/visits.js';
 
 const router = express.Router();
 
@@ -86,5 +94,25 @@ router.get('/payments', validate(adminPaymentsQuerySchema, 'query'), listPayment
 router.get('/job-requests', validate(adminJobsQuerySchema, 'query'), listJobsForAdmin);
 router.get('/job-requests/stats', validate(statsQuerySchema, 'query'), jobStatsForAdmin);
 router.get('/job-requests/:id', validate(jobIdParams, 'params'), getJobForAdmin);
+// Module 7: the numbers behind the order of the workers of one job
+router.get('/job-requests/:id/matching', validate(jobIdParams, 'params'), validate(adminMatchingQuerySchema, 'query'), getJobMatchingForAdmin);
+// Module 8: the work records, the checkpoint file, and reported photos of the work
+router.get('/records', getRecordsOverview);
+router.get('/records/check', validate(adminRecordsQuerySchema, 'query'), checkRecords);
+router.get('/records/checkpoint', getCheckpoint);
+router.post('/records/checkpoint/check', validate(checkpointCheckSchema), compareCheckpoint);
+router.get('/work-photos', validate(adminPhotosQuerySchema, 'query'), listReportedPhotos);
+router.patch('/work-photos/:id', validate(adminPhotoIdParams, 'params'), validate(photoDecisionSchema), decidePhotoReport);
+// Module 9: the cases (the three old kinds are decided through /bookings/:id/dispute, as before)
+const caseId = validate(caseIdParams, 'params');
+router.get('/cases', validate(adminCasesQuerySchema, 'query'), listCases);
+router.get('/cases/:id', caseId, getCaseForAdmin);
+router.post('/cases/:id/questions', caseId, validate(questionSchema), askPerson);
+router.patch('/cases/:id/claims', caseId, validate(correctClaimsSchema), correct);
+router.patch('/cases/:id/decision', caseId, validate(caseDecisionSchema), decide);
+router.post('/cases/:id/apply', caseId, allowEmptyBody, validate(emptySchema), applyAgain);
+// Module 10: the safety reports ("Tell the admin")
+router.get('/safety-reports', validate(adminReportsQuerySchema, 'query'), listReports);
+router.patch('/safety-reports/:rid', validate(reportIdParams, 'params'), validate(reportAnswerSchema), updateReport);
 
 export default router;

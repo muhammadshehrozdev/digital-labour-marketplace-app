@@ -216,8 +216,8 @@ describe('admin overview', () => {
     renderAt('/admin');
     const nav = await screen.findByRole('navigation', { name: 'Admin' });
     // Module 4 added bookings, disputes, reviews and reputation flags; Module 5 payments and the price guide;
-    // Module 6 job requests
-    expect(within(nav).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual(['/admin', '/admin/identity', '/admin/evidence', '/admin/bookings', '/admin/disputes', '/admin/reviews', '/admin/flags', '/admin/payments', '/admin/price-guide', '/admin/job-requests', '/admin/users', '/admin/audit', '/admin/templates', '/admin/exports']);
+    // Module 6: job requests; Module 10: the safety reports
+    expect(within(nav).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual(['/admin', '/admin/identity', '/admin/evidence', '/admin/bookings', '/admin/cases', '/admin/safety', '/admin/disputes', '/admin/reviews', '/admin/flags', '/admin/payments', '/admin/price-guide', '/admin/job-requests', '/admin/records', '/admin/users', '/admin/audit', '/admin/templates', '/admin/exports']);
   });
 });
 

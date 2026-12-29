@@ -11,7 +11,7 @@ import { WAGE_RULES } from '../config/wageRules.js';
 import { hasContactInfo } from '../services/booking/contactInfo.js';
 import { isoDate, noCnic, objectId, queryInt } from './common.js';
 import { offerSchema, rupees } from './wage.js';
-import { directoryQuerySchema } from './workers.js';
+import { DIRECTORY_SORTS, directoryQuerySchema } from './workers.js';
 
 // abort: a text over the limit is refused at once; the contact and CNIC checks never run on it (on a
 // very long text they could keep the server busy for seconds)
@@ -99,7 +99,11 @@ export const myJobsQuerySchema = z
 // GET /api/job-requests/:id/workers — the directory's own query pieces (no search, city or trade: the job decides)
 const d = directoryQuerySchema.shape;
 export const jobWorkersQuerySchema = z
-  .object({ sort: d.sort, availability: d.availability, identity: d.identity, skills: d.skills, page: d.page, limit: d.limit })
+  .object({
+    sort: z.enum([...DIRECTORY_SORTS, 'match'], { error: 'SORT_INVALID' }).optional(), // match = Best match (Module 7), this route only
+    nearby: z.enum(['no'], { error: 'INVALID_VALUE' }).optional(), // Best match: only workers of the job's own city
+    availability: d.availability, identity: d.identity, skills: d.skills, page: d.page, limit: d.limit,
+  })
   .strict();
 
 // POST /api/job-requests/:id/request — the booking fields that are not copied from the job
@@ -115,6 +119,8 @@ export const jobRequestWorkerSchema = z
   .strict();
 
 // ---- admin ----
+// GET /api/admin/job-requests/:id/matching — which set of weights (Module 7)
+export const adminMatchingQuerySchema = z.object({ method: z.enum(['live', 'formula', 'trained'], { error: 'INVALID_VALUE' }).optional() }).strict();
 export const adminJobsQuerySchema = z
   .object({
     state: z.enum(JOB_LIST_STATES, { error: 'STATUS_UNKNOWN' }).optional(),

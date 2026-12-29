@@ -2,7 +2,7 @@
 // cron job at most once a day, so this one function applies every DUE timer whenever it is called:
 //   1. expiry            a request without an answer after REQUEST_EXPIRY_HOURS -> expired
 //   2. auto-completion   one side pressed "Work done", the other did nothing for AUTO_COMPLETE_HOURS -> completed (auto)
-//   3. unanswered no-show  no answer to "Worker did not come" within NO_SHOW_RESPONSE_HOURS -> confirmed no-show
+//   3. unanswered no-show  no answer to "Worker did not come" within NO_SHOW_RESPONSE_HOURS -> confirmed no-show (after a confirmed arrival: no fault)
 //   4. review reminder   one reminder REVIEW_REMINDER_DAYS after completion, if there is no review yet
 // It runs at the start of every booking read endpoint (scoped to that user's bookings, so people
 // always see the right state) and from the daily cron (everything). Every step is a conditional update
@@ -12,6 +12,8 @@ import Booking from '../../models/Booking.js';
 import Review from '../../models/Review.js';
 import { BOOKING_RULES as RULES } from '../../config/bookingRules.js';
 import { notify } from '../notifications.js';
+import { arrivedAsPlanned } from '../visits/rules.js';
+import { repaired } from '../visits/visits.js';
 import { addDays, addHours } from './schedule.js';
 import { afterClose, applyStep, closeValues, trusted } from './lifecycle.js';
 import { bookingParams } from './notify.js';
@@ -57,10 +59,13 @@ export async function sweepBookings({ now = new Date(), filter = {} } = {}) {
   // 3. unanswered no-show report -> confirmed no-show (the worker may still dispute it later)
   const noShowCutoff = addHours(now, -RULES.NO_SHOW_RESPONSE_HOURS);
   const unanswered = { 'noShow.reportedAt': trusted({ $lte: noShowCutoff }), 'noShow.workerResponse': null, 'dispute.status': NOT_DISPUTED() };
-  for (const b of await Booking.find({ ...filter, status: 'accepted', ...unanswered }).lean()) {
+  for (const found of await Booking.find({ ...filter, status: 'accepted', ...unanswered }).lean()) {
+    const b = found.checkIn?.required ? await repaired(found) : found; // Module 10: the arrivals decide, not a copy that was left behind
     const updated = await applyStep(b, {
-      expect: unanswered,
-      set: closeValues('cancelled', 'worker_no_show', now, { cancelledBy: 'system', cancelReason: 'no_show', 'noShow.workerResponse': 'no_answer', 'noShow.respondedAt': null }),
+      expect: { ...unanswered, ...(b.checkIn ? { 'checkIn.provenDay': b.checkIn.provenDay ?? null } : {}) },
+      // Module 10: the customer has confirmed an arrival (a code that waited in the worker's phone, or a later "Yes"). The report and the
+      // arrival contradict each other, nobody answered: it is closed and counts for nobody
+      set: closeValues('cancelled', arrivedAsPlanned(b) ? 'closed_no_fault' : 'worker_no_show', now, { cancelledBy: 'system', cancelReason: 'no_show', 'noShow.workerResponse': 'no_answer', 'noShow.respondedAt': null }),
       by: 'system',
       reason: 'no_show_unanswered',
       now,

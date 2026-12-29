@@ -216,6 +216,9 @@ describe('Workers for this job (/job-requests/:id/workers)', () => {
   test('each card says why the worker is listed and has "Send this job"; the list is not a ranking; public fields only', async () => {
     mockApi(customerRoutes({ 'GET /job-requests/j1': { status: 200, data: { job: JOB() } }, 'GET /job-requests/j1/workers': answer() }));
     renderAt('/job-requests/j1/workers');
+    await screen.findByTestId('worker-card');
+    // "Best match" is the page's default; the "does not rank" line belongs to the four other orders
+    await userEvent.setup().selectOptions(screen.getByRole('combobox', { name: /Sort by/ }), 'updated');
     const card = await screen.findByTestId('worker-card');
     expect(card).toHaveTextContent('Offers: Water leak repair');
     expect(card).toHaveTextContent('Same city: Rawalpindi');
@@ -237,7 +240,7 @@ describe('Workers for this job (/job-requests/:id/workers)', () => {
       const last = calls.filter((c) => c.key === 'GET /job-requests/j1/workers').at(-1).params;
       expect(last).toMatchObject({ sort: 'experience', availability: 'Available', identity: 'verified' });
     });
-    expect(screen.getByRole('combobox', { name: /Sort by/ }).querySelectorAll('option')).toHaveLength(4);
+    expect(screen.getByRole('combobox', { name: /Sort by/ }).querySelectorAll('option')).toHaveLength(5); // Best match is the fifth
   });
 
   test('nobody yet: "No workers of this trade in Rawalpindi yet." with ways forward; more than 500: a plain note', async () => {

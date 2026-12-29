@@ -27,6 +27,8 @@ auditLogSchema.index({ targetType: 1, targetId: 1, seq: 1 });
 auditLogSchema.index({ actor: 1, seq: -1 });
 // filter by action on the audit page and in the export
 auditLogSchema.index({ action: 1, seq: -1 });
+// the seals of one booking (Module 8): read by every record page and every receipt check
+auditLogSchema.index({ 'details.code': 1, seq: 1 }, { partialFilterExpression: { action: 'record.sealed' } });
 
 const refuse = function () {
   throw new Error('AuditLog is append-only: updates and deletes are not allowed');

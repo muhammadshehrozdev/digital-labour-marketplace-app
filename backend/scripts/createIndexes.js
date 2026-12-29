@@ -20,8 +20,16 @@ import Review from '../models/Review.js';
 import ReputationFlag from '../models/ReputationFlag.js';
 import PriceGuide from '../models/PriceGuide.js'; // Module 5
 import JobRequest from '../models/JobRequest.js'; // Module 6
+import WorkRecordEntry from '../models/WorkRecordEntry.js'; // Module 8
+import WorkPhoto from '../models/WorkPhoto.js';
+import RecordCheck from '../models/RecordCheck.js';
+import DisputeCase from '../models/DisputeCase.js'; // Module 9
+import CaseEntry from '../models/CaseEntry.js';
+import JobVisit from '../models/JobVisit.js'; // Module 10
+import VisitEntry from '../models/VisitEntry.js';
+import SafetyReport from '../models/SafetyReport.js';
 
-const MODELS = [User, WorkerProfile, Evidence, EvidenceFile, AuditLog, Counter, Notification, ReasonTemplate, SavedWorker, Booking, Review, ReputationFlag, PriceGuide, JobRequest];
+const MODELS = [User, WorkerProfile, Evidence, EvidenceFile, AuditLog, Counter, Notification, ReasonTemplate, SavedWorker, Booking, Review, ReputationFlag, PriceGuide, JobRequest, WorkRecordEntry, WorkPhoto, RecordCheck, DisputeCase, CaseEntry, JobVisit, VisitEntry, SafetyReport];
 const uri = process.env.MONGO_URI;
 if (!uri) {
   console.error('MONGO_URI is not set.');

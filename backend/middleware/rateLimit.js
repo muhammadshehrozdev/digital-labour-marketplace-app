@@ -28,3 +28,14 @@ export function createUploadLimiter({ limit }) {
     message: errorBody('RATE_LIMIT_UPLOAD'),
   });
 }
+
+// The public receipt check (Module 8): at most `limit` checks per IP address per 15 minutes.
+export function createCheckLimiter({ limit }) {
+  return rateLimit({
+    windowMs: 15 * 60 * 1000,
+    limit,
+    standardHeaders: 'draft-8',
+    legacyHeaders: false,
+    message: errorBody('RATE_LIMIT_CHECK'),
+  });
+}

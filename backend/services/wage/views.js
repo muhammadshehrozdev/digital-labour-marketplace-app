@@ -38,6 +38,7 @@ const paymentView = (p) => ({
   respondedAt: p.respondedAt ?? null,
   disputeReason: p.disputeReason ?? null,
   disputeNote: p.disputeNote ?? '',
+  decision: p.decision ? { result: p.decision.result, amount: p.decision.amount ?? null, at: p.decision.at, caseCode: p.decision.caseCode } : null, // Module 9
 });
 
 const historyView = (h) => ({ version: h.version, by: h.by, action: h.action, at: h.at, snapshot: h.snapshot ? priceOf(h.snapshot) : null });

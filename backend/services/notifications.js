@@ -3,8 +3,8 @@
 import Notification, { NOTIFICATION_TYPES } from '../models/Notification.js';
 
 // Module 4 adds bookingId, bookingCode, rating and outcome; Module 5 adds amount, unit and paymentId.
-// Never a phone number or a person's name.
-export const ALLOWED_PARAMS = Object.freeze(['skillId', 'skillName', 'evidenceId', 'reasonCode', 'note', 'bookingId', 'bookingCode', 'rating', 'outcome', 'amount', 'unit', 'paymentId']);
+// Module 9 adds caseId. Never a phone number or a person's name.
+export const ALLOWED_PARAMS = Object.freeze(['skillId', 'skillName', 'evidenceId', 'reasonCode', 'note', 'bookingId', 'bookingCode', 'rating', 'outcome', 'amount', 'unit', 'paymentId', 'caseId']);
 
 // Keeps only known keys and short text, so nothing private can slip into a notification.
 export function cleanParams(params = {}) {

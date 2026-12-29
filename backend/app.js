@@ -5,7 +5,7 @@ import helmet from 'helmet';
 
 import { getEnv } from './config/env.js';
 import { configureMongoose, requireDb, dbState } from './config/db.js';
-import { createAuthLimiter, createUploadLimiter } from './middleware/rateLimit.js';
+import { createAuthLimiter, createCheckLimiter, createUploadLimiter } from './middleware/rateLimit.js';
 import { requireTrustedOrigin } from './middleware/csrf.js';
 import { notFound, errorHandler } from './middleware/errorHandler.js';
 import authRoutes from './routes/authRoutes.js';
@@ -21,6 +21,8 @@ import reviewsRoutes from './routes/reviews.js';
 import cronRoutes from './routes/cron.js';
 import pricesRoutes from './routes/prices.js';
 import jobRequestsRoutes from './routes/jobRequests.js';
+import recordsRoutes from './routes/records.js';
+import casesRoutes from './routes/cases.js';
 
 export function createApp() {
   const env = getEnv();
@@ -66,6 +68,9 @@ export function createApp() {
   const uploadLimiter = createUploadLimiter({ limit: env.UPLOAD_RATE_LIMIT });
   app.use('/api/evidence', (req, res, next) => (req.method === 'POST' ? uploadLimiter(req, res, next) : next()));
 
+  app.post('/api/bookings/:id/photos', uploadLimiter); // Module 8: the photos of the work share this limit
+  app.post('/api/cases/:id/recordings', uploadLimiter); // Module 9: and the recordings of a case
+
   // Each route group is mounted once, under /api only.
   app.use('/api/auth', authRoutes);
   app.use('/api/workers', workersRoutes);
@@ -82,6 +87,10 @@ export function createApp() {
   app.use('/api/prices', pricesRoutes);
   // Module 6: job requests (the request with a job creates a normal booking)
   app.use('/api/job-requests', jobRequestsRoutes);
+  // Module 8: the public receipt check (the record and the photos live under /api/bookings)
+  app.use('/api/records', createCheckLimiter({ limit: env.CHECK_RATE_LIMIT }), recordsRoutes);
+  // Module 9: cases (a case is opened under /api/bookings, decided under /api/admin)
+  app.use('/api/cases', casesRoutes);
 
   app.use(notFound);
   app.use(errorHandler);

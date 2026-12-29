@@ -1,0 +1,1208 @@
+{
+ "note": "DEVELOPMENT NUMBERS on synthetic texts, 10-fold cross-validation by case. Not a result.",
+ "counts": {
+  "old_dev": 720,
+  "old_test": 480,
+  "new": 800,
+  "without": 120
+ },
+ "folds": {
+  "count": 10,
+  "seed": 20261228
+ },
+ "settings": {
+  "steps": 300,
+  "rate": 4,
+  "momentum": 0.9,
+  "lambda": 0.0001,
+  "minDf": 3,
+  "keep": 2000
+ },
+ "rules": {
+  "ON": true,
+  "MAX_QUESTIONS": 2,
+  "MIN_KNOWN_WORDS": 3,
+  "NEVER": [
+   "behaviour"
+  ]
+ },
+ "id": "pairs",
+ "model": {
+  "threshold": 0.53,
+  "questions": 283,
+  "right": 146,
+  "share": 0.5159010600706714,
+  "half": true,
+  "modelId": "418960590e59",
+  "bytes": 383740
+ },
+ "candidates": [
+  {
+   "id": "pairs",
+   "bytes": 383740,
+   "choice": {
+    "threshold": 0.53,
+    "questions": 283,
+    "right": 146,
+    "share": 0.5159010600706714,
+    "half": true
+   },
+   "curve": [
+    [0.01, 2761, 270],
+    [0.02, 2761, 270],
+    [0.03, 2761, 270],
+    [0.04, 2761, 270],
+    [0.05, 2760, 270],
+    [0.06, 2755, 270],
+    [0.07, 2749, 271],
+    [0.08, 2739, 271],
+    [0.09, 2727, 271],
+    [0.1, 2707, 271],
+    [0.11, 2686, 271],
+    [0.12, 2650, 272],
+    [0.13, 2611, 273],
+    [0.14, 2569, 273],
+    [0.15, 2525, 273],
+    [0.16, 2476, 273],
+    [0.17, 2422, 273],
+    [0.18, 2340, 273],
+    [0.19, 2268, 273],
+    [0.2, 2194, 272],
+    [0.21, 2119, 272],
+    [0.22, 2018, 270],
+    [0.23, 1929, 270],
+    [0.24, 1826, 268],
+    [0.25, 1733, 268],
+    [0.26, 1645, 264],
+    [0.27, 1550, 262],
+    [0.28, 1467, 256],
+    [0.29, 1387, 256],
+    [0.3, 1314, 256],
+    [0.31, 1236, 252],
+    [0.32, 1172, 250],
+    [0.33, 1102, 247],
+    [0.34, 1040, 245],
+    [0.35, 968, 241],
+    [0.36, 914, 235],
+    [0.37, 861, 234],
+    [0.38, 803, 230],
+    [0.39, 755, 229],
+    [0.4, 710, 223],
+    [0.41, 663, 213],
+    [0.42, 625, 209],
+    [0.43, 597, 205],
+    [0.44, 556, 203],
+    [0.45, 515, 195],
+    [0.46, 476, 186],
+    [0.47, 445, 183],
+    [0.48, 419, 178],
+    [0.49, 388, 170],
+    [0.5, 359, 164],
+    [0.51, 328, 158],
+    [0.52, 304, 150],
+    [0.53, 283, 146],
+    [0.54, 261, 142],
+    [0.55, 249, 139],
+    [0.56, 232, 131],
+    [0.57, 219, 127],
+    [0.58, 201, 119],
+    [0.59, 184, 115],
+    [0.6, 172, 108],
+    [0.61, 156, 103],
+    [0.62, 148, 100],
+    [0.63, 140, 96],
+    [0.64, 133, 90],
+    [0.65, 123, 83],
+    [0.66, 114, 79],
+    [0.67, 105, 77],
+    [0.68, 100, 73],
+    [0.69, 96, 70],
+    [0.7, 90, 67],
+    [0.71, 84, 64],
+    [0.72, 81, 61],
+    [0.73, 76, 57],
+    [0.74, 72, 54],
+    [0.75, 72, 54],
+    [0.76, 66, 50],
+    [0.77, 60, 46],
+    [0.78, 53, 42],
+    [0.79, 49, 39],
+    [0.8, 43, 36],
+    [0.81, 37, 32],
+    [0.82, 34, 29],
+    [0.83, 33, 28],
+    [0.84, 30, 25],
+    [0.85, 29, 24],
+    [0.86, 26, 22],
+    [0.87, 24, 20],
+    [0.88, 24, 20],
+    [0.89, 22, 19],
+    [0.9, 17, 15],
+    [0.91, 15, 13],
+    [0.92, 10, 8],
+    [0.93, 7, 7],
+    [0.94, 4, 4],
+    [0.95, 2, 2],
+    [0.96, 0, 0],
+    [0.97, 0, 0],
+    [0.98, 0, 0],
+    [0.99, 0, 0]
+   ]
+  },
+  {
+   "id": "letters",
+   "bytes": 365791,
+   "choice": {
+    "threshold": 0.69,
+    "questions": 182,
+    "right": 93,
+    "share": 0.510989010989011,
+    "half": true
+   },
+   "curve": [
+    [0.01, 2764, 245],
+    [0.02, 2764, 245],
+    [0.03, 2763, 245],
+    [0.04, 2760, 247],
+    [0.05, 2747, 247],
+    [0.06, 2733, 247],
+    [0.07, 2718, 247],
+    [0.08, 2696, 247],
+    [0.09, 2679, 248],
+    [0.1, 2654, 248],
+    [0.11, 2629, 248],
+    [0.12, 2588, 248],
+    [0.13, 2547, 248],
+    [0.14, 2502, 248],
+    [0.15, 2455, 248],
+    [0.16, 2403, 249],
+    [0.17, 2348, 249],
+    [0.18, 2304, 249],
+    [0.19, 2248, 249],
+    [0.2, 2171, 250],
+    [0.21, 2116, 250],
+    [0.22, 2059, 248],
+    [0.23, 2002, 249],
+    [0.24, 1939, 247],
+    [0.25, 1871, 246],
+    [0.26, 1801, 244],
+    [0.27, 1731, 244],
+    [0.28, 1673, 243],
+    [0.29, 1613, 242],
+    [0.3, 1545, 238],
+    [0.31, 1487, 237],
+    [0.32, 1422, 234],
+    [0.33, 1359, 233],
+    [0.34, 1295, 231],
+    [0.35, 1243, 229],
+    [0.36, 1180, 227],
+    [0.37, 1118, 225],
+    [0.38, 1066, 224],
+    [0.39, 1023, 223],
+    [0.4, 977, 218],
+    [0.41, 943, 213],
+    [0.42, 892, 207],
+    [0.43, 835, 205],
+    [0.44, 786, 199],
+    [0.45, 737, 190],
+    [0.46, 698, 187],
+    [0.47, 659, 183],
+    [0.48, 617, 174],
+    [0.49, 572, 167],
+    [0.5, 540, 166],
+    [0.51, 505, 161],
+    [0.52, 481, 158],
+    [0.53, 451, 152],
+    [0.54, 428, 150],
+    [0.55, 410, 146],
+    [0.56, 391, 143],
+    [0.57, 368, 141],
+    [0.58, 350, 138],
+    [0.59, 326, 136],
+    [0.6, 310, 129],
+    [0.61, 292, 125],
+    [0.62, 278, 123],
+    [0.63, 265, 121],
+    [0.64, 252, 118],
+    [0.65, 235, 111],
+    [0.66, 223, 107],
+    [0.67, 208, 99],
+    [0.68, 194, 96],
+    [0.69, 182, 93],
+    [0.7, 166, 88],
+    [0.71, 151, 80],
+    [0.72, 144, 78],
+    [0.73, 137, 75],
+    [0.74, 126, 73],
+    [0.75, 115, 66],
+    [0.76, 101, 61],
+    [0.77, 95, 58],
+    [0.78, 87, 52],
+    [0.79, 81, 48],
+    [0.8, 72, 42],
+    [0.81, 68, 41],
+    [0.82, 58, 38],
+    [0.83, 55, 38],
+    [0.84, 45, 30],
+    [0.85, 37, 25],
+    [0.86, 36, 24],
+    [0.87, 29, 19],
+    [0.88, 28, 18],
+    [0.89, 22, 13],
+    [0.9, 22, 13],
+    [0.91, 18, 11],
+    [0.92, 13, 8],
+    [0.93, 9, 6],
+    [0.94, 7, 4],
+    [0.95, 5, 3],
+    [0.96, 3, 1],
+    [0.97, 2, 1],
+    [0.98, 2, 1],
+    [0.99, 0, 0]
+   ]
+  },
+  {
+   "id": "both",
+   "bytes": 425677,
+   "choice": {
+    "threshold": 0.66,
+    "questions": 216,
+    "right": 113,
+    "share": 0.5231481481481481,
+    "half": true
+   },
+   "curve": [
+    [0.01, 2764, 255],
+    [0.02, 2764, 255],
+    [0.03, 2764, 255],
+    [0.04, 2762, 255],
+    [0.05, 2760, 255],
+    [0.06, 2750, 255],
+    [0.07, 2733, 255],
+    [0.08, 2718, 255],
+    [0.09, 2704, 255],
+    [0.1, 2683, 255],
+    [0.11, 2654, 255],
+    [0.12, 2625, 255],
+    [0.13, 2587, 255],
+    [0.14, 2550, 255],
+    [0.15, 2519, 256],
+    [0.16, 2472, 256],
+    [0.17, 2425, 256],
+    [0.18, 2358, 256],
+    [0.19, 2305, 256],
+    [0.2, 2257, 256],
+    [0.21, 2194, 257],
+    [0.22, 2142, 256],
+    [0.23, 2062, 256],
+    [0.24, 1988, 256],
+    [0.25, 1914, 255],
+    [0.26, 1845, 255],
+    [0.27, 1784, 254],
+    [0.28, 1720, 250],
+    [0.29, 1650, 250],
+    [0.3, 1579, 249],
+    [0.31, 1516, 247],
+    [0.32, 1451, 244],
+    [0.33, 1382, 241],
+    [0.34, 1334, 238],
+    [0.35, 1271, 234],
+    [0.36, 1221, 232],
+    [0.37, 1146, 230],
+    [0.38, 1082, 227],
+    [0.39, 1040, 224],
+    [0.4, 984, 221],
+    [0.41, 931, 220],
+    [0.42, 879, 217],
+    [0.43, 821, 212],
+    [0.44, 774, 206],
+    [0.45, 717, 200],
+    [0.46, 673, 195],
+    [0.47, 627, 188],
+    [0.48, 600, 187],
+    [0.49, 570, 183],
+    [0.5, 539, 180],
+    [0.51, 497, 177],
+    [0.52, 468, 174],
+    [0.53, 441, 168],
+    [0.54, 419, 164],
+    [0.55, 394, 159],
+    [0.56, 375, 153],
+    [0.57, 350, 150],
+    [0.58, 324, 144],
+    [0.59, 308, 141],
+    [0.6, 291, 135],
+    [0.61, 277, 130],
+    [0.62, 260, 126],
+    [0.63, 255, 125],
+    [0.64, 244, 120],
+    [0.65, 232, 115],
+    [0.66, 216, 113],
+    [0.67, 204, 109],
+    [0.68, 196, 104],
+    [0.69, 179, 98],
+    [0.7, 167, 97],
+    [0.71, 160, 96],
+    [0.72, 151, 91],
+    [0.73, 141, 85],
+    [0.74, 131, 81],
+    [0.75, 119, 78],
+    [0.76, 114, 75],
+    [0.77, 103, 68],
+    [0.78, 97, 65],
+    [0.79, 86, 60],
+    [0.8, 77, 54],
+    [0.81, 72, 51],
+    [0.82, 64, 45],
+    [0.83, 56, 40],
+    [0.84, 47, 35],
+    [0.85, 40, 30],
+    [0.86, 35, 25],
+    [0.87, 34, 24],
+    [0.88, 30, 21],
+    [0.89, 25, 17],
+    [0.9, 20, 13],
+    [0.91, 17, 11],
+    [0.92, 13, 9],
+    [0.93, 11, 7],
+    [0.94, 7, 4],
+    [0.95, 5, 3],
+    [0.96, 2, 1],
+    [0.97, 2, 1],
+    [0.98, 1, 0],
+    [0.99, 1, 0]
+   ]
+  }
+ ],
+ "chosen": {
+  "statements": 1400,
+  "withQuestion": 268,
+  "questions": 283,
+  "right": 146,
+  "complete": 137,
+  "missed": 391,
+  "missedFound": 146,
+  "share": 0.5159010600706714,
+  "completeShare": 0.4840989399293286,
+  "foundShare": 0.3734015345268542,
+  "per100": 19.142857142857142,
+  "f1Before": 0.8276565368141954,
+  "f1After": 0.8581616481774961,
+  "kinds": {
+   "price": {
+    "asked": 22,
+    "right": 20,
+    "missed": 33
+   },
+   "asked_more": {
+    "asked": 12,
+    "right": 2,
+    "missed": 13
+   },
+   "extra_cost": {
+    "asked": 7,
+    "right": 4,
+    "missed": 9
+   },
+   "paid": {
+    "asked": 52,
+    "right": 32,
+    "missed": 55
+   },
+   "not_paid": {
+    "asked": 42,
+    "right": 22,
+    "missed": 59
+   },
+   "came": {
+    "asked": 17,
+    "right": 12,
+    "missed": 27
+   },
+   "not_came": {
+    "asked": 11,
+    "right": 1,
+    "missed": 5
+   },
+   "wrong_time": {
+    "asked": 13,
+    "right": 10,
+    "missed": 29
+   },
+   "finished": {
+    "asked": 41,
+    "right": 20,
+    "missed": 52
+   },
+   "not_finished": {
+    "asked": 18,
+    "right": 7,
+    "missed": 37
+   },
+   "bad_quality": {
+    "asked": 33,
+    "right": 8,
+    "missed": 32
+   },
+   "damage": {
+    "asked": 5,
+    "right": 1,
+    "missed": 11
+   },
+   "cancelled": {
+    "asked": 10,
+    "right": 7,
+    "missed": 14
+   },
+   "behaviour": {
+    "asked": 0,
+    "right": 0,
+    "missed": 15
+   }
+  },
+  "intervals": {
+   "share": {
+    "value": 0.5159010600706714,
+    "low": 0.4522930296563225,
+    "high": 0.5767793457836408
+   },
+   "foundShare": {
+    "value": 0.3734015345268542,
+    "low": 0.3233827465931214,
+    "high": 0.42659635830206005
+   },
+   "per100": {
+    "value": 19.142857142857142,
+    "low": 16.897917745778514,
+    "high": 21.284377387318564
+   },
+   "f1Before": {
+    "value": 0.8276565368141954,
+    "low": 0.808580379442225,
+    "high": 0.8473855754025301
+   },
+   "f1After": {
+    "value": 0.8581616481774961,
+    "low": 0.8409529406416244,
+    "high": 0.8758147787144285
+   },
+   "f1Gain": {
+    "value": 0.030505111363300697,
+    "low": 0.02457374031181074,
+    "high": 0.036995554155426415
+   },
+   "minusGuess": {
+    "value": 0.254416961130742,
+    "low": 0.16419561473009747,
+    "high": 0.33848438922294743
+   }
+  }
+ },
+ "parts": {
+  "old_test": {
+   "statements": 480,
+   "withQuestion": 57,
+   "questions": 59,
+   "right": 25,
+   "complete": 25,
+   "missed": 61,
+   "missedFound": 25,
+   "share": 0.423728813559322,
+   "completeShare": 0.423728813559322,
+   "foundShare": 0.4098360655737705,
+   "per100": 11.875,
+   "f1Before": 0.9176225234619395,
+   "f1After": 0.9315491507977355,
+   "kinds": {
+    "price": {
+     "asked": 9,
+     "right": 9,
+     "missed": 10
+    },
+    "asked_more": {
+     "asked": 3,
+     "right": 0,
+     "missed": 0
+    },
+    "extra_cost": {
+     "asked": 3,
+     "right": 2,
+     "missed": 3
+    },
+    "paid": {
+     "asked": 15,
+     "right": 5,
+     "missed": 8
+    },
+    "not_paid": {
+     "asked": 5,
+     "right": 2,
+     "missed": 12
+    },
+    "came": {
+     "asked": 2,
+     "right": 2,
+     "missed": 4
+    },
+    "not_came": {
+     "asked": 4,
+     "right": 0,
+     "missed": 0
+    },
+    "wrong_time": {
+     "asked": 4,
+     "right": 2,
+     "missed": 3
+    },
+    "finished": {
+     "asked": 7,
+     "right": 2,
+     "missed": 8
+    },
+    "not_finished": {
+     "asked": 1,
+     "right": 1,
+     "missed": 9
+    },
+    "bad_quality": {
+     "asked": 6,
+     "right": 0,
+     "missed": 1
+    },
+    "damage": {
+     "asked": 0,
+     "right": 0,
+     "missed": 2
+    },
+    "cancelled": {
+     "asked": 0,
+     "right": 0,
+     "missed": 1
+    },
+    "behaviour": {
+     "asked": 0,
+     "right": 0,
+     "missed": 0
+    }
+   }
+  },
+  "new": {
+   "statements": 800,
+   "withQuestion": 197,
+   "questions": 210,
+   "right": 121,
+   "complete": 112,
+   "missed": 330,
+   "missedFound": 121,
+   "share": 0.5761904761904761,
+   "completeShare": 0.5333333333333333,
+   "foundShare": 0.36666666666666664,
+   "per100": 24.625,
+   "f1Before": 0.7758271438217421,
+   "f1After": 0.8182998053212199,
+   "kinds": {
+    "price": {
+     "asked": 13,
+     "right": 11,
+     "missed": 23
+    },
+    "asked_more": {
+     "asked": 9,
+     "right": 2,
+     "missed": 13
+    },
+    "extra_cost": {
+     "asked": 3,
+     "right": 2,
+     "missed": 6
+    },
+    "paid": {
+     "asked": 37,
+     "right": 27,
+     "missed": 47
+    },
+    "not_paid": {
+     "asked": 37,
+     "right": 20,
+     "missed": 47
+    },
+    "came": {
+     "asked": 14,
+     "right": 10,
+     "missed": 23
+    },
+    "not_came": {
+     "asked": 7,
+     "right": 1,
+     "missed": 5
+    },
+    "wrong_time": {
+     "asked": 9,
+     "right": 8,
+     "missed": 26
+    },
+    "finished": {
+     "asked": 29,
+     "right": 18,
+     "missed": 44
+    },
+    "not_finished": {
+     "asked": 17,
+     "right": 6,
+     "missed": 28
+    },
+    "bad_quality": {
+     "asked": 24,
+     "right": 8,
+     "missed": 31
+    },
+    "damage": {
+     "asked": 4,
+     "right": 1,
+     "missed": 9
+    },
+    "cancelled": {
+     "asked": 7,
+     "right": 7,
+     "missed": 13
+    },
+    "behaviour": {
+     "asked": 0,
+     "right": 0,
+     "missed": 15
+    }
+   }
+  },
+  "without": {
+   "statements": 120,
+   "withQuestion": 14,
+   "questions": 14,
+   "right": 0,
+   "complete": 0,
+   "missed": 0,
+   "missedFound": 0,
+   "share": 0,
+   "completeShare": 0,
+   "foundShare": 0,
+   "per100": 11.666666666666666,
+   "f1Before": 0,
+   "f1After": 0,
+   "kinds": {
+    "price": {
+     "asked": 0,
+     "right": 0,
+     "missed": 0
+    },
+    "asked_more": {
+     "asked": 0,
+     "right": 0,
+     "missed": 0
+    },
+    "extra_cost": {
+     "asked": 1,
+     "right": 0,
+     "missed": 0
+    },
+    "paid": {
+     "asked": 0,
+     "right": 0,
+     "missed": 0
+    },
+    "not_paid": {
+     "asked": 0,
+     "right": 0,
+     "missed": 0
+    },
+    "came": {
+     "asked": 1,
+     "right": 0,
+     "missed": 0
+    },
+    "not_came": {
+     "asked": 0,
+     "right": 0,
+     "missed": 0
+    },
+    "wrong_time": {
+     "asked": 0,
+     "right": 0,
+     "missed": 0
+    },
+    "finished": {
+     "asked": 5,
+     "right": 0,
+     "missed": 0
+    },
+    "not_finished": {
+     "asked": 0,
+     "right": 0,
+     "missed": 0
+    },
+    "bad_quality": {
+     "asked": 3,
+     "right": 0,
+     "missed": 0
+    },
+    "damage": {
+     "asked": 1,
+     "right": 0,
+     "missed": 0
+    },
+    "cancelled": {
+     "asked": 3,
+     "right": 0,
+     "missed": 0
+    },
+    "behaviour": {
+     "asked": 0,
+     "right": 0,
+     "missed": 0
+    }
+   }
+  }
+ },
+ "letters": {
+  "urdu": {
+   "statements": 350,
+   "withQuestion": 68,
+   "questions": 72,
+   "right": 41,
+   "complete": 38,
+   "missed": 103,
+   "missedFound": 41,
+   "share": 0.5694444444444444,
+   "completeShare": 0.5277777777777778,
+   "foundShare": 0.39805825242718446,
+   "per100": 19.428571428571427,
+   "f1Before": 0.8127035830618893,
+   "f1After": 0.8463356973995272,
+   "kinds": {
+    "price": {
+     "asked": 4,
+     "right": 3,
+     "missed": 5
+    },
+    "asked_more": {
+     "asked": 3,
+     "right": 1,
+     "missed": 4
+    },
+    "extra_cost": {
+     "asked": 3,
+     "right": 3,
+     "missed": 3
+    },
+    "paid": {
+     "asked": 14,
+     "right": 9,
+     "missed": 14
+    },
+    "not_paid": {
+     "asked": 16,
+     "right": 9,
+     "missed": 17
+    },
+    "came": {
+     "asked": 4,
+     "right": 4,
+     "missed": 9
+    },
+    "not_came": {
+     "asked": 2,
+     "right": 0,
+     "missed": 1
+    },
+    "wrong_time": {
+     "asked": 2,
+     "right": 2,
+     "missed": 8
+    },
+    "finished": {
+     "asked": 9,
+     "right": 6,
+     "missed": 15
+    },
+    "not_finished": {
+     "asked": 1,
+     "right": 0,
+     "missed": 9
+    },
+    "bad_quality": {
+     "asked": 12,
+     "right": 3,
+     "missed": 8
+    },
+    "damage": {
+     "asked": 1,
+     "right": 0,
+     "missed": 2
+    },
+    "cancelled": {
+     "asked": 1,
+     "right": 1,
+     "missed": 4
+    },
+    "behaviour": {
+     "asked": 0,
+     "right": 0,
+     "missed": 4
+    }
+   }
+  },
+  "latin": {
+   "statements": 1050,
+   "withQuestion": 200,
+   "questions": 211,
+   "right": 105,
+   "complete": 99,
+   "missed": 288,
+   "missedFound": 105,
+   "share": 0.4976303317535545,
+   "completeShare": 0.46919431279620855,
+   "foundShare": 0.3645833333333333,
+   "per100": 19.047619047619047,
+   "f1Before": 0.8326530612244898,
+   "f1After": 0.8621328393754961,
+   "kinds": {
+    "price": {
+     "asked": 18,
+     "right": 17,
+     "missed": 28
+    },
+    "asked_more": {
+     "asked": 9,
+     "right": 1,
+     "missed": 9
+    },
+    "extra_cost": {
+     "asked": 4,
+     "right": 1,
+     "missed": 6
+    },
+    "paid": {
+     "asked": 38,
+     "right": 23,
+     "missed": 41
+    },
+    "not_paid": {
+     "asked": 26,
+     "right": 13,
+     "missed": 42
+    },
+    "came": {
+     "asked": 13,
+     "right": 8,
+     "missed": 18
+    },
+    "not_came": {
+     "asked": 9,
+     "right": 1,
+     "missed": 4
+    },
+    "wrong_time": {
+     "asked": 11,
+     "right": 8,
+     "missed": 21
+    },
+    "finished": {
+     "asked": 32,
+     "right": 14,
+     "missed": 37
+    },
+    "not_finished": {
+     "asked": 17,
+     "right": 7,
+     "missed": 28
+    },
+    "bad_quality": {
+     "asked": 21,
+     "right": 5,
+     "missed": 24
+    },
+    "damage": {
+     "asked": 4,
+     "right": 1,
+     "missed": 9
+    },
+    "cancelled": {
+     "asked": 9,
+     "right": 6,
+     "missed": 10
+    },
+    "behaviour": {
+     "asked": 0,
+     "right": 0,
+     "missed": 11
+    }
+   }
+  }
+ },
+ "firstModel": {
+  "threshold": 0.79,
+  "half": true,
+  "statements": 1400,
+  "withQuestion": 60,
+  "questions": 60,
+  "right": 30,
+  "complete": 30,
+  "missed": 391,
+  "missedFound": 30,
+  "share": 0.5,
+  "completeShare": 0.5,
+  "foundShare": 0.07672634271099744,
+  "per100": 4.285714285714286,
+  "f1Before": 0.8276565368141954,
+  "f1After": 0.8347861341982568,
+  "kinds": {
+   "price": {
+    "asked": 5,
+    "right": 4,
+    "missed": 33
+   },
+   "asked_more": {
+    "asked": 0,
+    "right": 0,
+    "missed": 13
+   },
+   "extra_cost": {
+    "asked": 4,
+    "right": 0,
+    "missed": 9
+   },
+   "paid": {
+    "asked": 14,
+    "right": 12,
+    "missed": 55
+   },
+   "not_paid": {
+    "asked": 19,
+    "right": 8,
+    "missed": 59
+   },
+   "came": {
+    "asked": 6,
+    "right": 3,
+    "missed": 27
+   },
+   "not_came": {
+    "asked": 2,
+    "right": 0,
+    "missed": 5
+   },
+   "wrong_time": {
+    "asked": 0,
+    "right": 0,
+    "missed": 29
+   },
+   "finished": {
+    "asked": 4,
+    "right": 2,
+    "missed": 52
+   },
+   "not_finished": {
+    "asked": 3,
+    "right": 1,
+    "missed": 37
+   },
+   "bad_quality": {
+    "asked": 2,
+    "right": 0,
+    "missed": 32
+   },
+   "damage": {
+    "asked": 0,
+    "right": 0,
+    "missed": 11
+   },
+   "cancelled": {
+    "asked": 1,
+    "right": 0,
+    "missed": 14
+   },
+   "behaviour": {
+    "asked": 0,
+    "right": 0,
+    "missed": 15
+   }
+  }
+ },
+ "firstModelSameNumber": {
+  "statements": 1400,
+  "withQuestion": 269,
+  "questions": 283,
+  "right": 79,
+  "complete": 71,
+  "missed": 391,
+  "missedFound": 79,
+  "share": 0.2791519434628975,
+  "completeShare": 0.2508833922261484,
+  "foundShare": 0.2020460358056266,
+  "per100": 19.214285714285715,
+  "f1Before": 0.8276565368141954,
+  "f1After": 0.8432041758682995,
+  "kinds": {
+   "price": {
+    "asked": 6,
+    "right": 4,
+    "missed": 33
+   },
+   "asked_more": {
+    "asked": 6,
+    "right": 1,
+    "missed": 13
+   },
+   "extra_cost": {
+    "asked": 7,
+    "right": 0,
+    "missed": 9
+   },
+   "paid": {
+    "asked": 69,
+    "right": 23,
+    "missed": 55
+   },
+   "not_paid": {
+    "asked": 72,
+    "right": 23,
+    "missed": 59
+   },
+   "came": {
+    "asked": 29,
+    "right": 5,
+    "missed": 27
+   },
+   "not_came": {
+    "asked": 12,
+    "right": 0,
+    "missed": 5
+   },
+   "wrong_time": {
+    "asked": 9,
+    "right": 5,
+    "missed": 29
+   },
+   "finished": {
+    "asked": 25,
+    "right": 8,
+    "missed": 52
+   },
+   "not_finished": {
+    "asked": 20,
+    "right": 6,
+    "missed": 37
+   },
+   "bad_quality": {
+    "asked": 19,
+    "right": 1,
+    "missed": 32
+   },
+   "damage": {
+    "asked": 4,
+    "right": 1,
+    "missed": 11
+   },
+   "cancelled": {
+    "asked": 5,
+    "right": 2,
+    "missed": 14
+   },
+   "behaviour": {
+    "asked": 0,
+    "right": 0,
+    "missed": 15
+   }
+  }
+ },
+ "guess": {
+  "statements": 1400,
+  "withQuestion": 283,
+  "questions": 283,
+  "right": 74,
+  "complete": 63,
+  "missed": 391,
+  "missedFound": 74,
+  "share": 0.26148409893992935,
+  "completeShare": 0.2226148409893993,
+  "foundShare": 0.18925831202046037,
+  "per100": 20.214285714285715,
+  "f1Before": 0.8276565368141954,
+  "f1After": 0.8408360128617363,
+  "kinds": {
+   "price": {
+    "asked": 11,
+    "right": 11,
+    "missed": 33
+   },
+   "asked_more": {
+    "asked": 8,
+    "right": 0,
+    "missed": 13
+   },
+   "extra_cost": {
+    "asked": 0,
+    "right": 0,
+    "missed": 9
+   },
+   "paid": {
+    "asked": 72,
+    "right": 23,
+    "missed": 55
+   },
+   "not_paid": {
+    "asked": 45,
+    "right": 10,
+    "missed": 59
+   },
+   "came": {
+    "asked": 4,
+    "right": 0,
+    "missed": 27
+   },
+   "not_came": {
+    "asked": 0,
+    "right": 0,
+    "missed": 5
+   },
+   "wrong_time": {
+    "asked": 35,
+    "right": 2,
+    "missed": 29
+   },
+   "finished": {
+    "asked": 88,
+    "right": 16,
+    "missed": 52
+   },
+   "not_finished": {
+    "asked": 5,
+    "right": 5,
+    "missed": 37
+   },
+   "bad_quality": {
+    "asked": 0,
+    "right": 0,
+    "missed": 32
+   },
+   "damage": {
+    "asked": 0,
+    "right": 0,
+    "missed": 11
+   },
+   "cancelled": {
+    "asked": 15,
+    "right": 7,
+    "missed": 14
+   },
+   "behaviour": {
+    "asked": 0,
+    "right": 0,
+    "missed": 15
+   }
+  }
+ },
+ "guessWithout": 78,
+ "firstModelWithout": {
+  "byRule": 5,
+  "sameNumber": 25
+ }
+}

@@ -28,6 +28,14 @@ import Booking from '../models/Booking.js';
 import Review from '../models/Review.js';
 import ReputationFlag from '../models/ReputationFlag.js';
 import PriceGuide from '../models/PriceGuide.js'; // Module 5
+import RecordCheck from '../models/RecordCheck.js'; // Module 8
+import WorkPhoto from '../models/WorkPhoto.js';
+import WorkRecordEntry from '../models/WorkRecordEntry.js';
+import DisputeCase from '../models/DisputeCase.js'; // Module 9
+import CaseEntry from '../models/CaseEntry.js';
+import JobVisit from '../models/JobVisit.js'; // Module 10
+import VisitEntry from '../models/VisitEntry.js';
+import SafetyReport from '../models/SafetyReport.js';
 
 export const DEFAULT_DEMO_URI = 'mongodb://127.0.0.1:27017/dlm_demo';
 export const DEMO_ADMIN = {
@@ -84,7 +92,7 @@ async function main() {
   await mongoose.connect(demoUri, { serverSelectionTimeoutMS: 5000 });
   await mongoose.connection.dropDatabase();
   // The running backend built its indexes once at start; build them again on the empty database.
-  for (const Model of [User, WorkerProfile, Evidence, EvidenceFile, AuditLog, Counter, Notification, ReasonTemplate, SavedWorker, Booking, Review, ReputationFlag, PriceGuide]) {
+  for (const Model of [User, WorkerProfile, Evidence, EvidenceFile, AuditLog, Counter, Notification, ReasonTemplate, SavedWorker, Booking, Review, ReputationFlag, PriceGuide, WorkRecordEntry, WorkPhoto, RecordCheck, DisputeCase, CaseEntry, JobVisit, VisitEntry, SafetyReport]) {
     await Model.createIndexes();
   }
   await mongoose.disconnect();

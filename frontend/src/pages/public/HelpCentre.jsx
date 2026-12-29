@@ -2,7 +2,7 @@
 // (a page outside any login). A worker sees the worker guides first, a customer the customer ones.
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Search, Stethoscope } from 'lucide-react';
+import { ReceiptText, Search, Stethoscope } from 'lucide-react';
 import OptionListen from '../../features/assist/OptionListen';
 import { SceneArt } from '../../components/illustrations';
 import { PageHeader, TextField } from '../../components/ui';
@@ -12,16 +12,7 @@ import { useApiQuery } from '../../hooks/useApiQuery';
 import { guideLine } from '../../features/reputation/reputationText';
 import styles from './HelpCentre.module.css';
 import FairPayGuide from '../../features/wage/FairPayGuide';
-
-const GROUPS = [
-  { role: 'worker', guides: [['profile', 'step-work'], ['proof', 'step-proof'], ['identity', 'step-about'], ['jobs', 'all-done', 'booking.guides'], ['reputation', 'step-done', 'booking.guides']] },
-  { role: 'customer', guides: [['find', 'empty-search'], ['badges', 'compare'], ['request', 'saved', 'booking.guides'], ['describeJob', 'step-skills', 'jobs.guides']] },
-  // Listen, speak, see (their texts are in help.centre.guides, a part of the dictionaries).
-  // Module 4 guides (worker: jobs, reputation; customer: request) are in booking.guides.
-  // Module 6: "Describe a job" (customer) is in jobs.guides.
-  { role: 'everyone', guides: [['sound', 'all-done', 'help.centre.guides'], ['voiceTyping', 'step-skills', 'help.centre.guides'], ['display', 'all-done'], ['install', 'offline']] },
-];
-const DEFAULT_BASE = 'appx.help.guides';
+import { DEFAULT_BASE, GROUPS } from './helpGuides';
 
 export default function HelpCentre() {
   const { t } = useT();
@@ -63,6 +54,7 @@ export default function HelpCentre() {
                 <ol className={styles.steps}>
                   {stepsOf(id, base).map((step) => <li key={step}>{step}</li>)}
                 </ol>
+                {id === 'receipt' && <Link to="/check" className={styles.checkLink}><ReceiptText size={18} aria-hidden="true" /> {t('record.check.title')}</Link>}
                 {id === 'voiceTyping' && (
                   <>
                     <p className={styles.notice}>{t('voice.notice')}</p>

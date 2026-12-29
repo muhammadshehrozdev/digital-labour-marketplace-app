@@ -11,6 +11,13 @@ import WorkerProfile from '../models/WorkerProfile.js';
 import { httpError } from '../utils/httpError.js';
 import { escapeRegex } from '../validators/common.js';
 import { writeAudit } from '../services/audit.js';
+import { sealStep } from '../services/record/record.js';
+import { recordFacts, recordFields } from '../services/record/views.js';
+import { withOpenCases } from '../services/record/photoRules.js';
+import { casesOf, closeForDispute } from '../services/dispute/cases.js';
+import { caseFields } from '../services/dispute/views.js';
+import { openReportCount } from '../services/visits/reports.js';
+import { visitForAdmin } from '../services/visits/load.js';
 import { notify } from '../services/notifications.js';
 import { DISPUTE_DECISIONS } from '../config/bookingRules.js';
 import { disputeResult } from '../services/booking/transitions.js';
@@ -61,11 +68,14 @@ export const getBookingForAdmin = async (req, res) => {
   if (!(await Booking.exists({ _id: id }))) throw httpError(404, 'BOOKING_NOT_FOUND');
   await sweepBookings({ now, filter: { _id: new mongoose.Types.ObjectId(id) } });
   const b = await Booking.findById(id).lean();
-  const [people, review, range] = await Promise.all([peopleFor([b]), Review.findOne({ booking: b._id }).lean(), rangeForBooking(b, now)]);
+  const [people, review, range, facts, cases, arrivals] = await Promise.all([peopleFor([b]), Review.findOne({ booking: b._id }).lean(), rangeForBooking(b, now), recordFacts(b), casesOf(b._id), visitForAdmin(b, { now })]);
   res.set('Cache-Control', 'no-store');
   res.json({
     booking: {
       ...bookingView(b, { viewer: 'admin', now, people: people(b), hasReview: Boolean(review), detail: true, range }),
+      ...recordFields(withOpenCases(b, cases), { ...facts, people: people(b), viewer: 'admin', now }), // Module 8
+      ...caseFields(b, cases, { viewer: 'admin', now }), // Module 9
+      ...arrivals, // Module 10
       allowedDecisions: b.dispute?.status === 'open' ? DISPUTE_DECISIONS[b.dispute.type] : [],
       review: review ? { _id: review._id, rating: review.rating, status: review.status, createdAt: review.createdAt } : null,
     },
@@ -107,6 +117,7 @@ export const decideDispute = async (req, res) => {
   };
   const updated = await applyStep(b, { expect: { 'dispute.status': 'open' }, set: { ...decided, ...changes }, by: 'admin', reason: decision, now });
   if (!updated) throw httpError(409, 'DISPUTE_ALREADY_DECIDED');
+  await sealStep(updated, ['dispute_decided'], now); // Module 8 (a closing by this decision is sealed in afterClose)
   await writeAudit({
     actor: req.user._id, actorRole: 'admin', action: 'dispute.decided', targetType: 'Booking', targetId: updated._id,
     fromState: b.dispute.type, toState: decision, reason: note, details: { code: updated.code, type: b.dispute.type, decision, outcome: updated.outcome },
@@ -114,6 +125,7 @@ export const decideDispute = async (req, res) => {
   if (!result.unchanged && updated.outcome !== b.outcome) await afterClose(updated, { actorId: req.user._id, by: 'admin', now });
   else await safeRecompute(updated.worker, now);
   for (const user of [updated.customer, updated.workerUser]) await notify(user, 'dispute_decided', bookingParams(updated));
+  await closeForDispute(updated); // Module 9: its case gets the same decision; a problem there never stops this one
   const people = await peopleFor([updated]);
   res.json({ booking: bookingView(updated, { viewer: 'admin', now, people: people(updated), detail: true }) });
 };
@@ -329,6 +341,6 @@ export const getBookingStats = async (req, res) => {
     bookingsPerDay: [...byDay.values()],
     ratingDistribution: distribution,
     perWeek,
-    queues: { openDisputes: open, openFlags: await ReputationFlag.countDocuments({ status: 'open' }), reportedReviews: await Review.countDocuments({ status: 'visible', 'reports.0': trusted({ $exists: true }) }) },
+    queues: { openDisputes: open, openFlags: await ReputationFlag.countDocuments({ status: 'open' }), reportedReviews: await Review.countDocuments({ status: 'visible', 'reports.0': trusted({ $exists: true }) }), openSafetyReports: await openReportCount() },
   });
 };

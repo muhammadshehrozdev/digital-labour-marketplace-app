@@ -1,7 +1,7 @@
 // Admin: every booking (Module 4). Filters in the address, a table, and a drawer with the full timeline.
 // No phone number is shown here (they exist only inside the booking for the two people).
 import { useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { Search } from 'lucide-react';
 import { Alert, Button, DataTable, Drawer, EmptyState, PageHeader, Pagination, Select, Skeleton, TextField } from '../../components/ui';
 import BookingStatusChip from '../../features/booking/BookingStatusChip';
@@ -15,6 +15,9 @@ import styles from './Admin.module.css';
 import JobFromLine from '../../features/jobs/JobFromLine';
 import TermsSummary from '../../features/wage/TermsSummary';
 import PaymentsCard from '../../features/wage/PaymentsCard';
+import AdminVisitCard from '../../features/visits/AdminVisitCard';
+import AdminRecord from '../../features/record/AdminRecord';
+import { kindText } from '../../features/cases/caseText';
 
 const STATUSES = ['all', 'disputed', 'requested', 'accepted', 'completed', 'declined', 'expired', 'cancelled'];
 const PAGE_SIZE = 25;
@@ -33,6 +36,8 @@ export function BookingDrawer({ id, onClose, children }) {
           <div className={styles.statusRow}><BookingStatusChip booking={b} />{b.outcome && <span className={styles.method}>{t(`booking.outcome.${b.outcome}`)}</span>}</div>
           <WhenWhere booking={b} />
           <JobFromLine job={b.job} viewer="admin" />
+          {/* Module 7: where the worker stood when the job was sent (the server sends this to admins only) */}
+          {b.match && <p className={styles.method} data-testid="booking-match">{t(b.match.place ? 'jobs.match.admin.booking' : 'jobs.match.admin.bookingNone', { place: b.match.place, considered: b.match.considered })} <span dir="ltr">({b.match.method})</span></p>}
           {b.description && <p className={styles.wrapAnywhere} dir="auto">{b.description}</p>}
           {b.dispute && (
             <section aria-labelledby="admin-dispute">
@@ -42,10 +47,21 @@ export function BookingDrawer({ id, onClose, children }) {
               {b.dispute.decision && <p><strong>{t(`booking.dispute.decision.${b.dispute.decision}`)}</strong>{b.dispute.decisionNote && <> · <span dir="auto">{b.dispute.decisionNote}</span></>}</p>}
             </section>
           )}
+          {/* Module 9: the cases of this booking */}
+          {b.cases?.length > 0 && (
+            <section aria-labelledby="admin-cases">
+              <h3 id="admin-cases" className={styles.sectionTitle}>{t('cases.admin.ofBooking')}</h3>
+              <ul>{b.cases.map((c) => <li key={c._id}><Link to={`/admin/cases/${c._id}`}>{kindText(t, c.kind)} · <span dir="ltr">{c.code}</span></Link></li>)}</ul>
+            </section>
+          )}
+          {/* Module 10: the arrivals, how each is known, the safety reports */}
+          <AdminVisitCard booking={b} headingLevel="h3" />
           {b.review && <p><Stars value={b.review.rating} /> {t(b.review.status === 'hidden' ? 'booking.detail.reviewHidden' : 'adminm4.bookings.reviewVisible')}</p>}
           {/* Module 5: read-only for admins (the server sends no terms or payment buttons to an admin) */}
           {b.terms && <TermsSummary booking={b} viewer="admin" />}
           {b.paymentSummary && <PaymentsCard booking={b} viewer="admin" />}
+          {/* Module 8: the check of the work record, its steps and its photos (only while the server allows it) */}
+          {b.record && <AdminRecord bookingId={b._id} />}
           <BookingTimeline timeline={b.timeline} />
           {children?.(b)}
         </>

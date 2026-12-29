@@ -16,14 +16,15 @@ export async function detectImageType(buffer) {
   throw httpError(400, 'PHOTO_NOT_IMAGE');
 }
 
-// Auto-rotate (EXIF orientation), fit inside 2000 x 2000 without enlarging, WebP quality 80.
+// Auto-rotate (EXIF orientation), fit inside 2000 x 2000 without enlarging, WebP quality 80 (Module 8's photos of the work
+// ask for smaller numbers).
 // sharp keeps no metadata unless asked, so EXIF (including GPS) and ICC data are dropped.
-export async function processImage(buffer) {
+export async function processImage(buffer, { maxSide = MAX_SIDE_PX, quality = WEBP_QUALITY } = {}) {
   try {
     const { data, info } = await sharp(buffer, { limitInputPixels: MAX_INPUT_PIXELS, failOn: 'warning' })
       .autoOrient()
-      .resize({ width: MAX_SIDE_PX, height: MAX_SIDE_PX, fit: 'inside', withoutEnlargement: true })
-      .webp({ quality: WEBP_QUALITY })
+      .resize({ width: maxSide, height: maxSide, fit: 'inside', withoutEnlargement: true })
+      .webp({ quality })
       .toBuffer({ resolveWithObject: true });
     return { data, width: info.width, height: info.height, size: info.size, contentType: 'image/webp' };
   } catch (err) {

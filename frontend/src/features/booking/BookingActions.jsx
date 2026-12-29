@@ -2,23 +2,27 @@
 // from the same rules it checks again on every press); this component only draws them and asks "why?"
 // where a reason is needed. Big Accept (green, check) and Decline (cross) for a new request.
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { Ban, Check, CircleCheck, Flag, Star, UserX, X } from 'lucide-react';
 import API from '../../api';
 import { apiError } from '../../utils/apiErrors';
-import { Button, ConfirmDialog, useToast } from '../../components/ui';
+import { Alert, Button, ConfirmDialog, useToast } from '../../components/ui';
 import { useT } from '../../i18n';
 import ReasonDialog from './ReasonDialog';
 import { CANCEL_REASONS, DECLINE_REASONS, DISPUTE_REASONS } from './bookingText';
+import { arrivePath, problemPath } from '../visits/visitText';
 import styles from './Booking.module.css';
 
 const HOUR = 60 * 60 * 1000;
 
 export default function BookingActions({ booking: b, viewer, onChanged, compact = false }) {
-  const { t, te } = useT();
+  const { t, te, formatDate } = useT();
   const toast = useToast();
+  const navigate = useNavigate();
   const [open, setOpen] = useState(null); // which dialog
   const [busy, setBusy] = useState(null);
   const [lateCancel, setLateCancel] = useState(false); // decided when the dialog opens (no clock during render)
+  const [arrived, setArrived] = useState(null); // Module 10: "did not come" from an old page, although the arrival was confirmed
   const actions = b.actions ?? [];
   if (actions.length === 0) return null;
 
@@ -33,7 +37,9 @@ export default function BookingActions({ booking: b, viewer, onChanged, compact 
     try {
       await post(path, body, doneKey);
     } catch (err) {
-      toast.show({ tone: 'danger', title: te(apiError(err)) });
+      const error = apiError(err);
+      if (error.code === 'CHECK_IN_REQUIRED') navigate(arrivePath(b._id)); // Module 10: an old page; the arrival comes first
+      if (error.code === 'NO_SHOW_ARRIVED') { setOpen(null); setArrived(error); } else toast.show({ tone: 'danger', title: te(error) });
     } finally {
       setBusy(null);
     }
@@ -57,6 +63,7 @@ export default function BookingActions({ booking: b, viewer, onChanged, compact 
       {actions.includes('review') && <Button size={size} icon={Star} to={`/bookings/${b._id}/rate`}>{t('booking.action.rate')}</Button>}
       {actions.includes('cancel') && <Button size={size} variant="ghost" icon={Ban} onClick={() => { setLateCancel(viewer === 'worker' && b.status === 'accepted' && new Date(b.scheduledStart).getTime() - Date.now() < 24 * HOUR); setOpen('cancel'); }}>{t('booking.action.cancel')}</Button>}
 
+      {arrived && <Alert tone="info" action={<Button size="sm" variant="secondary" to={problemPath(viewer, b._id)}>{t('cases.report')}</Button>}>{te({ ...arrived, params: { date: formatDate(`${arrived.params?.date}T12:00:00Z`) } })}</Alert>}
       {open === 'decline' && (
         <ReasonDialog open title={t('booking.dialog.declineTitle')} intro={t('booking.dialog.declineText')} reasons={DECLINE_REASONS} group="decline" reasonRequired={false}
           confirmLabel={t('booking.action.decline')} onClose={() => setOpen(null)} onConfirm={({ reason }) => post('decline', reason ? { reason } : {}, 'booking.done.declined')} />

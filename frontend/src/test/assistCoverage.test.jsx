@@ -14,6 +14,8 @@ import urLatn from '../i18n/dictionaries/ur-Latn';
 import { mockApi, me, onboarding, PROFILE, full } from './mockApi';
 import { renderAt } from './renderApp';
 import { ANALYSES, HYBRID_ANALYSES, TAXONOMY_FULL } from './module6Fixtures';
+import { asCustomer, asWorker, caseRoute, detail } from './module9Fixtures';
+import { arrivedWorker, customerApi, forCustomer, forWorker, workerApi } from './module10Fixtures';
 
 const DICTS = { en, ur, 'ur-Latn': urLatn };
 const missingIn = (key) => Object.entries(DICTS).filter(([, d]) => typeof lookup(d, key) !== 'string' && typeof lookup(d, key) !== 'object').map(([l]) => l);
@@ -109,6 +111,11 @@ const M6_JOB = (extra = {}) => ({
   bookingsCount: 0, bookings: [], analysis: null, ...extra,
 });
 const M6_WORKERS = { workers: [{ workerIdCode: 'DLM-2026-000012', user: { name: 'Pindi Plumber (synthetic)' }, occupation: 'Plumber', category: 'plumbing_sanitary', city: 'Pindi', skills: [], matchedSkills: [{ skillId: 'plumb_leak', name: 'Water leak repair' }], sameCity: true }], page: 1, limit: 20, total: 1, sort: 'updated', truncated: false, filter: { category: 'plumbing_sanitary', city: 'Rawalpindi', marketCity: 'Rawalpindi', cityKnown: true } };
+const M7_POINT = { code: 'same_city', params: { city: 'Rawalpindi' } };
+const M7_WORKERS = {
+  ...M6_WORKERS, sort: 'match', matching: { method: 'match-logistic-1', methodName: 'x', newWorkerPlace: false, nearbyCities: ['Islamabad'] },
+  workers: M6_WORKERS.workers.map((w) => ({ ...w, match: { place: 1, group: 1, newWorkerPlace: false, reasons: [M7_POINT], goodToKnow: [{ code: 'busy', params: {} }], factors: [{ key: 'location', effect: 'little', fact: M7_POINT }] } })),
+};
 const describeStep2 = async (user) => {
   await user.click(await screen.findByRole('textbox', { name: 'Describe the job in your own words' }));
   await user.paste('Bathroom ka nalka tapak raha hai, Pindi mein, kal subah');
@@ -117,7 +124,38 @@ const describeStep2 = async (user) => {
   await user.click(screen.getByRole('radio', { name: /^Per day/ }));
 };
 
+// Module 9: report a problem (all kinds, then the cards, then the own words) and the case page (a question, an answer)
+const M9_OPEN = detail({ caseActions: { open: ['payment', 'quality', 'overcharge', 'damage', 'behaviour'], payments: [] } });
+const M9_QUESTION = { questions: [{ _id: 'q1', code: 'when', text: '', askedAt: '2026-12-25T00:00:00Z', dueAt: '2026-12-28T00:00:00Z', reply: null }], actions: { answer: false, withdraw: true, reply: ['q1'], record: [], deleteRecording: true } };
+const m9Next = async (user) => user.click(screen.getByRole('button', { name: 'Next' }));
+const m9Cards = async (user) => {
+  await user.click(await screen.findByRole('radio', { name: /The work is bad or not complete/ }));
+  await m9Next(user);
+};
+const m9Words = async (user) => {
+  await m9Cards(user);
+  await user.click(screen.getByRole('radio', { name: /The work is bad/ }));
+  await m9Next(user);
+};
+
+// Module 10: the arrival, step by step, "Tell the admin", Emergency and the safety lists
+const m10Why = async (user) => user.click(await screen.findByRole('button', { name: 'I cannot get the code' }));
+const m10Place = async (user) => { await m10Why(user); await user.click(screen.getByRole('radio', { name: 'Nobody is at home' })); await m9Next(user); };
+
 const PAGES = [
+  { path: '/worker/jobs/b1/arrive', routes: workerApi(forWorker()), ready: () => screen.findByRole('textbox', { name: 'Code of the customer' }) },
+  { path: '/worker/jobs/b1/arrive', routes: workerApi(forWorker()), ready: m10Why },
+  { path: '/worker/jobs/b1/arrive', routes: workerApi(forWorker()), ready: m10Place },
+  { path: '/worker/jobs/b1/arrive?list=1', routes: workerApi(arrivedWorker()), ready: () => screen.findByTestId('safety-list') },
+  { path: '/worker/jobs/b1/tell-admin', routes: workerApi(forWorker()), ready: () => screen.findByTestId('report-flow') },
+  { path: '/bookings/b1/tell-admin?kind=threat', routes: customerApi(forCustomer()), ready: () => screen.findByRole('textbox', { name: 'Do you want to say more?' }) },
+  { path: '/emergency', routes: asWorker(), ready: () => screen.findByTestId('family') },
+  { path: '/safety', routes: customerApi(forCustomer()), ready: async (user) => user.click(await screen.findByRole('radio', { name: 'Electrical & Solar' })) },
+  { path: '/bookings/b1/problem', routes: asCustomer(M9_OPEN), ready: () => screen.findByTestId('case-flow') },
+  { path: '/bookings/b1/problem', routes: asCustomer(M9_OPEN), ready: m9Cards },
+  { path: '/bookings/b1/problem', routes: asCustomer(M9_OPEN), ready: m9Words },
+  { path: '/bookings/b1/cases/c1', routes: asCustomer(caseRoute(M9_QUESTION)), ready: () => screen.findByRole('textbox', { name: 'Your answer' }) },
+  { path: '/worker/jobs/b1/cases/c1', routes: asWorker(caseRoute({ me: 'worker', needsMe: true, actions: { answer: true, withdraw: false, reply: [], record: [], deleteRecording: true } })), ready: async (user) => user.click(await screen.findByRole('button', { name: 'Tell your side' })) },
   // Module 6: Describe a job, step 1 and step 2 (every field shown)
   { path: '/job-requests/new', routes: m6Routes() },
   { path: '/job-requests/new', routes: m6Routes(), ready: describeStep2 },
@@ -127,6 +165,8 @@ const PAGES = [
   // the edit page (the same details form), the filters of "Workers for this job", the request page in job mode
   { path: '/job-requests/j1/edit', routes: m6Routes({ 'GET /job-requests/j1': { status: 200, data: { job: M6_JOB() } } }), ready: () => screen.findByRole('radio', { name: /Plumbing & Sanitary/ }) },
   { path: '/job-requests/j1/workers', routes: m6Routes({ 'GET /job-requests/j1': { status: 200, data: { job: M6_JOB() } }, 'GET /job-requests/j1/workers': { status: 200, data: M6_WORKERS } }), ready: () => screen.findByTestId('worker-card') },
+  // Module 7: the same page with the "Best match" answer (reasons, "Hear why", "See all points", the city switch)
+  { path: '/job-requests/j1/workers', routes: m6Routes({ 'GET /job-requests/j1': { status: 200, data: { job: M6_JOB() } }, 'GET /job-requests/j1/workers': { status: 200, data: M7_WORKERS } }), ready: () => screen.findByTestId('match-place') },
   {
     path: `/workers/DLM-2026-000077/request?job=j1`,
     routes: m6Routes({
@@ -178,6 +218,15 @@ const PAGES = [
   { path: '/prices', routes: { ...workerRoutes() }, ready: () => screen.findByRole('radio', { name: 'Electrical & Solar' }) },
   { path: '/worker/earnings', routes: { ...workerRoutes(), 'GET /workers/me/earnings': { status: 200, data: { thisMonth: { month: '2026-11', confirmed: 0 }, months: [] } } } },
   { path: '/bookings/b1/payment-record', routes: m4CustomerRoutes({ 'GET /bookings/b1': { status: 200, data: { booking: M4_BOOKING({ status: 'completed', ...M5_PARTS }) } } }) },
+  // Module 8: the work record and the public receipt check
+  {
+    path: '/bookings/b1/record',
+    routes: m4CustomerRoutes({ 'GET /bookings/b1/record': { status: 200, data: { record: {
+      code: 'BK-2026-000001', booking: { _id: 'b1', status: 'accepted', skillId: 'elec_wiring', skillName: 'House wiring', preferredDate: '2026-11-20' }, startedAt: null, entries: [], photos: [], payments: [],
+      check: { at: '2026-11-20T10:00:00Z', state: 'none', problems: [], waiting: [], before: [] }, receipt: null,
+    } } } }),
+  },
+  { path: '/check', routes: { 'GET /auth/me': { status: 401, data: {} } } },
   {
     path: '/worker/reviews',
     routes: { ...workerRoutes(), [`GET /workers/${PROFILE.workerIdCode}/reviews`]: { status: 200, data: { reviews: [{ _id: 'r1', rating: 4, comment: 'Good [test].', reviewer: 'Sara K.', skillId: 'elec_wiring', createdAt: '2026-11-10T10:00:00Z', reply: null }], page: 1, limit: 10, total: 1 } } },
@@ -246,6 +295,11 @@ describe('coverage guard: every help key in the code exists in en, ur and ur-Lat
     }
   });
 
+  test('Module 8: the photo window (photo, tick) and the report window have their help in all three languages', () => {
+    for (const key of ['photo', 'consent', 'photoReason', 'link', 'booking', 'step', 'code']) expect(missingIn(`help.field.record.${key}`), key).toEqual([]);
+    for (const r of ['person_visible', 'private_place', 'not_this_work', 'other']) expect(missingIn(`help.option.photoReason.${r}`), r).toEqual([]);
+  });
+
   test('page help of every in-scope page', () => {
     for (const name of PAGE_HELP_NAMES) expect(missingIn(`help.screen.${name}`), name).toEqual([]);
   });
@@ -269,6 +323,11 @@ describe('coverage guard: every help key in the code exists in en, ur and ur-Lat
       jobTask: ['install', 'repair', 'service', 'new_work', 'cleaning', 'moving', 'household_help', 'none'],
       jobDay: ['today', 'tomorrow', 'pick', 'none'],
       jobTime: ['morning', 'afternoon', 'evening', 'any', 'none'],
+      // Module 10
+      noCode: ['nobody_home', 'refuses', 'phone_off', 'other'],
+      placeAsk: ['yes', 'no'],
+      safetyAnswer: ['done', 'not_possible'],
+      reportKind: ['injury', 'danger', 'threat', 'other'],
     };
     for (const [group, values] of Object.entries(groups)) {
       for (const value of values) expect(missingIn(`help.option.${group}.${value}`), `${group}.${value}`).toEqual([]);

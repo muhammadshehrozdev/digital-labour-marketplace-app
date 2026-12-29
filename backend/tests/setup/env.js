@@ -9,8 +9,10 @@ const testEnv = {
   // Fixed test keys (32 bytes each, base64). Not used anywhere else.
   CNIC_ENC_KEY: Buffer.alloc(32, 1).toString('base64'),
   CNIC_HASH_KEY: Buffer.alloc(32, 2).toString('base64'),
+  SEAL_KEY: Buffer.alloc(32, 3).toString('base64'), // Module 8
   AUTH_RATE_LIMIT: '100000',
   UPLOAD_RATE_LIMIT: '100000',
+  CHECK_RATE_LIMIT: '100000',
   DB_TIMEOUT_MS: '500',
 };
 for (const [key, value] of Object.entries(testEnv)) {

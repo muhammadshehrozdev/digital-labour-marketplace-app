@@ -8,6 +8,7 @@ import { ArrowLeft, Printer } from 'lucide-react';
 import { Alert, Button, EmptyState, PageHeader } from '../../components/ui';
 import { PaymentStateChip } from '../../features/wage/PaymentsCard';
 import { summaryLine } from '../../features/wage/wageLogic';
+import { decisionText } from '../../features/cases/caseText';
 import { conditionWords, dayDate, priceLine, rupees } from '../../features/wage/wageText';
 import { useAuth } from '../../context/auth';
 import { useApiQuery } from '../../hooks/useApiQuery';
@@ -68,7 +69,7 @@ export default function PaymentRecord() {
                   <td className="tabular">{money(p.amount)}</td>
                   <td>{t(`wage.method.name.${p.method}`)}</td>
                   <td>{t(`wage.pay.by.${p.recordedBy}`)}</td>
-                  <td>{t(`wage.record.${p.status}`)}</td>
+                  <td>{t(`wage.record.${p.status}`)}{p.decision && <><br /><strong>{decisionText(t, money, p.decision)}</strong></>}</td>
                 </tr>
               ))}
             </tbody>

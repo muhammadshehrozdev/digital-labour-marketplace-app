@@ -17,6 +17,7 @@ import PriceFields from '../wage/PriceFields';
 import { amountOf } from '../wage/wageLogic';
 import PriceInfoCard from '../wage/PriceInfoCard';
 import ProtectionCard from '../wage/ProtectionCard';
+import OfferReadBack from '../record/OfferReadBack';
 import { useApiQuery } from '../../hooks/useApiQuery';
 import { useTaxonomy } from '../../hooks/useTaxonomy';
 import { useDocumentTitle, useT } from '../../i18n';
@@ -226,6 +227,8 @@ export default function RequestWithJob({ workerId, jobId }) {
           )}
           <ProtectionCard audience="customer" tip="agree_first" />
         </section>
+        {/* Module 8: with an offer, sending means yes: everything once more, with one 🔊 */}
+        <OfferReadBack offer={offerBody} facts={{ skillId: chosenSkill?.skillId, skillName: chosenSkill?.name, category: chosenSkill?.category ?? job.category, preferredDate, timeSlot: form.timeSlot, area: job.area, city: job.city }} />
         <p className={bookingStyles.notice}>{t('booking.request.phoneNote')}</p>
         {error?.code === 'JOB_CHANGED' ? (
           <Alert tone="warning" title={t('jobs.request.changed')} action={<Button size="sm" variant="secondary" icon={RefreshCw} onClick={() => { setError(null); jobQuery.reload(); }}>{t('jobs.edit.reload')}</Button>}>{t('jobs.request.changedText')}</Alert>

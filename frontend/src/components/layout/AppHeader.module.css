@@ -307,3 +307,5 @@
 .paletteKbd { display: inline; white-space: nowrap; font-family: var(--font-latin); font-size: var(--text-caption); font-weight: 700; padding: 1px 6px; border-radius: 6px; background: var(--color-surface-muted); }
 /* the Ctrl K hint only where there is room for it (data-fit-hint, above); search itself from 640 px */
 @media (max-width: 639px) { .palette { display: none; } }
+/* Module 10: the red way to the emergency page, in every menu */
+.menuItem.emergency, .mobileLink.emergency { color: var(--color-danger); text-decoration: none; }

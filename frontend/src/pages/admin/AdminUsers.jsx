@@ -198,7 +198,7 @@ export default function AdminUsers() {
   const status = STATUSES.includes(params.get('status')) ? params.get('status') : 'all';
   const page = Math.max(1, Number.parseInt(params.get('page') ?? '1', 10) || 1);
   const [q, setQ] = useState(params.get('q') ?? '');
-  const [selected, setSelected] = useState(null);
+  const [selected, setSelected] = useState(/^[0-9a-f]{24}$/.test(params.get('user') ?? '') ? params.get('user') : null); // from a safety report: this account
 
   // Filters live in the address bar; changing one goes back to page 1.
   const set = (changes) => {

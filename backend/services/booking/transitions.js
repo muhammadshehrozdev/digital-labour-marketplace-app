@@ -11,6 +11,7 @@
 //   accepted  --both pressed "Work done" / auto after 72 h / admin --> completed
 //   accepted  --confirmed no-show / dispute decision (system, admin) --> cancelled
 import { BOOKING_RULES as RULES } from '../../config/bookingRules.js';
+import { arrivedAsPlanned, needsCheckIn } from '../visits/rules.js';
 import { addDays, addHours } from './schedule.js';
 
 export const STATE_TABLE = Object.freeze({
@@ -40,7 +41,7 @@ const noShowReported = (b) => Boolean(b.noShow?.reportedAt);
 // The earliest moment the customer may press "Worker did not come".
 export const noShowFrom = (b) => addHours(b.scheduledStart, RULES.NO_SHOW_AFTER_START_HOURS);
 
-// Can `role` take `action` on booking `b` at `now`? Returns { ok: true } or { ok: false, code }.
+// Can `role` take `action` on booking `b` at `now`? Returns { ok: true } or { ok: false, code, params? }.
 // `extra.hasReview`: whether the booking already has a review (for "review").
 export function canDo(action, b, role, now, extra = {}) {
   const rule = STATE_TABLE[action];
@@ -61,6 +62,9 @@ export function canDo(action, b, role, now, extra = {}) {
     case 'confirm_done':
       if (b[mine]) return { ok: false, code: 'BOOKING_CHANGED' }; // pressed twice
       if (noShowReported(b)) return { ok: false, code: 'BOOKING_NOT_ALLOWED' };
+      // Module 10: the worker's "Work done" needs an arrival. Not when the customer has said that the work is done: an arrival after that
+      // would be a made-up time. The customer and the automatic completion never need one.
+      if (role === 'worker' && !b.customerConfirmedAt && needsCheckIn(b)) return { ok: false, code: 'CHECK_IN_REQUIRED' };
       return { ok: true };
     case 'contest_done':
       // "This work was not done": instead of confirming, after the OTHER side pressed "Work done"
@@ -68,6 +72,7 @@ export function canDo(action, b, role, now, extra = {}) {
       return { ok: true };
     case 'report_no_show':
       if (anyConfirmed(b) || noShowReported(b)) return { ok: false, code: 'BOOKING_NOT_ALLOWED' };
+      if (arrivedAsPlanned(b)) return { ok: false, code: 'NO_SHOW_ARRIVED', params: { date: b.checkIn.provenDay } }; // Module 10: the customer has confirmed the arrival
       if (now < noShowFrom(b)) return { ok: false, code: 'NO_SHOW_TOO_EARLY' };
       return { ok: true };
     case 'respond_no_show':

@@ -15,6 +15,12 @@ export const NOTIFICATION_TYPES = Object.freeze([
   'no_show_reported', 'dispute_opened', 'dispute_decided',
   // Module 5: price terms and payment records. A low-pay warning is never a notification.
   'terms_proposed', 'terms_agreed', 'payment_recorded', 'payment_confirmed', 'payment_disputed',
+  // Module 8: photos of the work
+  'work_photo_added', 'work_photo_removed',
+  // Module 9: cases. Which kind of problem and which booking, never a word that a person wrote.
+  'case_opened', 'case_answered', 'case_question', 'case_withdrawn', 'case_decided',
+  // Module 10: arrivals and safety. Never a place, a code of the customer or a word of a report.
+  'worker_arrived', 'arrival_answered', 'safety_report_closed',
 ]);
 export const NOTIFICATION_KEEP_DAYS = 180;
 

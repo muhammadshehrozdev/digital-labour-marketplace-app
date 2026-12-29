@@ -30,6 +30,11 @@ const EXACT = {
   // Module 6
   '/job-requests': 'myJobRequests',
   '/job-requests/new': 'describeJob',
+  // Module 8
+  '/check': 'checkReceipt',
+  // Module 10
+  '/emergency': 'emergency',
+  '/safety': 'safety',
 };
 
 // Pages with an id in the address (Module 4 adds four).
@@ -41,6 +46,18 @@ const PATTERNS = [
   // Module 5: the printable payment record (before the booking detail patterns)
   [/^\/bookings\/[^/]+\/payment-record$/, 'paymentRecord'],
   [/^\/worker\/jobs\/[^/]+\/payment-record$/, 'paymentRecord'],
+  // Module 8: the work record of a booking (before the booking detail patterns)
+  [/^\/bookings\/[^/]+\/record$/, 'workRecord'],
+  [/^\/worker\/jobs\/[^/]+\/record$/, 'workRecord'],
+  // Module 9: report a problem and one case
+  [/^\/bookings\/[^/]+\/problem$/, 'reportProblem'],
+  // Module 10
+  [/^\/worker\/jobs\/[^/]+\/arrive$/, 'arrive'],
+  [/^\/bookings\/[^/]+\/tell-admin$/, 'tellAdmin'],
+  [/^\/worker\/jobs\/[^/]+\/tell-admin$/, 'tellAdmin'],
+  [/^\/worker\/jobs\/[^/]+\/problem$/, 'reportProblem'],
+  [/^\/bookings\/[^/]+\/cases\/[^/]+$/, 'casePage'],
+  [/^\/worker\/jobs\/[^/]+\/cases\/[^/]+$/, 'casePage'],
   [/^\/workers\/[^/]+\/request$/, 'requestWorker'],
   [/^\/workers\/[^/]+$/, 'workerProfile'],
   [/^\/bookings\/[^/]+\/rate$/, 'rateWork'],

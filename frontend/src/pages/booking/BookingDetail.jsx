@@ -26,6 +26,12 @@ import TermsSummary from '../../features/wage/TermsSummary';
 import PaymentsCard from '../../features/wage/PaymentsCard';
 import ProtectionCard from '../../features/wage/ProtectionCard';
 import JobFromLine from '../../features/jobs/JobFromLine';
+import PhotosCard from '../../features/record/PhotosCard';
+import CaseCard from '../../features/cases/CaseCard';
+import CustomerVisit from '../../features/visits/CustomerVisit';
+import SafetyReports from '../../features/visits/SafetyReports';
+import WorkerVisit from '../../features/visits/WorkerVisit';
+import { useSentCount } from '../../features/visits/visitQueue';
 
 function DisputeBox({ dispute }) {
   const { t, formatDate } = useT();
@@ -49,16 +55,19 @@ export default function BookingDetail() {
   const { t, te } = useT();
   const { skillName } = useTaxonomy();
   useDocumentTitle(t('booking.titles.detail'));
-  const [fresh, setFresh] = useState(null);
-  const { data, error, status, loading } = useApiQuery(`/bookings/${encodeURIComponent(id)}`);
+  const sent = useSentCount(); // Module 10: something that waited in this phone was sent -> ask again
+  const [newest, setNewest] = useState(null);
+  const setFresh = (booking) => setNewest({ booking, sent });
+  const { data, error, status, loading } = useApiQuery(`/bookings/${encodeURIComponent(id)}`, undefined, { refreshKey: sent });
   const back = viewer === 'worker' ? '/worker/jobs' : '/bookings';
   if (loading) return <PageLoading />;
   if (status === 404 || status === 400) {
     return <EmptyState art="not-found" headingLevel={1} title={t('booking.detail.notFound')} description={t('booking.detail.notFoundText')} action={<Button to={back}>{t('booking.detail.back')}</Button>} />;
   }
   if (error) return <Alert tone="danger">{te(error)}</Alert>;
-  const b = fresh ?? data.booking;
+  const b = newest?.sent === sent ? newest.booking : data.booking;
   const other = viewer === 'worker' ? b.customer?.name : b.worker?.name;
+  const visit = viewer === 'worker' ? <WorkerVisit booking={b} onChanged={setFresh} /> : <CustomerVisit booking={b} onChanged={setFresh} />;
 
   return (
     <div className={styles.page}>
@@ -71,6 +80,8 @@ export default function BookingDetail() {
       />
       <div className={styles.detailGrid}>
         <div className={styles.page} style={{ paddingBlockEnd: 0 }}>
+          {/* Module 10: the arrival, high up while the booking is accepted (the server decides every button) */}
+          {b.status === 'accepted' && visit}
           <section className={styles.section} aria-labelledby="what-title">
             <h2 id="what-title" className={styles.sectionTitle}><TradeArt category={b.category} size={32} /> {t('booking.detail.what')}</h2>
             <WhenWhere booking={b} />
@@ -81,10 +92,15 @@ export default function BookingDetail() {
             <BookingActions booking={b} viewer={viewer} onChanged={setFresh} />
             {b.status === 'accepted' && viewer === 'worker' && <p className={styles.muted}>{t('booking.detail.workerTip')}</p>}
           </section>
+          {b.status !== 'accepted' && visit}
           {/* Module 5: the price and the payments (the server decides every button) */}
           <TermsSummary booking={b} viewer={viewer} onChanged={setFresh} />
           <PaymentsCard booking={b} viewer={viewer} onChanged={setFresh} recordPath={`${viewer === 'worker' ? '/worker/jobs' : '/bookings'}/${b._id}/payment-record`} />
+          {/* Module 8: photos of the work, before and after (the server decides every button) */}
+          <PhotosCard booking={b} viewer={viewer} onChanged={setFresh} />
           <DisputeBox dispute={b.dispute} />
+          {/* Module 9: report a problem, and the cases of this booking (the server decides what may be reported) */}
+          <CaseCard booking={b} viewer={viewer} />
           {b.review && (
             <section className={styles.section} aria-labelledby="review-title">
               <h2 id="review-title" className={styles.sectionTitle}>{t('booking.detail.reviewTitle')}</h2>
@@ -94,6 +110,7 @@ export default function BookingDetail() {
         </div>
         <div className={styles.page} style={{ paddingBlockEnd: 0 }}>
           <ContactCard contact={b.contact} viewer={viewer} />
+          <SafetyReports booking={b} viewer={viewer} />
           {viewer === 'worker' ? (
             <>
               <ProtectionCard audience="worker" tip="safety" category={b.category} />

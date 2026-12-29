@@ -44,7 +44,7 @@ export const bookingPath = (role, id) => (role === 'worker' ? `/worker/jobs/${id
 // the word for one event: a known reason code first, else the new state
 export function eventKey(e) {
   if (e.reason && ['confirmed_done', 'both_confirmed', 'auto_completed', 'no_answer', 'no_show_reported', 'no_show_admitted', 'no_show_unanswered',
-    'dispute_completion_contested', 'dispute_no_show_contested', 'dispute_cancellation_fault'].includes(e.reason)) return `booking.event.${e.reason}`;
+    'dispute_completion_contested', 'dispute_no_show_contested', 'dispute_cancellation_fault', 'arrived', 'day_ended'].includes(e.reason)) return `booking.event.${e.reason}`;
   if (e.by === 'admin') return 'booking.event.admin_decision';
   return `booking.event.to_${e.to}`;
 }

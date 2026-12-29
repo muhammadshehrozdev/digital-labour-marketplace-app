@@ -7,18 +7,30 @@
 //   balance        agreedTotal - confirmedPaid (only with an agreed total; negative = paid more)
 //   materials      money for materials ({ confirmed, awaiting, disputed }): never counted against the price
 //   state          has_dispute (any disputed record) > no_price > paid (confirmed >= agreed) > part_paid > not_paid
+// A disputed record that an admin has decided (Module 9, `payment.decision`) counts as the decision says: effectivePayment().
 // earningsByMonth(bookings, { now }): per month in Pakistan time (the month of `paidOn`, the day the money
 //   changed hands), the CONFIRMED money a worker received, the jobs and their agreed totals; awaiting and
 //   disputed amounts are listed apart and never added in.
 import { PRICE_PAYMENT_KINDS } from '../../config/workTerms.js';
 import { pktDate } from '../booking/schedule.js';
 
+// What a record counts as. The decision never changes `status`: that is what the two people did, and it is in the sealed work record.
+//   received -> confirmed;  other_amount -> confirmed with the decided amount;  not_received, cannot_say -> counts nowhere
+export function effectivePayment(p) {
+  const result = p.decision?.result;
+  if (!result) return { status: p.status, amount: p.amount };
+  if (result === 'other_amount') return { status: 'confirmed', amount: p.decision.amount };
+  return { status: result === 'received' ? 'confirmed' : 'not_counted', amount: p.amount };
+}
+const effective = (payments) => (payments ?? []).map((p) => ({ ...plain(p), ...effectivePayment(p) }));
+const plain = (p) => (typeof p.toObject === 'function' ? p.toObject() : p);
+
 const forPrice = (p) => PRICE_PAYMENT_KINDS.includes(p.kind);
 const sum = (list) => list.reduce((s, p) => s + (Number(p.amount) || 0), 0);
 const byStatus = (list, status) => sum(list.filter((p) => p.status === status));
 
 export function paymentSummary(b) {
-  const payments = b.payments ?? [];
+  const payments = effective(b.payments);
   const price = payments.filter(forPrice);
   const materials = payments.filter((p) => p.kind === 'materials');
   const agreedTotal = Number.isFinite(b.terms?.agreed?.total) ? b.terms.agreed.total : null;
@@ -58,7 +70,7 @@ export function earningsByMonth(bookings, { now, year = null } = {}) {
   };
   for (const b of bookings) {
     const summary = paymentSummary(b);
-    const payments = b.payments ?? [];
+    const payments = effective(b.payments);
     const touched = new Set(payments.map((p) => monthOf(p.paidOn)));
     // a completed job with no payment record yet still shows, in the month it was completed
     if (touched.size === 0 && b.status === 'completed' && b.completedAt) touched.add(monthOf(pktDate(new Date(b.completedAt))));

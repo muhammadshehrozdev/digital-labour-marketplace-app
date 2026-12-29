@@ -39,8 +39,9 @@ describe('worker navigation and the profile view/edit split', () => {
     }
     await userEvent.setup().click(screen.getByRole('button', { name: 'Open menu' }));
     const mobile = screen.getAllByRole('navigation', { name: 'Main' }).at(-1);
-    expect(within(mobile).queryAllByRole('link').map((l) => l.textContent)).toEqual(['Dashboard', 'Requests', 'My jobs', 'My earnings', 'My profile']);
-    expect(document.querySelector('header').textContent).not.toMatch(/skill|profiler/i);
+    // Module 10: Emergency is in every opened menu
+    expect(within(mobile).queryAllByRole('link').map((l) => l.textContent.trim())).toEqual(['Dashboard', 'Requests', 'My jobs', 'My earnings', 'My profile', 'Emergency']);
+    expect(document.querySelector('header').textContent).not.toMatch(/skill|profiler|\bAI\b/i);
   });
 
   test('dashboard is an overview only: worker ID, strength ring with next steps, identity chip, skill chips, and no edit form', async () => {

@@ -5,7 +5,7 @@ import {
   BadgeCheck, Bell, FileCheck2, FileDown, Hammer, Heart, History, Home, Languages, LayoutDashboard, LifeBuoy, LogIn, MessageSquareQuote,
   PencilLine, Scale, ScrollText, Search, ShieldCheck, Sparkles, UserPlus, UserRound, Users,
   Inbox, BriefcaseBusiness, Star, Award, CalendarCheck, Gavel, MessagesSquare, Flag, ClipboardList, Wallet, ChartNoAxesColumn, NotebookText, HandCoins,
-  MessageSquarePlus, ClipboardPen,
+  MessageSquarePlus, ClipboardPen, ReceiptText, Stamp, MessageCircleQuestion, Siren, HardHat, ShieldAlert,
 } from 'lucide-react';
 
 const PUBLIC = [
@@ -54,16 +54,27 @@ const BY_ROLE = {
     { id: 'admin-templates', to: '/admin/templates', label: 'admin.nav.templates', icon: MessageSquareQuote },
     { id: 'admin-exports', to: '/admin/exports', label: 'admin.nav.exports', icon: FileDown },
     { id: 'admin-bookings', to: '/admin/bookings', label: 'adminm4.nav.bookings', icon: ClipboardList },
+    { id: 'admin-cases', to: '/admin/cases', label: 'cases.admin.nav', icon: MessageCircleQuestion },
+    { id: 'admin-safety', to: '/admin/safety', label: 'visits.admin.nav', icon: ShieldAlert },
     { id: 'admin-disputes', to: '/admin/disputes', label: 'adminm4.nav.disputes', icon: Gavel },
     { id: 'admin-reviews', to: '/admin/reviews', label: 'adminm4.nav.reviews', icon: MessagesSquare },
     { id: 'admin-flags', to: '/admin/flags', label: 'adminm4.nav.flags', icon: Flag },
     { id: 'admin-price-guide', to: '/admin/price-guide', label: 'wage.admin.nav.guide', icon: NotebookText },
     { id: 'admin-payments', to: '/admin/payments', label: 'wage.admin.nav.payments', icon: HandCoins },
     { id: 'admin-job-requests', to: '/admin/job-requests', label: 'jobs.admin.nav', icon: ClipboardPen },
+    // Module 8
+    { id: 'admin-records', to: '/admin/records', label: 'record.admin.nav', icon: Stamp },
   ],
 };
 
-const EVERYONE = [{ id: 'help', to: '/help', label: 'nav.help', icon: LifeBuoy }];
+const EVERYONE = [
+  { id: 'help', to: '/help', label: 'nav.help', icon: LifeBuoy },
+  // Module 8
+  { id: 'check-receipt', to: '/check', label: 'record.check.title', icon: ReceiptText },
+  // Module 10
+  { id: 'emergency', to: '/emergency', label: 'safety.emergency.title', icon: Siren },
+  { id: 'safety', to: '/safety', label: 'safety.page.title', icon: HardHat },
+];
 
 // role: 'worker' | 'customer' | 'admin' | undefined (a visitor)
 export function destinationsFor(role) {

@@ -1,0 +1,196 @@
+{
+  "note": "SYNTHETIC development statements, 5-fold cross-validation grouped by case. Not a result of the test.",
+  "chosen": "letters",
+  "threshold": 0.45,
+  "file": "claims-847e43912c88.json",
+  "folds": {
+    "count": 5,
+    "seed": 20261227
+  },
+  "settings": {
+    "steps": 300,
+    "rate": 4,
+    "momentum": 0.9,
+    "lambda": 0.0001,
+    "minDf": 3,
+    "keep": 1000
+  },
+  "candidates": [
+    {
+      "id": "nb",
+      "size": 506766,
+      "threshold": 0.3,
+      "macroF1": 0.504,
+      "thresholds": [
+        {
+          "threshold": 0.3,
+          "macroF1": 0.504
+        },
+        {
+          "threshold": 0.35,
+          "macroF1": 0.495
+        },
+        {
+          "threshold": 0.4,
+          "macroF1": 0.487
+        },
+        {
+          "threshold": 0.45,
+          "macroF1": 0.478
+        },
+        {
+          "threshold": 0.5,
+          "macroF1": 0.468
+        },
+        {
+          "threshold": 0.55,
+          "macroF1": 0.459
+        },
+        {
+          "threshold": 0.6,
+          "macroF1": 0.454
+        },
+        {
+          "threshold": 0.65,
+          "macroF1": 0.442
+        },
+        {
+          "threshold": 0.7,
+          "macroF1": 0.437
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "size": 201344,
+      "threshold": 0.35,
+      "macroF1": 0.644,
+      "thresholds": [
+        {
+          "threshold": 0.3,
+          "macroF1": 0.643
+        },
+        {
+          "threshold": 0.35,
+          "macroF1": 0.644
+        },
+        {
+          "threshold": 0.4,
+          "macroF1": 0.643
+        },
+        {
+          "threshold": 0.45,
+          "macroF1": 0.628
+        },
+        {
+          "threshold": 0.5,
+          "macroF1": 0.615
+        },
+        {
+          "threshold": 0.55,
+          "macroF1": 0.598
+        },
+        {
+          "threshold": 0.6,
+          "macroF1": 0.571
+        },
+        {
+          "threshold": 0.65,
+          "macroF1": 0.534
+        },
+        {
+          "threshold": 0.7,
+          "macroF1": 0.504
+        }
+      ]
+    },
+    {
+      "id": "letters",
+      "size": 264527,
+      "threshold": 0.45,
+      "macroF1": 0.669,
+      "thresholds": [
+        {
+          "threshold": 0.3,
+          "macroF1": 0.643
+        },
+        {
+          "threshold": 0.35,
+          "macroF1": 0.659
+        },
+        {
+          "threshold": 0.4,
+          "macroF1": 0.664
+        },
+        {
+          "threshold": 0.45,
+          "macroF1": 0.669
+        },
+        {
+          "threshold": 0.5,
+          "macroF1": 0.658
+        },
+        {
+          "threshold": 0.55,
+          "macroF1": 0.639
+        },
+        {
+          "threshold": 0.6,
+          "macroF1": 0.605
+        },
+        {
+          "threshold": 0.65,
+          "macroF1": 0.588
+        },
+        {
+          "threshold": 0.7,
+          "macroF1": 0.549
+        }
+      ]
+    },
+    {
+      "id": "all",
+      "size": 275286,
+      "threshold": 0.4,
+      "macroF1": 0.672,
+      "thresholds": [
+        {
+          "threshold": 0.3,
+          "macroF1": 0.652
+        },
+        {
+          "threshold": 0.35,
+          "macroF1": 0.664
+        },
+        {
+          "threshold": 0.4,
+          "macroF1": 0.672
+        },
+        {
+          "threshold": 0.45,
+          "macroF1": 0.671
+        },
+        {
+          "threshold": 0.5,
+          "macroF1": 0.663
+        },
+        {
+          "threshold": 0.55,
+          "macroF1": 0.641
+        },
+        {
+          "threshold": 0.6,
+          "macroF1": 0.618
+        },
+        {
+          "threshold": 0.65,
+          "macroF1": 0.59
+        },
+        {
+          "threshold": 0.7,
+          "macroF1": 0.557
+        }
+      ]
+    }
+  ]
+}
